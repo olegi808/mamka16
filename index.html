@@ -165,6 +165,7 @@
   <section class="screen" id="s-game">
     <div class="topbar">
       <button class="pill" id="btn-exit">✕</button>
+      <button class="pill" id="g-back" title="Назад на предыдущую сцену (для тестов)">↩️</button>
       <div class="pill chap" id="g-chap">Глава 1</div>
       <button class="pill" id="g-cast">👥</button>
       <button class="pill music-btn" id="g-music">🎵</button>
@@ -605,7 +606,7 @@ function choose(side){
   const c = S.card;
   if(c.nar){ stopVoice(); return nextCard(); }
   const ch = c[side], both = c.both||{};
-  hist.push(JSON.parse(JSON.stringify(S))); if(hist.length>4) hist.shift();
+  hist.push(JSON.parse(JSON.stringify(S))); if(hist.length>50) hist.shift();   // 50 шагов — для кнопки «Назад»
   stopVoice();
   const love = !has('pregnant') && !(both.set||[]).includes('pregnant');
   const fx = {};
@@ -901,7 +902,8 @@ function renderCard(){
     body.innerHTML = `<div class="then">ЧТО БЫЛО ДАЛЬШЕ</div><div>${sub(c.text)}</div>`;
     bl.classList.add('hide'); br.textContent = 'Дальше →'; br.disabled = false;
     speak('', sub(c.text));
-    bindSwipe(card, true);
+    // «Что было дальше»: тап по карточке — сразу к следующей сцене
+    card.addEventListener('click', ()=>{ if(my===runId) fly(card, 'r'); });
     return;
   }
 
@@ -913,8 +915,7 @@ function renderCard(){
   const finish = () => {
     if(ready) return; ready = true;
     body.querySelectorAll('.tapmore').forEach(e=>e.remove());
-    bl.disabled = br.disabled = false;
-    bindSwipe(card, false);
+    bl.disabled = br.disabled = false;   // выбор — только кнопками внизу, свайпа нет
   };
   // реплика может зависеть от прошлых выборов: ['Кто','текст','флаг'] или ['Кто','текст','!флаг']
   const lines = (c.lines || []).filter(l => !l[2] || l[2].split('&').every(q => q[0]==='!' ? !has(q.slice(1)) : has(q)));
@@ -943,23 +944,9 @@ function renderCard(){
     return extra;
   };
   art.innerHTML = artHTML(c); fillChoiceLabels(card, c);
-  // проигрывание реплик по очереди; тап по карточке — показать всё сразу
-  let idx = 0, skip = false, wake = null;
-  // кнопка «показать всё» — видна, пока диалог проигрывается
-  let skipBtn = null;
-  if(lines.length > 1){
-    skipBtn = document.createElement('button');
-    skipBtn.className = 'skipall'; skipBtn.textContent = '⏩ Показать всё';
-    card.appendChild(skipBtn);
-  }
-  const skipAll = (e)=>{
-    if(ready) return;
-    if(e) e.stopPropagation();
-    skip = true; stopVoice();
-    if(wake) wake();               // прерываем текущую паузу сразу
-  };
-  if(skipBtn){ skipBtn.addEventListener('pointerdown', e=>e.stopPropagation()); skipBtn.addEventListener('click', skipAll); }
-  card.addEventListener('click', ()=> skipAll());
+  // проигрывание реплик по очереди; тап по карточке — следующая реплика сразу, без ожидания
+  let idx = 0, wake = null;
+  card.addEventListener('click', ()=>{ if(ready || my!==runId) return; stopVoice(); if(wake) wake(); });
   const origFinish = finish;
   const pause = ms => new Promise(r=>{ wake = r; setTimeout(r, ms); }).then(()=>{ wake = null; });
   (async ()=>{
@@ -968,16 +955,16 @@ function renderCard(){
     if(!S.met.__hero){
       S.met.__hero = 1;
       body.appendChild(introEl({emo:hero.emo, pic:artPic(hero.art), shown:hero.name, role:'16 лет, это ты', desc:hero.about}, 'Твоя героиня'));
-      if(!skip) await pause(3500 + hero.about.length*25);
+      await pause(3500 + hero.about.length*25);
     }
     while(idx < lines.length){
       if(my!==runId) return;
       const extra = addLine(lines[idx]);
       const [sp, txt] = lines[idx]; idx++;
-      if(skip || idx >= lines.length) continue;
+      if(idx >= lines.length) continue;
       await pause(Math.min(4200, 1250 + sub(txt).length*47) + extra);
     }
-    if(my===runId){ if(skipBtn) skipBtn.remove(); origFinish(); }
+    if(my===runId) origFinish();
   })();
 }
 function fillChoiceLabels(card, c){
@@ -1016,6 +1003,13 @@ function fly(card, side, toLeft){
   setTimeout(()=>flying=false, 300);
   choose(side);
 }
+// «Назад» (для тестов): на сцену перед последним выбором
+document.getElementById('g-back').onclick = ()=>{
+  if(!hist.length){ toast('Назад некуда', 1500); return; }
+  S = hist.pop(); S.dead = null; S.gate = null;
+  closeModal(); buildStats(); renderCard(); playMusic(sceneMusic()); saveRun();
+  toast('↩️ Шаг назад', 1200);
+};
 document.getElementById('btn-l').onclick = ()=>{ const c=document.getElementById('card'); if(c && !S.card.nar) fly(c,'l'); };
 document.getElementById('btn-r').onclick = ()=>{ const c=document.getElementById('card'); if(c) fly(c,'r'); };
 
