@@ -40,7 +40,7 @@
   .who{font-size:12.5px;color:#f3d6f2;margin:2px 0 6px;display:flex;align-items:center;gap:6px}
   .who b{color:#fff}
   .deck{position:relative;width:100%;max-width:360px;flex:1;min-height:0}
-  .card{position:absolute;inset:0;background:var(--card);color:var(--ink);border-radius:24px;box-shadow:0 20px 50px rgba(0,0,0,.45);display:flex;flex-direction:column;overflow:hidden;touch-action:none;user-select:none;will-change:transform}
+  .card{position:absolute;inset:0;background:var(--card);color:var(--ink);border-radius:24px;box-shadow:0 20px 50px rgba(0,0,0,.45);display:flex;flex-direction:column;overflow:hidden;touch-action:manipulation;user-select:none;will-change:transform}
   .card.back{transform:scale(.95) translateY(10px);opacity:.45}
   .card .art .heroart{object-position:center 28%;animation:kb 18s ease-in-out infinite alternate;transform-origin:50% 35%}
   @keyframes kb{from{transform:scale(1.02)}to{transform:scale(1.12) translateY(-2%)}}
@@ -55,7 +55,7 @@
   .card .art .portrait{--tx:-50%}
   .card .art .tag{position:absolute;top:10px;left:10px;font-size:10.5px;font-weight:800;background:rgba(0,0,0,.6);color:#fff;padding:4px 9px;border-radius:999px;letter-spacing:.3px;z-index:2}
   .card .art .spk{position:absolute;bottom:8px;left:10px;font-size:11px;font-weight:800;background:#fff;color:var(--ink);padding:3px 9px;border-radius:999px;z-index:2;box-shadow:0 2px 8px rgba(0,0,0,.2)}
-  .card .body{flex:1;overflow-y:auto;padding:12px 13px 52px;display:flex;flex-direction:column;gap:7px;scroll-behavior:smooth}
+  .card .body{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;touch-action:pan-y;padding:12px 13px 52px;display:flex;flex-direction:column;gap:7px}
   .nar{font-style:italic;color:#7a5a80;font-size:14px;line-height:1.38}
   .msg{max-width:86%;padding:7px 11px 8px;border-radius:16px;font-size:15px;line-height:1.3;animation:pop .9s cubic-bezier(.22,1,.36,1) both}
   .msg .sp{display:block;font-size:11px;font-weight:800;color:var(--pink);margin-bottom:1px}
@@ -80,7 +80,7 @@
   .intro .in{font-weight:800;font-size:14.5px}
   .intro .ir{font-weight:600;font-size:12px;color:#8b6b90}
   .intro .id{font-size:13px;color:#4a2f50;line-height:1.38;margin-top:3px}
-  .card.narcard .body{justify-content:center;align-items:center;text-align:center;font-size:17px;line-height:1.45;font-weight:500;padding:20px}
+  .card.narcard .body{justify-content:safe center;align-items:center;text-align:center;font-size:17px;line-height:1.45;font-weight:500;padding:20px}
   .card.narcard .body .then{font-size:11px;letter-spacing:2px;color:var(--pink);font-weight:800;margin-bottom:8px}
   .choice{position:absolute;top:14px;max-width:62%;background:#fff;color:var(--ink);font-weight:800;font-size:14px;padding:8px 12px;border-radius:14px;box-shadow:0 6px 18px rgba(0,0,0,.25);opacity:0;pointer-events:none;z-index:3}
   .choice.l{right:12px;transform:rotate(6deg);border:3px solid var(--pink)}
@@ -152,8 +152,6 @@
       <button class="cta" id="btn-cont" style="display:none">▶ Продолжить</button>
       <button class="cta" id="btn-start">Начать историю</button>
       <button class="ghost" id="btn-cast">👥 Кто есть кто</button>
-      <button class="ghost" id="btn-reroll">🎲 Случайная героиня</button>
-      <div class="small">Открыто концовок: <b id="m-ends">0</b> / <span id="m-ends-total"></span></div>
     </div>
     <nav class="nav">
       <button data-go="menu"><span>🏠</span>Игра</button>
@@ -270,6 +268,10 @@ const SHOP = [
 /* ================= СОСТОЯНИЕ ================= */
 const tg = window.Telegram && window.Telegram.WebApp;
 try{ tg && tg.ready(); tg && tg.expand(); }catch(e){}
+// окно поменяло высоту (панель Telegram/браузера, поворот) — держим ленту реплик внизу
+const repinDialog = () => { const b = document.getElementById('body'); if(b && b._repin) setTimeout(b._repin, 50); };
+window.addEventListener('resize', repinDialog);
+try{ tg && tg.onEvent && tg.onEvent('viewportChanged', repinDialog); }catch(e){}
 const haptic = t => { try{ tg && tg.HapticFeedback && tg.HapticFeedback.impactOccurred(t||'light'); }catch(e){} };
 function load(k,d){ try{ const v=localStorage.getItem('m16_'+k); return v?JSON.parse(v):d; }catch(e){ return d; } }
 function save(k,v){ try{ localStorage.setItem('m16_'+k, JSON.stringify(v)); }catch(e){} }
@@ -896,6 +898,24 @@ function renderCard(){
   const card = document.getElementById('card'), art = document.getElementById('art'), body = document.getElementById('body');
   card.animate([{transform:'scale(.92)',opacity:0},{transform:'scale(1)',opacity:1}],{duration:220,easing:'ease-out'});
   previewDots(null);
+  // лента реплик держится прижатой к низу, пока игрок сам не прокрутил вверх:
+  // высота окна может меняться после показа реплики (кнопки, картинки, панель Telegram/браузера)
+  let pinned = true, touchedAt = 0;
+  const toBottom = () => body.scrollTo({top: body.scrollHeight, behavior: 'instant'});
+  const userGesture = () => { touchedAt = Date.now(); };
+  body.addEventListener('touchstart', userGesture, {passive:true});
+  body.addEventListener('wheel', userGesture, {passive:true});
+  body.addEventListener('scroll', ()=>{
+    if(Date.now() - touchedAt < 1500) pinned = body.scrollHeight - body.scrollTop - body.clientHeight < 30;
+  }, {passive:true});
+  body._repin = () => { if(pinned) toBottom(); };
+  body.addEventListener('load', body._repin, true);   // догрузилась картинка в карточке знакомства
+  if(window.ResizeObserver){
+    const ro = new ResizeObserver(body._repin);
+    ro.observe(body);
+    new MutationObserver(ms => ms.forEach(m => m.addedNodes.forEach(n => { if(n.nodeType===1) ro.observe(n); })))
+      .observe(body, {childList:true});
+  }
 
   if(c.nar){
     art.innerHTML = artHTML(c);
@@ -940,7 +960,7 @@ function renderCard(){
     art.innerHTML = artHTML(c, sp || undefined, nth);
     art.classList.remove('talk'); void art.offsetWidth; art.classList.add('talk');
     fillChoiceLabels(card, c);
-    body.scrollTop = body.scrollHeight;
+    pinned = true; toBottom();
     return extra;
   };
   art.innerHTML = artHTML(c); fillChoiceLabels(card, c);
@@ -1264,8 +1284,6 @@ function renderMenu(){
     bs.textContent = r ? 'Начать заново' : 'Начать историю';
   }
   document.getElementById('m-stars').textContent = meta.stars;
-  document.getElementById('m-ends').textContent = meta.ends.filter(e=>!e.includes(':')).length;
-  document.getElementById('m-ends-total').textContent = Object.keys(ENDS).length;
 }
 // группы на экране «Концовки»: у каждой героини свои финалы, отдельно — общие и досрочные
 function endGroups(){
@@ -1330,7 +1348,6 @@ let tt; function toast(t, ms){ const el=document.getElementById('toast'); el.tex
 
 document.getElementById('btn-start').onclick = ()=> startGame();
 document.getElementById('btn-cont').onclick = continueGame;
-document.getElementById('btn-reroll').onclick = ()=>{ newHero(1+Math.floor(Math.random()*(HEROES.length-1))); haptic(); };
 document.getElementById('btn-exit').onclick = ()=> go('menu');
 
 newHero(); renderMenu();
