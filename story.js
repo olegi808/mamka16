@@ -325,7 +325,7 @@ const HEROES = [
     castArt:{
       '{P1}':{ dir:'img/char/mom/', ext:'.jpg', def:'tired', avatar:'warm',
         // эмоции: tired stern angry shocked crying warm worried happy
-        scenes:{ nastya_c1_dinner:'tired', nastya_c2_school_shop:'worried', nastya_c2_mom_bday:'happy', nastya_c3_mom_sick:'tired', nastya_c4_bath:'shocked',
+        scenes:{ nastya_c19b_cliff:'test', nastya_c20b_open:'test', nastya_c1_dinner:'tired', nastya_c2_school_shop:'worried', nastya_c2_mom_bday:'happy', nastya_c3_mom_sick:'tired', nastya_c4_bath:'shocked',
                  nastya_c4_vitamins:'worried', nastya_c4_keep:'warm', nastya_c4a_mom_den:'stern', nastya_c4b_silence:'worried', nastya_c4b_igor_goes:'angry',
                  nastya_c4b_mom_story:'warm', nastya_c5a_open:'tired',
                  nastya_c5_mom_feet:'tired', nastya_c5_tree:'happy', nastya_c5b_tv:'crying', nastya_c5b_mom_jobs:'tired', nastya_c5c_discharge:'happy',
@@ -370,18 +370,18 @@ const HEROES = [
                  nastya_d_nails:'excited', party:'excited' } },
       'Свекровь':{ dir:'img/char/luba/', ext:'.jpg', def:'tired', avatar:'kind',
         // эмоции: tired kind bossy worried stern scared sad stroller night
-        scenes:{ nastya_svek:'tired', nastya_c5a_luba_market:'worried', nastya_c5b_luba:'sad', nastya_c5a_cold:'worried', nastya_c6a_luba_dinner:'kind', nastya_c6a_svek_life:'bossy', nastya_c8a_luba_ring:'kind', nastya_c9a_flee:'worried', nastya_c9c_den_schedule:'kind', nastya_c9a_luba_icon:'sad', nastya_c9b_luba:'kind', nastya_c7a_names:'bossy', nastya_c7c_luba:'worried', nastya_c7r_luba_call:'stern', nastya_svek_alone:'kind', nastya_wed_money:'worried', nastya_luba_help:'stroller',
+        scenes:{ nastya_c20a_luba:'gift', nastya_svek:'tired', nastya_c5a_luba_market:'worried', nastya_c5b_luba:'sad', nastya_c5a_cold:'worried', nastya_c6a_luba_dinner:'kind', nastya_c6a_svek_life:'bossy', nastya_c8a_luba_ring:'kind', nastya_c9a_flee:'worried', nastya_c9c_den_schedule:'kind', nastya_c9a_luba_icon:'sad', nastya_c9b_luba:'kind', nastya_c7a_names:'bossy', nastya_c7c_luba:'worried', nastya_c7r_luba_call:'stern', nastya_svek_alone:'kind', nastya_wed_money:'worried', nastya_luba_help:'stroller',
                  h_police:'scared', night:'night', nastya_d_svek:'bossy', nastya_luba_letter:'sad', nastya_wed_vahta:'stern' } },
       'Костя':{ dir:'img/char/kostya/', ext:'.jpg', def:'shy', avatar:'shy',
         // эмоции: shy caring hopeful happy
-        scenes:{ nastya_c2_kostya:'shy', nastya_c3_pharmacy:'shy', nastya_c4_kostya_stairs:'caring', nastya_c4c_cliff:'caring', nastya_c5c_discharge:'shy', nastya_c5c_pressure:'caring', nastya_c5c_textbook:'happy',
+        scenes:{ nastya_c20c_open_yes:'ring', nastya_c20c_final:'heli', nastya_c2_kostya:'shy', nastya_c3_pharmacy:'shy', nastya_c4_kostya_stairs:'caring', nastya_c4c_cliff:'caring', nastya_c5c_discharge:'shy', nastya_c5c_pressure:'caring', nastya_c5c_textbook:'happy',
                  nastya_c5c_igor_kostya:'caring', nastya_c5c_room:'hopeful', nastya_c5c_exam:'happy', nastya_c5c_school_lecture:'shy', nastya_c5c_night_shift:'happy',
                  nastya_c6c_open:'hopeful', nastya_c5g_kostya:'caring', nastya_c5c_ambulance:'caring', nastya_c5c_den_yard:'shy', nastya_c6_screening:'hopeful', nastya_c6_flu:'caring', nastya_c6c_ny:'happy',
                  nastya_c6c_corridor:'hopeful', nastya_c6c_stipend:'shy', nastya_c6c_newborns:'caring', nastya_c6c_flutter:'happy', nastya_c6c_snowman:'happy', nastya_c6c_cliff:'caring', nastya_c6c_liver:'shy', nastya_c6c_library:'shy', nastya_c7_kick:'happy', nastya_c7c_exam_fail:'caring', nastya_c7c_date:'hopeful', nastya_c7c_uzi_den:'shy', nastya_c7c_cliff:'caring', nastya_c8_march8:'happy', nastya_c8c_council:'shy', nastya_c8c_den_sorry:'shy', nastya_c8c_night_shifts:'caring', nastya_c8c_triangle:'shy',
                  nastya_c8c_kiss:'hopeful', nastya_c8c_kostya_tired:'caring', nastya_c8_toenails:'caring', nastya_c8_courses:'caring', nastya_c8c_kostya_bday:'happy', nastya_c8c_shower:'shy', nastya_c8c_names:'hopeful', nastya_c9_belly_moves:'caring', nastya_c9c_stroller:'caring', nastya_c9c_cliff:'caring', nastya_c10c_open:'hopeful', nastya_c9g_kostya:'caring', nastya_c12c_kostya:'happy', nastya_c13c_kostya_shift:'caring', nastya_c13_bath:'caring', nastya_c13_colic:'caring', nastya_c12_contractions:'caring', nastya_c13c_cliff:'shy', nastya_c14c_open:'hopeful', nastya_c9c_kostya_job:'happy', nastya_c9c_crib:'shy', nastya_c9c_reads:'caring', nastya_new_guy:'shy', nastya_kostya2:'caring|hopeful', bday:'happy' } },
       'Шрам':{ dir:'img/char/shram/', ext:'.jpg', def:'smirk', avatar:'smirk',
         // эмоции: smirk drunk bloody party menacing; на свадьбе вторая реплика («нос твой я не забыл») — с разбитым носом
-        scenes:{ nastya_c1_shram:'smirk', nastya_c2_shram_ride:'smirk', nastya_c3_lake_road:'smirk', nastya_c3_lake_night:'bloody', nastya_c3_shram_texts:'menacing', nastya_c4a_pacany:'smirk', nastya_c4g_cliff:'menacing', nastya_c5g_open:'menacing', nastya_c5a_shram_car:'smirk', nastya_c6g_shram_meet:'smirk', nastya_c6g_cliff:'menacing', nastya_c7g_open:'smirk', nastya_c7g_cliff:'smirk', nastya_c8g_open:'smirk', nastya_c7r_shram_call:'smirk', nastya_c8a_shram_ashot:'smirk', nastya_c8a_cliff_shram:'menacing', nastya_c9a_married_debt:'smirk', nastya_c9g_shram_back:'smirk',
+        scenes:{ nastya_c20g_open:'prison', nastya_c1_shram:'smirk', nastya_c2_shram_ride:'smirk', nastya_c3_lake_road:'smirk', nastya_c3_lake_night:'bloody', nastya_c3_shram_texts:'menacing', nastya_c4a_pacany:'smirk', nastya_c4g_cliff:'menacing', nastya_c5g_open:'menacing', nastya_c5a_shram_car:'smirk', nastya_c6g_shram_meet:'smirk', nastya_c6g_cliff:'menacing', nastya_c7g_open:'smirk', nastya_c7g_cliff:'smirk', nastya_c8g_open:'smirk', nastya_c7r_shram_call:'smirk', nastya_c8a_shram_ashot:'smirk', nastya_c8a_cliff_shram:'menacing', nastya_c9a_married_debt:'smirk', nastya_c9g_shram_back:'smirk',
                  nastya_lake_fight:'drunk', nastya_wedding:'party|bloody', nastya_shram:'smirk', nastya_relapse_test:'menacing' } },
       'Тоха':   { dir:'img/char/toha/',  ext:'.jpg', def:'filming', scenes:{} },
       'Сторис': { dir:'img/char/alena/', ext:'.jpg', def:'stories', scenes:{} },   // сторис Дэна с Алёной, сестрой Шрама
@@ -396,6 +396,27 @@ const HEROES = [
       'Адвокат':   { dir:'img/char/lawyer/',       ext:'.jpg', def:'whisper', scenes:{} },
       'Коллектор': { dir:'img/char/collector/',    ext:'.jpg', def:'call',    scenes:{} },
       'Соседка':   { dir:'img/char/neighbor/',     ext:'.jpg', def:'angry',   scenes:{} },
+      // AUTO-ART-START (новые персонажи глав 2–20)
+      'Палыч': { dir:'img/char/palych/', ext:'.jpg', def:'stern', scenes:{nastya_c7a_palych_den:'kind', nastya_c11a_shram_arrest:'kind', nastya_c11a_palych_bear:'kind', nastya_c13j_open:'kind', nastya_c14j_palych:'kind', nastya_c19g_caught:'kind', nastya_c18j_open:'kind', nastya_c9a_palych:'office', nastya_c10a_case:'office', nastya_c10j_palych:'office', nastya_c15j_open:'office', nastya_c16j_palych:'office', nastya_c16r_cliff:'office'} },
+      'Мама Кости': { dir:'img/char/kostya_mom/', ext:'.jpg', def:'cold', scenes:{nastya_c7c_kostya_mom_cry:'soft', nastya_c9c_kostya_mom_blanket:'soft', nastya_c9c_mom_tea:'soft', nastya_c10c_kostya_mom_shop:'soft', nastya_c11c_kostya_mom:'soft', nastya_c11c_kostya_mom_gift:'soft', nastya_c12c_kostya_mom:'soft', nastya_c13c_kostya_mom:'soft', nastya_c15c_kostya_mom:'soft', nastya_c16c_kostya_mom:'soft', nastya_c17c_tamara:'soft', nastya_c20c_tamara:'soft', nastya_c17c_cliff:'festive', nastya_c18c_tamara:'baking'} },
+      'Ашот': { dir:'img/char/ashot/', ext:'.jpg', def:'stern', scenes:{nastya_c6a_ashot_raise:'warm', nastya_c9a_ashot_talk:'warm', nastya_c10a_ashot_job:'warm', nastya_c11a_ashot_gift:'warm', nastya_c11j_ashot:'warm', nastya_c12j_ashot:'warm', nastya_c13a_ashot:'warm', nastya_c14a_ashot:'warm', nastya_c16a_ashot:'warm', nastya_c17j_ashot:'warm', nastya_c18a_ashot:'warm', nastya_c6a_ashot_warn:'worried', nastya_c8a_shram_ashot:'worried', nastya_c9a_ashot_brothers:'worried', nastya_c12a_ashot:'worried'} },
+      'Мать Шрама': { dir:'img/char/shram_mom/', ext:'.jpg', def:'tired', scenes:{nastya_c10g_alena_mom:'firm', nastya_c15g_shram_mom:'firm', nastya_c11g_mothers:'soft', nastya_c13g_grandma:'soft', nastya_c16g_shram_mom:'soft', nastya_c18g_grandma:'soft'} },
+      'Ника': { dir:'img/char/nika/', ext:'.jpg', def:'smirk', scenes:{nastya_c2_cliff:'story', nastya_c5a_nika:'story', nastya_c7a_open:'story', nastya_c15a_cliff:'story', nastya_c15j_cliff:'story', nastya_c16b_cliff:'story', nastya_c16j_nika:'hurt'} },
+      'Дильноза': { dir:'img/char/dilnoza/', ext:'.jpg', def:'warm', scenes:{nastya_c6r_babysit:'worried', nastya_c19r_lost_life:'worried'} },
+      'Вера': { dir:'img/char/vera/', ext:'.jpg', def:'kind', scenes:{nastya_c10h_vera_story:'sad', nastya_c15j_vera:'sad'} },
+      'Баба Шура': { dir:'img/char/babashura/', ext:'.jpg', def:'gossip', scenes:{nastya_c5b_shura:'kind', nastya_c5c_snow:'kind', nastya_c6_shura_scarf:'kind', nastya_c7b_shura_pram:'kind', nastya_c8g_hide:'kind', nastya_c9_easter:'kind', nastya_c13_shura:'kind'} },
+      'Катя': { dir:'img/char/katya/', ext:'.jpg', def:'gossip', scenes:{nastya_c3_shram_school:'mock', nastya_c4_school:'mock', nastya_c4a_school_gate:'mock', nastya_c5c_school_lecture:'mock', nastya_c6g_flowers:'mock', nastya_c6b_katya:'kind', nastya_c7b_open:'kind', nastya_c7b_katya:'kind', nastya_c8b_classmates:'kind', nastya_c11b_katya:'kind', nastya_c12b_katya:'kind'} },
+      'Судья': { dir:'img/char/judge/', ext:'.jpg', def:'stern', scenes:{} },
+      'Гуля': { dir:'img/char/gulya/', ext:'.jpg', def:'kind', scenes:{} },
+      'Баба Нина': { dir:'img/char/babanina/', ext:'.jpg', def:'kind', scenes:{} },
+      'Инспектор': { dir:'img/char/inspector/', ext:'.jpg', def:'stern', scenes:{} },
+      'Сотрудница МФЦ': { dir:'img/char/mfc/', ext:'.jpg', def:'tired', scenes:{} },
+      'Психолог': { dir:'img/char/psych/', ext:'.jpg', def:'calm', scenes:{} },
+      'Дядя Гоша': { dir:'img/char/gosha/', ext:'.jpg', def:'angry', scenes:{} },
+      'Марина': { dir:'img/char/marina/', ext:'.jpg', def:'sly', scenes:{} },
+      'Гена': { dir:'img/char/gena/', ext:'.jpg', def:'menacing', scenes:{} },
+      'Галя': { dir:'img/char/galya/', ext:'.jpg', def:'tired', scenes:{} },
+      // AUTO-ART-END
     },
     extra:[
       {name:'Шрам', emo:'😈', role:'друг Дэна, 20', male:true,
@@ -530,6 +551,7 @@ const CAST = {
   'Вера':       {key:'vera', emo:'🧶', pitch:1.05, rate:1.0},
   'Галя':       {key:'galya', emo:'🧥', pitch:.95, rate:.95},
   'Марина':     {key:'marina', emo:'💄', pitch:1.25, rate:1.1},
+  'Хозяйка салона':{key:'salon', emo:'💅', pitch:1.0, rate:1.05},
   'Судья':      {key:'judge', emo:'⚖️', pitch:.85, rate:.9},
 };
 function cast(sp){
@@ -9917,11 +9939,11 @@ const STORY = [
    r:{t:'«Останься на ужин. Покажешь ей ещё раз»', fx:{g:5,p:-5}, res:'Он остался. Она пошла — теперь к тебе. Четыре шага. Мама смотрела из кухни и молчала. Потом поставила на стол третью тарелку. Без слов.'}},
 
   {id:'nastya_c18b_salon2', hero:'nastya', all:['den_out','route_alone'], none:['shram_knows'], w:77, who:'Салон', av:'💄', bg:'#ffe6f2',
-   lines:[['Марина','Насть. Я открываю второй салон. На Советской. Мне нужен человек на макияж. Постоянно.'],
-          ['Марина','График — два через два. Зарплата плюс процент. Официально. С больничными.'],
+   lines:[['Хозяйка салона','Насть. Я открываю второй салон. На Советской. Мне нужен человек на макияж. Постоянно.'],
+          ['Хозяйка салона','График — два через два. Зарплата плюс процент. Официально. С больничными.'],
           ['Ты','(два через два. А заочка? А дочка? А мама — у неё же смены)']],
    l:{t:'«Беру»', fx:{m:10,n:10,p:-5}, set:['b_job'], res:'Ты взяла. Первый месяц спала по пять часов. Мама ворчала. Но в день зарплаты ты купила ей сапоги. Она примерила и отвернулась к окну. Ты знала — так она плачет.'},
-   r:{t:'«Можно только выходные?»', fx:{m:5,n:-5}, res:'Марина подумала. «Только выходные — свадьбы. Самое денежное. Договорились». Ты работала по субботам и воскресеньям. С понедельника по пятницу — была мамой. Полностью.'}},
+   r:{t:'«Можно только выходные?»', fx:{m:5,n:-5}, res:'Хозяйка подумала. «Только выходные — свадьбы. Самое денежное. Договорились». Ты работала по субботам и воскресеньям. С понедельника по пятницу — была мамой. Полностью.'}},
 
   {id:'nastya_c18b_cliff', hero:'nastya', all:['den_out','route_alone'], none:['shram_knows'], w:78, who:'03:12 ночи', av:'🌡️', bg:'#2a2340',
    lines:[['','Три ночи. Она горит. Градусник: 39,8. Ты дала жаропонижающее час назад. Не помогает.'],
