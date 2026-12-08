@@ -657,7 +657,7 @@ function choose(side){
     }
   }
   if(ch.res){
-    setTimeout(()=>show({nar:true, id:c.id+'_res', who:c.who, av:c.av, bg:c.bg, text:ch.res, mood:reactMood(fx, c.id)}), 260);
+    setTimeout(()=>show({nar:true, id:c.id+'_res', who:c.who, av:c.av, bg:c.bg, text:ch.res, mood:ch.mood || reactMood(fx, c.id)}), 260);
   } else setTimeout(nextCard, 260);
 }
 
