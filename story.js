@@ -574,6 +574,16 @@ const HEROES = [
       'Медсестра': { dir:'img/char/nurse/', ext:'.jpg', def:'stern', scenes:{} },
       'Друг': { dir:'img/char/nurik/', ext:'.jpg', def:'warm', scenes:{nastya_c10r_cliff:'shocked'} },   // Нурик, друг Дэна в Питере
       'Дед Миша': { dir:'img/char/dedmisha/', ext:'.jpg', def:'kind', scenes:{} },
+      'Секретарь': { dir:'img/char/secretary/', ext:'.jpg', def:'stern', scenes:{} },
+      'Продюсер': { dir:'img/char/producer/', ext:'.jpg', def:'sly', scenes:{} },
+      'Учительница': { dir:'img/char/schoolteacher/', ext:'.jpg', def:'kind', scenes:{} },
+      'Водитель': { dir:'img/char/driver/', ext:'.jpg', def:'smirk', scenes:{} },
+      'Юля': { dir:'img/char/yulia/', ext:'.jpg', def:'warm', scenes:{} },
+      'Аптекарша': { dir:'img/char/pharmacist/', ext:'.jpg', def:'kind', scenes:{} },
+      'Соседка Оля': { dir:'img/char/olya/', ext:'.jpg', def:'tired', scenes:{} },
+      'Хозяйка салона': { dir:'img/char/salon/', ext:'.jpg', def:'kind', scenes:{} },
+      'Комментарии': { dir:'img/char/comments/', ext:'.jpg', def:'phone', scenes:{} },
+      'Записка': { dir:'img/char/note/', ext:'.jpg', def:'letter', scenes:{} },
       // AUTO-ART-END
     },
     extra:[
