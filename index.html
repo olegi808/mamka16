@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
-<title>Мамка в 16</title>
+<title>Маме не говори</title>
 <script src="https://telegram.org/js/telegram-web-app.js"></script>
 <style>
   :root{
@@ -97,7 +97,7 @@
 
   .hero{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px;text-align:center}
   .logo{font-size:44px;font-weight:900;line-height:1;letter-spacing:-1px;background:linear-gradient(90deg,#fff,var(--pink2));-webkit-background-clip:text;background-clip:text;color:transparent}
-  .logo small{display:block;font-size:15px;font-weight:600;letter-spacing:2px;color:var(--pink2);-webkit-text-fill-color:var(--pink2);margin-top:6px}
+  .logo small{display:block;font-size:15px;font-weight:600;letter-spacing:.3px;color:var(--pink2);-webkit-text-fill-color:var(--pink2);margin-top:6px}
   .bigemo{font-size:100px;margin:14px 0 4px;filter:drop-shadow(0 10px 30px rgba(255,79,154,.5))}
   .girl{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:14px 16px;width:100%;max-width:330px;text-align:left;font-size:14px;line-height:1.6;margin:12px 0}
   .girl b{color:var(--pink2)}
@@ -159,7 +159,52 @@
   .btns .hint{margin-top:5px;font-size:12px;font-weight:600;opacity:.9}
   .mystock{font-size:13.5px;line-height:1.5;color:#ecd3ee;margin:2px 2px 12px}
   .price.got{background:var(--panel);color:#fff;border:1px solid var(--line)}
-  .endtools{display:flex;gap:10px;margin-bottom:16px}
+  .endtools{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:16px}
+  .endtools .ghost{flex:1 1 44%;width:auto}
+  .chatrow{display:flex;align-items:center;gap:12px;width:100%;text-align:left;color:#fff;background:rgba(255,255,255,.07);border:1px solid var(--line);border-radius:16px;padding:10px 12px;margin-bottom:8px}
+  .chatrow span{flex:1;min-width:0}
+  .chatrow b,.chathead b{display:block;font-size:15px}
+  .chatrow small,.chathead small{display:block;font-size:12.5px;color:#d9b8dc;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .chatrow img,.chathead img,.chatrow i,.chathead i{width:42px;height:42px;border-radius:50%;object-fit:cover;object-position:center 20%;flex:none;display:grid;place-items:center;font-style:normal;font-size:20px;background:rgba(255,255,255,.1)}
+  .chatrow em{width:10px;height:10px;border-radius:50%;background:var(--pink);flex:none}
+  .phonebtn{margin:0 0 10px}
+  .phonebtn em{font-style:normal;font-size:12px;background:var(--pink);border-radius:999px;padding:2px 8px;margin-left:8px}
+  .chathead{display:flex;align-items:center;gap:12px;width:100%;text-align:left;margin-bottom:14px}
+  .chat{width:100%;display:flex;flex-direction:column;gap:7px;margin-bottom:12px;text-align:left;font-size:14.5px;line-height:1.35}
+  .chat .in,.chat .out,.vtext{max-width:86%;padding:8px 12px;border-radius:15px 15px 15px 4px;background:rgba(255,255,255,.12)}
+  .chat .out{align-self:flex-end;background:#8d2f6c;border-radius:15px 15px 4px 15px}
+  .vwrap{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+  .vmsg{display:flex;align-items:center;gap:10px;flex:1;min-width:0;background:rgba(255,255,255,.12);border-radius:15px 15px 15px 4px;padding:9px 13px 9px 9px;color:#fff}
+  .vmsg b{width:34px;height:34px;border-radius:50%;background:var(--pink);flex:none;display:grid;place-items:center}
+  .vmsg b::before{content:'';border-left:11px solid #fff;border-top:7px solid transparent;border-bottom:7px solid transparent;margin-left:3px}
+  .vmsg.on b::before{border:0;width:10px;height:12px;margin:0;background:linear-gradient(90deg,#fff 35%,transparent 35% 65%,#fff 65%)}
+  .vbar{flex:1;height:4px;border-radius:4px;background:rgba(255,255,255,.25);overflow:hidden}
+  .vbar i{display:block;height:100%;width:0;background:#fff}
+  .vshow{background:none;color:#d9b8dc;font-size:12.5px;padding:8px 4px}
+  .vtext{display:none;max-width:100%}
+  .vtext.on{display:block}
+  .reply{border-color:var(--pink2)}
+  .bet{width:100%;text-align:left;border:1px solid var(--line);border-radius:16px;padding:12px 14px;margin:-6px 0 14px;font-size:14px;line-height:1.35}
+  .bet b{display:block;font-size:14.5px}
+  .bet small,.bet span{color:#d9b8dc;font-size:12.5px}
+  .bet div{display:flex;gap:8px;margin-top:9px}
+  .bet button{flex:1;background:var(--panel);border:1px solid var(--line);color:#fff;border-radius:12px;padding:10px 6px;font-size:13.5px;font-weight:700}
+  .clues{width:100%;margin-top:14px}
+  .clue{display:flex;gap:12px;text-align:left;font-size:13.5px;line-height:1.4;padding:10px 0;border-top:1px solid var(--line)}
+  .clue i{font-style:normal;font-size:22px;width:30px;text-align:center;flex:none}
+  .clue b{display:block;font-size:14.5px}
+  .clue.no{color:#b795bb}
+  .reveal{text-align:left;width:100%}
+  .reveal p{margin-bottom:10px}
+  .fork{width:100%;text-align:left;border-top:1px solid var(--line);padding:11px 0 13px;font-size:13.5px;line-height:1.35}
+  .fork small{color:#d9b8dc;font-size:12px}
+  .fork>b{display:block;font-size:15px}
+  .fork.no>b{font-size:13.5px;font-weight:400;color:#b795bb}
+  .fork div{display:flex;gap:8px;margin-top:7px}
+  .fork span{flex:1;padding:9px 10px;border-radius:12px;border:1px dashed var(--line);color:#b795bb}
+  .fork span.on{background:#8d2f6c;border:1px solid transparent;color:#fff}
+  .fork span.she{background:rgba(255,255,255,.12);border:1px solid transparent;color:#fff}
+  .cmp{font-size:56px;font-weight:800;line-height:1.1}
   .endtools .ghost{margin-top:0}
   .adbox{width:100%;aspect-ratio:16/9;background:#000;border-radius:16px;display:grid;place-items:center;font-size:14px;color:#aaa;margin-bottom:14px}
 </style>
@@ -174,7 +219,7 @@
       <button class="pill" id="m-stars" data-go="shop">🔁 0 · 🔮 3</button>
     </div>
     <div class="hero">
-      <div class="logo">МАМКА<br>В 16<small>СИМУЛЯТОР ВЫЖИВАНИЯ</small></div>
+      <div class="logo">МАМЕ<br>НЕ ГОВОРИ<small>Ей 16. На тесте две полоски</small></div>
       <div class="bigemo" id="m-avatar">🤰</div>
       <div class="girl" id="girl"></div>
       <button class="cta" id="btn-cont" style="display:none">▶ Продолжить</button>
@@ -214,7 +259,7 @@
     <div class="head">🏆 Концовки</div>
     <div class="sub">Нажми на закрытую концовку — там намёк, как до неё дойти.</div>
     <div class="scroll">
-      <div class="endtools"><button class="ghost" id="e-path">🗺️ Мой путь</button><button class="ghost" id="e-drafts">✉️ Черновики</button></div>
+      <div class="endtools"><button class="ghost" id="e-path">🗺️ Мой путь</button><button class="ghost" id="e-drafts">✉️ Черновики</button><button class="ghost" id="e-forks">Развилки</button><button class="ghost" id="e-board">Улики</button><button class="ghost" id="e-friend" style="display:none">Сравнить с подругой</button></div>
       <div id="ends-grid"></div></div>
     <nav class="nav">
       <button data-go="menu"><span>🏠</span>Игра</button>
@@ -241,6 +286,7 @@
 
 <script src="story.js"></script>
 <script src="extras_nastya.js"></script>
+<script src="extras_phone.js"></script>
 <script src="story_karina.js"></script>
 <script src="story_alina.js"></script>
 <script src="story_vika.js"></script>
@@ -386,6 +432,7 @@ function markPos(s){ if(s) s.nextId = s.i < STORY.length ? STORY[s.i].id : null;
 function fixPos(s){
   if(!s) return s;
   const near = test => { let best = -1; STORY.forEach((c,j)=>{ if(test(c) && (best<0 || Math.abs(j-s.i) < Math.abs(best-s.i))) best = j; }); return best; };
+  if(s.nextId && hero.moved && hero.moved[s.nextId] && chapNum(s.chap) === 1) s.nextId = hero.moved[s.nextId];   // сцену убрали из главы 1
   if(s.nextId){ const j = near(c => c.id === s.nextId); if(j >= 0) s.i = j; return s; }
   if(s.nextId === null){ s.i = STORY.length; return s; }
   // старое сохранение без id
@@ -415,6 +462,7 @@ let player = null, botName = '', storyOn = false;
 api('/auth').then(r => {
   online = !!(r && r.ok); if(!online) return;
   storyOn = !!r.story;
+  myCode = r.code || ''; if(r.friend && r.friend.code){ meta.friend = r.friend; save('meta', meta); setTimeout(()=>{ if(!document.getElementById('s-game').classList.contains('on')) showFriend(); }, 900); }
   player = r.user; botName = r.bot || ''; if(r.payments) window.M16_PAY = true;
   if(r.bonus > 0){ meta.energy += r.bonus; save('meta', meta); try{ renderMenu(); }catch(e){} setTimeout(()=>toast('👥 +' + r.bonus + ' ⚡ за приглашение', 3000), 800); }
   grantAll(r.items);
@@ -698,6 +746,195 @@ function showDrafts(){
   document.getElementById('m-close').onclick = closeModal;
 }
 
+/* ================= ТЕЛЕФОН НАСТИ =================
+   Сообщения приходят между главами (extras_phone.js). Что прочитано и что отвечено — в S.phone. */
+let voiceAu = null;
+function stopVoiceMsg(){
+  if(voiceAu){ voiceAu.pause(); voiceAu = null; if(curAudio && musicOn) fadeTo(curAudio, MUSIC_VOL, 400); }
+  document.querySelectorAll('.vmsg.on').forEach(x => x.classList.remove('on'));
+}
+function playVoiceMsg(name, el){
+  const was = el.classList.contains('on'); stopVoiceMsg(); if(was) return;
+  const a = voiceAu = new Audio('audio/voice/' + name + '.mp3'), bar = el.querySelector('.vbar i');
+  if(curAudio) fadeTo(curAudio, .06, 200);
+  el.classList.add('on');
+  const fail = ()=>{ if(voiceAu !== a) return; stopVoiceMsg(); el.parentNode.querySelector('.vtext').classList.add('on'); };   // не звучит — показываем текст
+  a.ontimeupdate = ()=>{ if(a.duration) bar.style.width = Math.min(100, a.currentTime/a.duration*100) + '%'; };
+  a.onended = ()=>{ bar.style.width = '0%'; if(voiceAu === a) stopVoiceMsg(); };
+  a.onerror = fail; const p = a.play(); if(p && p.catch) p.catch(fail);
+}
+document.addEventListener('visibilitychange', ()=>{ if(document.hidden) stopVoiceMsg(); });
+const voiceHTML = (name, text) => `<div class="vwrap"><button class="vmsg" data-voice="${name}" aria-label="Голосовое сообщение"><b></b><span class="vbar"><i></i></span></button>
+  <button class="vshow">Текстом</button><div class="vtext">${sub(text)}</div></div>`;
+function bindVoices(){
+  document.querySelectorAll('#sheet [data-voice]').forEach(b => b.onclick = ()=>{ haptic(); playVoiceMsg(b.dataset.voice, b); });
+  document.querySelectorAll('#sheet .vshow').forEach(b => b.onclick = ()=> b.parentNode.querySelector('.vtext').classList.toggle('on'));
+}
+const phoneFor = n => (hero.phone || []).filter(m => m.chap === n && (!m.when || flagsOk(m.when)));
+const phoneNew = n => phoneFor(n).filter(m => !(S.phone && m.id in S.phone)).length;
+function fromPic(sp){ const p = artPic(speakerArt(sp === 'Нурик' ? 'Друг' : sp)); return p ? `<img src="${p}" alt="">` : `<i>${sp === 'Банк' ? '💳' : sp === 'Почта' ? '📦' : /Роддом/.test(sp) ? '🏥' : '👤'}</i>`; }
+function showPhone(n, back){
+  stopVoiceMsg();
+  const list = phoneFor(n);
+  modal(`
+    <h2>Телефон Насти</h2>
+    <p>Пока глава не началась, можно ответить. Ответ останется в истории.</p>
+    ${list.map(m => { const st = S.phone && S.phone[m.id]; return `<button class="chatrow" data-chat="${m.id}">${fromPic(m.from)}
+      <span><b>${spName(m.from)}</b><small>${m.voice ? 'Голосовое сообщение' : sub(m.lines[m.lines.length-1])}</small></span>${st === undefined ? '<em></em>' : ''}</button>`; }).join('')}
+    <button class="ghost" id="m-close">Назад</button>`);
+  document.querySelectorAll('[data-chat]').forEach(b => b.onclick = ()=>{ haptic(); showChat(list.find(m => m.id === b.dataset.chat), ()=> showPhone(n, back)); });
+  document.getElementById('m-close').onclick = back;
+}
+function showChat(m, back){
+  S.phone = S.phone || {};
+  if(!(m.id in S.phone)){ S.phone[m.id] = -1; if(m.clue) findClue(m.clue); saveRun(); }
+  const ans = S.phone[m.id], r = m.re[ans];
+  modal(`
+    <div class="chathead">${fromPic(m.from)}<div><b>${spName(m.from)}</b><small>${m.at}</small></div></div>
+    <div class="chat">
+      ${m.voice ? voiceHTML(m.voice, m.text) : m.lines.map(t => `<div class="in">${sub(t)}</div>`).join('')}
+      ${r ? `<div class="out">${sub(r.t)}</div>${r.back ? `<div class="in">${sub(r.back)}</div>` : ''}` : ''}
+    </div>
+    ${r ? '' : m.re.map((x,i) => `<button class="ghost reply" data-re="${i}">${sub(x.t)}</button>`).join('')}
+    <button class="ghost" id="m-close">${r ? 'Назад' : 'Не отвечать'}</button>`);
+  bindVoices();
+  document.querySelectorAll('[data-re]').forEach(b => b.onclick = ()=>{
+    const i = +b.dataset.re, x = m.re[i]; haptic();
+    if(S.phone[m.id] >= 0) return;
+    S.phone[m.id] = i;
+    for(const k in (x.fx||{})) S.st[k] = Math.max(Math.min(S.st[k], 10), Math.min(Math.max(S.st[k], 90), S.st[k] + x.fx[k]));   // сообщением нельзя проиграть
+    if(x.clue) findClue(x.clue);
+    if(x.later){ S.later = S.later || []; S.later.push(x.later); }
+    saveRun(); updateStats(); stopVoiceMsg(); showChat(m, back);
+  });
+  document.getElementById('m-close').onclick = ()=>{ stopVoiceMsg(); back(); };
+}
+
+/* ================= ТАЙНА СЕРОЙ «ВЕСТЫ» =================
+   Улики копятся между прохождениями (meta.clues). */
+function findClue(id){
+  const c = hero.mystery && hero.mystery.clues.find(x => x.id === id); if(!c) return;
+  meta.clues = meta.clues || []; if(meta.clues.includes(id)) return;
+  meta.clues.push(id); save('meta', meta); haptic('heavy');
+  toast(`${c.e} Новая улика: ${c.t}`, 2800);
+}
+function flagClues(){ if(hero.mystery) hero.mystery.clues.forEach(c => { if(c.flag && S.flags[c.flag]) findClue(c.id); }); }
+function showBoard(back){
+  const my = hero.mystery, got = meta.clues || [], n = my.clues.filter(c => got.includes(c.id)).length, done = meta.mystery === 1;
+  back = typeof back === 'function' ? back : closeModal;
+  modal(`
+    <h2>${my.title}</h2>
+    <p>${done ? 'Тайна раскрыта. Сцену можно посмотреть ещё раз.' : 'Кто-то следит за Настей. Улики сохраняются между прохождениями: на разных дорогах они разные.'}</p>
+    <div class="chapbar"><i style="width:${Math.min(100, Math.round(n/my.need*100))}%"></i></div>
+    <div class="meta">Найдено ${n} из ${my.clues.length}${done ? '' : `. Для разгадки нужно ${my.need}`}</div>
+    ${done ? '<button class="cta" id="m-again">Посмотреть разгадку</button>' : `<button class="${n >= my.guessAt ? 'cta' : 'ghost'}" id="m-guess" ${n >= my.guessAt ? '' : 'disabled style="opacity:.5"'}>${n >= my.guessAt ? 'Назвать, кто это' : `Назвать, кто это: с ${my.guessAt} улик`}</button>`}
+    <div class="clues">${my.clues.map(c => got.includes(c.id) ? `<div class="clue"><i>${c.e}</i><span><b>${c.t}</b>${c.d}</span></div>`
+      : `<div class="clue no"><i>?</i><span><b>Глава ${c.chap}</b>${c.hint}</span></div>`).join('')}</div>
+    <button class="ghost" id="m-close">Закрыть</button>`);
+  const g = document.getElementById('m-guess'), a = document.getElementById('m-again');
+  if(g && n >= my.guessAt) g.onclick = ()=> showGuess(back);
+  if(a) a.onclick = ()=> showReveal(back);
+  document.getElementById('m-close').onclick = back;
+}
+function showGuess(back){
+  const my = hero.mystery;
+  modal(`
+    <h2>Кто сидит в «Весте»?</h2>
+    ${my.suspects.map((s,i) => `<button class="ghost" data-sus="${i}">${s.t}</button>`).join('')}
+    <button class="ghost" id="m-close">Ещё подумаю</button>`);
+  document.getElementById('m-close').onclick = ()=> showBoard(back);
+  document.querySelectorAll('[data-sus]').forEach(b => b.onclick = ()=>{
+    const s = my.suspects[b.dataset.sus], n = my.clues.filter(c => (meta.clues||[]).includes(c.id)).length; haptic();
+    if(s.yes && n >= my.need) return showReveal(back);
+    modal(`<h2>${s.yes ? 'Похоже на правду' : 'Не сходится'}</h2><p>${s.yes ? my.almost : s.no}</p>
+      ${s.yes ? `<div class="meta">Улик: ${n} из ${my.need}</div>` : ''}
+      <button class="cta" id="m-close">К уликам</button>`);
+    document.getElementById('m-close').onclick = ()=> showBoard(back);
+  });
+}
+function showReveal(back){
+  const my = hero.mystery, first = meta.mystery !== 1;
+  if(first){ meta.mystery = 1; meta.chances = (meta.chances||0) + 1; save('meta', meta); haptic('heavy'); }
+  modal(`
+    <h2>${my.title}: разгадка</h2>
+    <div class="reveal">${my.reveal.map(t => `<p>${t}</p>`).join('')}</div>
+    <div class="chat">${voiceHTML(my.voice, my.text)}</div>
+    <div class="meta">Эта сцена стоит отдельно: твою историю она не меняет.${first ? ' В подарок за разгадку: 🔁 1' : ''}</div>
+    <button class="ghost" id="m-close">Закрыть</button>`);
+  bindVoices();
+  document.getElementById('m-close').onclick = ()=>{ stopVoiceMsg(); try{ renderMenu(); }catch(e){} (back || closeModal)(); };
+}
+
+/* ================= СТАВКИ ================= */
+function betHTML(nx){
+  const b = hero.bets && nx && hero.bets[nx.id]; if(!b) return '';
+  if(S.bet && S.bet.id === nx.id) return `<div class="bet"><b>${b[0]}</b><span>Твой ответ: ${b[1][S.bet.a]}. Скоро узнаешь</span></div>`;
+  if((meta.bets||{})[nx.id]) return '';   // на этот вопрос уже отвечала в прошлый раз
+  return `<div class="bet"><b>${b[0]}</b><small>Угадаешь — получишь 🔮 1</small><div><button data-bet="0">${b[1][0]}</button><button data-bet="1">${b[1][1]}</button></div></div>`;
+}
+function settleBet(cardId){
+  if(!S.bet || S.bet.id !== cardId) return;
+  const b = hero.bets[cardId], win = S.bet.a === b[2]; S.bet = null;
+  if(win){ meta.hints = (meta.hints||0) + 1; save('meta', meta); }
+  toast(win ? '🎯 Угадала! +1 🔮' : `🎯 Не угадала. Верный ответ: ${b[1][b[2]]}`, 2800);
+}
+
+/* ================= КАРТА РАЗВИЛОК ================= */
+function markFork(cardId, side){
+  if(side === 's') side = hero.timed && hero.timed[cardId] ? hero.timed[cardId][0] : 'l';
+  if(!(hero.forks||[]).some(f => f[0] === cardId)) return;
+  meta.forks = meta.forks || {}; const k = cardId + ':' + side; if(meta.forks[k]) return;
+  meta.forks[k] = 1; save('meta', meta);
+}
+function showForks(){
+  const r = loadRun(); ((r && r.S.log) || []).forEach(x => { if(x.card && x.side) markFork(x.card, x.side); });   // решения из начатой истории
+  const seen = meta.forks || {}; let ch = 1, open = 0; const nums = {};
+  STORY.forEach(c => { if(c.hero !== hero.id) return; if(c.chap) ch = chapNum(c.chap); nums[c.id] = ch; });
+  const rows = hero.forks.map(f => {
+    const c = STORY.find(x => x.id === f[0]), L = seen[f[0]+':l'], R = seen[f[0]+':r'];
+    open += (L ? 1 : 0) + (R ? 1 : 0);
+    if(!L && !R) return `<div class="fork no"><small>Глава ${nums[f[0]]}</small><b>Развилка, до которой ты ещё не дошла</b></div>`;
+    const cell = (on, ch, hint) => on ? `<span class="on">${plainEnd(sub(ch.t))}</span>` : `<span>${hint}</span>`;
+    return `<div class="fork"><small>Глава ${nums[f[0]]}</small><b>${f[1]}</b><div>${cell(L, c.l, f[2])}${cell(R, c.r, f[3])}</div></div>`;
+  }).join('');
+  modal(`
+    <h2>Карта развилок</h2>
+    <p>Яркое — где ты была. Серое — куда ещё не свернула. Открыто ${open} из ${hero.forks.length*2}.</p>
+    ${rows}
+    <button class="ghost" id="m-path">Вернуться к главе</button>
+    <button class="ghost" id="m-close">Закрыть</button>`);
+  document.getElementById('m-path').onclick = showPath;
+  document.getElementById('m-close').onclick = closeModal;
+}
+
+/* ================= СРАВНЕНИЕ С ПОДРУГОЙ ================= */
+let myCode = '';
+function showFriend(){
+  const fr = meta.friend;
+  const link = `https://t.me/${botName}?startapp=cmp_${myCode}`;
+  modal(`
+    <h2>Сравнить с подругой</h2>
+    <div id="m-cmp">${fr ? '<p>Сравниваю…</p>' : '<p>Отправь ссылку. Подруга откроет игру и увидит, в чём вы совпали. По этой ссылке видны твои решения в игре.</p>'}</div>
+    <button class="cta" id="m-send">Отправить ссылку</button>
+    <button class="ghost" id="m-close">Закрыть</button>`);
+  document.getElementById('m-close').onclick = closeModal;
+  document.getElementById('m-send').onclick = ()=>{
+    const url = `https://t.me/share/url?url=${encodeURIComponent(link)}&text=${encodeURIComponent('Я прошла эту историю по-своему. А ты бы как решила? Сравним')}`;
+    try{ tg && tg.openTelegramLink ? tg.openTelegramLink(url) : window.open(url, '_blank'); }catch(e){}
+  };
+  if(!fr) return;
+  api('/compare', {hero: hero.id, code: fr.code}).then(r => {
+    const el = document.getElementById('m-cmp'); if(!el) return;
+    const esc = t => String(t).replace(/[<>&"]/g, x => ({'<':'&lt;','>':'&gt;','&':'&amp;','"':'&quot;'}[x])), name = esc((r && r.name) || fr.name || 'Подруга');
+    if(!r){ el.innerHTML = '<p>Не получилось сравнить. Попробуй позже.</p>'; return; }
+    if(r.pct == null){ el.innerHTML = `<p>${name} и ты: общих решений пока ${r.common}. Нужно хотя бы ${r.need}. Сыграй ещё пару глав.</p>`; return; }
+    const lab = (c, s) => plainEnd(sub(s === 's' ? 'Промолчать' : c[s].t)).replace(/[«»]/g, '');
+    el.innerHTML = `<div class="cmp">${r.pct}%</div><p>Ты и ${name}: столько решений совпало. Общих развилок: ${r.common}.</p>` + r.diff.map(d => {
+      const c = STORY.find(x => x.id === d.card); if(!c || !c.l) return '';
+      return `<div class="fork"><small>${sub(c.who||'')}</small><div><span class="on">Ты: ${lab(c, d.me)}</span><span class="she">${name}: ${lab(c, d.she)}</span></div></div>`; }).join('');
+  });
+}
+
 // граница главы: показать «Глава пройдена» и взять ⚡ за следующую
 function chapterGate(nextChap){
   S.gate = nextChap; saveRun();
@@ -708,10 +945,13 @@ function chapterGate(nextChap){
   const keys = hero.keyFlags || [];
   const turn = (S.log||[]).filter(x => x.chap === S.chap && x.set.some(f => keys.includes(f))).pop();   // главное решение главы
   const draft = openDraft(n);
+  flagClues();
+  const mail = phoneFor(n).length, fresh = phoneNew(n), again = ()=> chapterGate(nextChap);
   const poll = turn && turn.card ? turn : (S.log||[]).filter(x => x.chap === S.chap && x.poll).pop();   // чей процент показать
   syncState(teaser);
   const go_on = ()=>{
     paidChaps[nextChap] = 1; S.gate = null;
+    if(S.later && S.later.length) S.laterWait = 1;   // ответ из телефона сработает сразу после первой сцены
     chapStart = markPos(JSON.parse(JSON.stringify(S)));   // точка для «начать главу заново»
     addSnap(nextChap); track('chapter', {result:'ch' + chapNum(nextChap)});
     closeModal(); nextCard();
@@ -722,10 +962,15 @@ function chapterGate(nextChap){
     ${turn ? `<div class="meta">🧭 Ты выбрала: «${turn.t.replace(/[«»]/g,'')}». Это решение ещё вернётся.</div>` : ''}
     <div class="meta" id="m-pct" style="display:none"></div>
     <div class="nextchap"><b>${(next[0]||'').trim()}. ${(next[1]||'').trim()}</b>${teaser ? `<span>${teaser}</span>` : ''}</div>
+    ${betHTML(nx)}
+    ${mail ? `<button class="ghost phonebtn" id="m-phone">Телефон Насти${fresh ? `<em>${fresh}</em>` : ''}</button>` : ''}
     <button class="cta gold" id="m-next">Что дальше?${noCost ? '' : royal ? ' · 👑' : ' · ⚡' + CHAPTER_COST}</button>
     ${draft ? `<button class="ghost" id="m-draft">✉️ Дэн набрал и не отправил…</button>` : ''}
     <button class="ghost" id="m-later">Продолжу позже</button>
     ${noCost ? '' : `<div class="meta" style="margin:10px 0 0">${royal ? 'Подписка: главы без энергии' : `У тебя ${energyLabel()}`}</div>`}`);
+  if(mail) document.getElementById('m-phone').onclick = ()=>{ haptic(); showPhone(n, again); };
+  document.querySelectorAll('[data-bet]').forEach(b => b.onclick = ()=>{
+    S.bet = {id:nx.id, a:+b.dataset.bet}; meta.bets = Object.assign({}, meta.bets, {[nx.id]:1}); save('meta', meta); saveRun(); haptic(); again(); });
   if(poll) sendChoice(poll).then(p => { const el = document.getElementById('m-pct'); if(p == null || !el || !S || S.gate !== nextChap) return;
     el.textContent = poll === turn ? `👥 Так же поступили ${p}% игроков` : `👥 «${poll.t.replace(/[«»]/g,'')}» — так же поступили ${p}% игроков`; el.style.display = ''; });
   document.getElementById('m-next').onclick = ()=>{
@@ -742,6 +987,12 @@ function nextBeatW(){
 }
 
 function nextCard(){
+  // последствие ответа из телефона: показываем после первой сцены главы
+  if(S.laterWait !== undefined && S.later && S.later.length && !S.gate){
+    if(S.laterWait > 0) S.laterWait--;
+    else { const t = S.later.shift(); if(!S.later.length) delete S.laterWait;
+      return show({nar:true, title:'Из телефона', id:'phone_res', who:'Телефон', av:'📱', bg:'#e6ebff', text:t, mood:'thoughtful'}); }
+  }
   // бытовая сцена между главными
   if(S.fill>0){
     S.fill--;
@@ -803,7 +1054,7 @@ function choose(side){
   for(const f of (ch.set||[])) if(hero.remember && hero.remember[f] && !S.flags[f]){
     S.mem = S.mem || {}; S.mem[f] = {t:sub(ch.t), n:S.log.length, c:S.count||0}; mem = mem || hero.remember[f];
   }
-  S.count = (S.count||0) + 1;
+  S.count = (S.count||0) + 1; markFork(c.id, side); settleBet(c.id);
   [...(ch.set||[]),...(both.set||[])].forEach(f=>S.flags[f]=1);
   (ch.unset||[]).forEach(f=>{ delete S.flags[f]; });
   if(ch.baby) S.baby = ch.baby;
@@ -1140,7 +1391,7 @@ function renderCard(){
 
   if(c.nar){
     art.innerHTML = artHTML(c);
-    body.innerHTML = `<div class="then">${c.cold ? 'НО СНАЧАЛА' : 'ЧТО БЫЛО ДАЛЬШЕ'}</div><div>${sub(c.text)}</div>${c.mem ? `<div class="mem">👁 ${sub(c.mem)}</div>` : ''}${c.turn ? '<div class="turn">🧭 Это решение повернёт историю</div>' : ''}`;
+    body.innerHTML = `<div class="then">${c.title ? c.title.toUpperCase() : c.cold ? 'НО СНАЧАЛА' : 'ЧТО БЫЛО ДАЛЬШЕ'}</div><div>${sub(c.text)}</div>${c.mem ? `<div class="mem">👁 ${sub(c.mem)}</div>` : ''}${c.turn ? '<div class="turn">🧭 Это решение повернёт историю</div>' : ''}`;
     hintBtn(null);
     bl.classList.add('hide'); br.textContent = 'Дальше →'; br.disabled = false;
     speak('', sub(c.text));
@@ -1577,7 +1828,7 @@ async function drawCard(e, mood, pct){
   y = wrap(e.d, 42, 400, '#ecd3ee', y + 4, 1.35, 4);
   if(pct != null) y = wrap(`Такую получили ${pct}% игроков`, 42, 700, '#ffc83d', y + 24, 1.2, 1);
   wrap('А как бы решила ты?', 46, 700, '#ffffff', 1745, 1.2, 1);
-  wrap('Мамка в 16' + (botName ? ' · @' + botName : ''), 40, 600, '#ff8fb8', 1815, 1.2, 1);
+  wrap('Маме не говори' + (botName ? ' · @' + botName : ''), 40, 600, '#ff8fb8', 1815, 1.2, 1);
   return cv;
 }
 async function shareCard(e, mood, pct){
@@ -1585,13 +1836,13 @@ async function shareCard(e, mood, pct){
   const box = document.getElementById('scard'), close = ()=>{ box.classList.remove('on'); box.innerHTML = ''; };
   let cv; try{ cv = await drawCard(e, mood, pct); }catch(err){ return share(e); }
   const url = cv.toDataURL('image/jpeg', .85), blob = await new Promise(r => cv.toBlob(r, 'image/jpeg', .85));
-  const file = blob && window.File ? new File([blob], 'mamka16.jpg', {type:'image/jpeg'}) : null;
+  const file = blob && window.File ? new File([blob], 'mame-ne-govori.jpg', {type:'image/jpeg'}) : null;
   const canStory = storyOn && tg && tg.shareToStory && (!tg.isVersionAtLeast || tg.isVersionAtLeast('7.8'));
   let canFile = false; try{ canFile = !!(file && navigator.canShare && navigator.canShare({files:[file]})); }catch(err){}
   box.innerHTML = `<img src="${url}" alt="Карточка концовки">
     ${canStory ? '<button class="cta" id="sc-story">Выложить в сторис</button>' : ''}
     ${canFile ? `<button class="${canStory?'ghost':'cta'}" id="sc-file">Отправить картинку</button>` : ''}
-    ${canStory || canFile ? '' : '<a class="cta" id="sc-save" download="mamka16.jpg" style="text-align:center;text-decoration:none">Сохранить картинку</a>'}
+    ${canStory || canFile ? '' : '<a class="cta" id="sc-save" download="mame-ne-govori.jpg" style="text-align:center;text-decoration:none">Сохранить картинку</a>'}
     <button class="ghost" id="sc-text">Отправить текстом</button>
     <button class="ghost" id="sc-close">Закрыть</button>`;
   box.classList.add('on');
@@ -1659,6 +1910,8 @@ function renderEnds(){
   document.querySelectorAll('[data-end]').forEach(el=> el.onclick = ()=>{ haptic(); showEndInfo(el.dataset.end); });
   document.querySelectorAll('[data-hint]').forEach(el=> el.onclick = ()=>{ haptic(); showEndHint(el.dataset.hint); });
   document.getElementById('e-path').onclick = ()=>{ haptic(); showPath(); };
+  const tool = (id, on, fn) => { const b = document.getElementById(id); b.style.display = on ? '' : 'none'; b.onclick = ()=>{ haptic(); fn(); }; };
+  tool('e-forks', !!hero.forks, showForks); tool('e-board', !!hero.mystery, showBoard); tool('e-friend', !!(online && botName && myCode && hero.id === 'nastya'), showFriend);
   const dr = document.getElementById('e-drafts'); dr.style.display = hero.drafts ? '' : 'none'; dr.onclick = ()=>{ haptic(); showDrafts(); };
 }
 const endHint = id => { const h = HEROES.find(x => x.endHints && x.endHints[id]); return h ? h.endHints[id] : ''; };
