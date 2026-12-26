@@ -7,7 +7,7 @@
 <script src="https://telegram.org/js/telegram-web-app.js"></script>
 <script>
 // телефон мог открыть старую копию игры из памяти: сверяемся с version.txt и, если вышла новая, перезагружаемся (номер ставит stamp.py)
-window.M16_VER = '20261226224647';
+window.M16_VER = '20261226234044';
 if(/^http/.test(location.protocol)) fetch('version.txt?' + Date.now(), {cache:'no-store'}).then(r => r.ok ? r.text() : '').then(v => {
   v = v.trim(); const u = new URL(location.href), g = document.getElementById('s-game');
   if(!/^\d{14}$/.test(v) || v === window.M16_VER || u.searchParams.get('v') === v || (g && g.classList.contains('on'))) return;
@@ -51,8 +51,20 @@ if(/^http/.test(location.protocol)) fetch('version.txt?' + Date.now(), {cache:'n
   .deck{position:relative;width:100%;max-width:360px;flex:1;min-height:0}
   .card{position:absolute;inset:0;background:var(--card);color:var(--ink);border-radius:24px;box-shadow:0 20px 50px rgba(0,0,0,.45);display:flex;flex-direction:column;overflow:hidden;touch-action:manipulation;user-select:none;will-change:transform}
   .card.back{transform:scale(.95) translateY(10px);opacity:.45}
-  .card .art .heroart{object-position:center 28%;animation:kb 18s ease-in-out infinite alternate;transform-origin:50% 35%}
-  @keyframes kb{from{transform:scale(1.02)}to{transform:scale(1.12) translateY(-2%)}}
+  .card .art .heroart{object-position:center 28%;animation:kb var(--kt,18s) ease-in-out infinite alternate;transform-origin:50% 35%}
+  @keyframes kb{from{transform:scale(var(--z0,1.02))}to{transform:scale(var(--z1,1.12)) translateY(-2%)}}
+  .card .art.big{--z1:1.34;--kt:22s}
+  .card .art .heroart.close{--z0:1.5;--z1:1.6;transform-origin:var(--cx,46%) 24%}
+  .card .art.big .heroart.close{--z1:1.78}
+  .card .art.night::before{content:'';position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(180deg,rgba(12,10,48,.42),rgba(20,10,40,.12) 60%,rgba(12,6,30,.38));}
+  .wx{position:absolute;inset:-30% -10%;z-index:1;pointer-events:none}
+  .wx.rain{opacity:.5;background-image:repeating-linear-gradient(101deg,transparent 0 13px,rgba(200,215,255,.5) 13px 14px,transparent 14px 31px),repeating-linear-gradient(101deg,transparent 0 23px,rgba(200,215,255,.35) 23px 24px,transparent 24px 47px);-webkit-mask-image:repeating-linear-gradient(11deg,#000 0 16px,transparent 22px 44px);mask-image:repeating-linear-gradient(11deg,#000 0 16px,transparent 22px 44px);animation:rain .42s linear infinite}
+  @keyframes rain{from{transform:translate3d(9px,-44px,0)}to{transform:translate3d(0,0,0)}}
+  .wx.snow{background-image:radial-gradient(circle,#fff 0 1.6px,transparent 2.4px),radial-gradient(circle,rgba(255,255,255,.85) 0 1.1px,transparent 1.9px),radial-gradient(circle,rgba(255,255,255,.7) 0 2.2px,transparent 3.2px);background-size:90px 90px,60px 60px,140px 140px;background-position:10px 20px,40px 0,70px 90px;opacity:.85;animation:snow 14s linear infinite}
+  @keyframes snow{to{background-position:46px 380px,10px 180px,140px 510px}}
+  .card.shake{animation:shake .5s ease-in-out}
+  @keyframes shake{15%{transform:translate(-7px,3px) rotate(-.6deg)}30%{transform:translate(7px,-3px) rotate(.6deg)}48%{transform:translate(-5px,-2px)}66%{transform:translate(4px,2px)}84%{transform:translate(-2px,0)}}
+  @media (prefers-reduced-motion:reduce){.wx,.card.shake,.card .art .heroart{animation:none}}
   .bigemo .avatar{width:150px;height:150px;border-radius:50%;object-fit:cover;object-position:center 25%;border:3px solid var(--pink2);display:block}
   .card .art{flex:0 0 40%;position:relative;overflow:hidden;display:grid;place-items:end center}
   .card .art .emo{font-size:84px;line-height:1;margin-bottom:10px;animation:breathe 4s ease-in-out infinite;transform-origin:50% 100%}
@@ -147,6 +159,24 @@ if(/^http/.test(location.protocol)) fetch('version.txt?' + Date.now(), {cache:'n
   .toast.on{opacity:1}
   .chapbar{width:100%;height:6px;border-radius:6px;background:rgba(255,255,255,.12);overflow:hidden;margin-bottom:8px}
   .chapbar i{display:block;height:100%;border-radius:6px;background:var(--pink)}
+  .yr{width:100%;text-align:left}
+  .yr-k{text-align:center;font-size:12px;font-weight:700;color:#ffb3d1}
+  .yr h2{text-align:center;margin-bottom:4px}
+  .yr-h{font-weight:800;font-size:15px;margin:20px 0 10px}
+  .yr-s{display:flex;gap:12px;align-items:center;margin-bottom:10px}
+  .yr-s img{width:74px;height:54px;border-radius:12px;object-fit:cover;object-position:center 28%;flex:none}
+  .yr-s i{display:block;font-style:normal;font-size:12px;color:#d9b8dc}
+  .yr-s b{font-size:14.5px;line-height:1.3}
+  .yr-p{display:grid;grid-template-columns:repeat(3,1fr);gap:14px 8px;text-align:center}
+  .yr-p img,.yr-p em{display:block;width:62px;height:62px;margin:0 auto 6px;border-radius:50%;object-fit:cover;object-position:center 20%;font-style:normal;font-size:40px;line-height:62px}
+  .yr-p b{display:block;font-size:13.5px}
+  .yr-p span{display:block;font-size:12px;line-height:1.3;color:#d9b8dc}
+  .yr-p .far img,.yr-p .far em{filter:grayscale(1);opacity:.45}
+  .yr-o{background:rgba(255,255,255,.07);border-radius:14px;padding:10px 13px;margin-bottom:8px}
+  .yr-o b{display:block;font-size:14px}
+  .yr-o span{font-size:13.5px;color:#ecd3ee}
+  .yr-l{margin:20px 0 18px;padding:16px;border-radius:16px;background:#fff4e6;color:#4a2f50;font-size:15px;line-height:1.45}
+  .yr-l i{display:block;font-style:normal;font-size:12px;color:#8a6a78;margin-bottom:6px}
   .nextchap{width:100%;text-align:left;background:rgba(255,255,255,.07);border:1px solid var(--line);border-radius:16px;padding:13px 15px;margin-bottom:16px;line-height:1.4}
   .nextchap b{display:block;font-size:16px}
   .nextchap span{display:block;margin-top:5px;font-size:14.5px;color:#ecd3ee}
@@ -285,7 +315,7 @@ if(/^http/.test(location.protocol)) fetch('version.txt?' + Date.now(), {cache:'n
     <div class="head">🏆 Концовки</div>
     <div class="sub">Нажми на закрытую концовку — там намёк, как до неё дойти.</div>
     <div class="scroll">
-      <div class="endtools"><button class="ghost" id="e-path">🗺️ Мой путь</button><button class="ghost" id="e-drafts">✉️ Черновики</button><button class="ghost" id="e-forks">Развилки</button><button class="ghost" id="e-board">Улики</button><button class="ghost" id="e-friend" style="display:none">Сравнить с подругой</button></div>
+      <div class="endtools"><button class="ghost" id="e-path">🗺️ Мой путь</button><button class="ghost" id="e-year">📖 Мой год</button><button class="ghost" id="e-drafts">✉️ Черновики</button><button class="ghost" id="e-forks">Развилки</button><button class="ghost" id="e-board">Улики</button><button class="ghost" id="e-friend" style="display:none">Сравнить с подругой</button></div>
       <div id="ends-grid"></div></div>
     <nav class="nav">
       <button data-go="menu"><span>🏠</span>Игра</button>
@@ -310,18 +340,21 @@ if(/^http/.test(location.protocol)) fetch('version.txt?' + Date.now(), {cache:'n
   <div class="toast" id="toast"></div>
 </div>
 
-<script src="story.js?v=20261226224647"></script>
-<script src="extras_nastya.js?v=20261226224647"></script>
-<script src="extras_phone.js?v=20261226224647"></script>
-<script src="extras_bridge.js?v=20261226224647"></script>
-<script src="thumbs.js?v=20261226224647"></script>
+<script src="story.js?v=20261226234044"></script>
+<script src="extras_nastya.js?v=20261226234044"></script>
+<script src="extras_phone.js?v=20261226234044"></script>
+<script src="extras_bridge.js?v=20261226234044"></script>
+<script src="extras_memory.js?v=20261226234044"></script>
+<script src="extras_places.js?v=20261226234044"></script>
+<script src="extras_year.js?v=20261226234044"></script>
+<script src="thumbs.js?v=20261226234044"></script>
 <!-- Карина, Алина и Вика отложены: чтобы вернуть, подключить их файлы и убрать отбор героинь ниже
 <script src="story_karina.js"></script>
 <script src="story_alina.js"></script>
 <script src="story_vika.js"></script>
 -->
 <script>HEROES.splice(0, HEROES.length, ...HEROES.filter(h => h.id === 'nastya'));</script>
-<script src="music.js?v=20261226224647"></script>
+<script src="music.js?v=20261226234044"></script>
 <script>
 /* =====================================================================
    ПЕРСОНАЖИ
@@ -523,7 +556,7 @@ function askWrite(){   // один раз спрашиваем, можно ли 
 function invite(){
   if(!(online && player && botName)){ toast('🔗 Приглашения работают, когда игра открыта в Telegram'); return; }
   const link = `https://t.me/${botName}?startapp=ref_${player.id}`;
-  const text = 'Играю в «Мамку в 16» — залетай, нам обеим дадут по +3 ⚡';
+  const text = 'Играю в «Маме не говори» — залетай, нам обеим дадут по +3 ⚡';
   const share = `https://t.me/share/url?url=${encodeURIComponent(link)}&text=${encodeURIComponent(text)}`;
   try{ tg && tg.openTelegramLink ? tg.openTelegramLink(share) : window.open(share, '_blank'); }
   catch(e){ navigator.clipboard && navigator.clipboard.writeText(link); toast('🔗 Ссылка скопирована'); }
@@ -1073,6 +1106,7 @@ function choose(side){
   S.log = S.log || [];
   S.log.push({who:sub(c.who||''), t:sub(ch.t), fx, set:[...(ch.set||[]),...(both.set||[])], chap:S.chap, card:c.id, side, poll: timed || /_cliff/.test(c.id) ? 1 : 0});
   if(S.log.length>80) S.log.shift();
+  noteYear(c, ch, side);
   for(const k in fx){
     const lo = love?10:0, hi = love?90:100;
     S.st[k] = Math.max(lo, Math.min(hi, S.st[k]+fx[k]));
@@ -1087,6 +1121,7 @@ function choose(side){
   for(const f of (ch.set||[])) if(hero.remember && hero.remember[f] && !S.flags[f]){
     S.mem = S.mem || {}; S.mem[f] = {t:sub(ch.t), n:S.log.length, c:S.count||0}; mem = mem || hero.remember[f];
   }
+  for(const f of (ch.set||[])) if((hero.rememberQuiet||[]).includes(f)){ S.mem = S.mem || {}; S.mem[f] = S.mem[f] || {t:sub(ch.t), n:S.log.length, c:S.count||0}; }
   S.count = (S.count||0) + 1; markFork(c.id, side); settleBet(c.id);
   [...(ch.set||[]),...(both.set||[])].forEach(f=>S.flags[f]=1);
   (ch.unset||[]).forEach(f=>{ delete S.flags[f]; });
@@ -1174,8 +1209,8 @@ function startTimer(c, my, card){
   }, 100);
 }
 document.addEventListener('visibilitychange', ()=>{
-  if(document.hidden){ if(curAudio) curAudio.pause(); syncState(); }
-  else if(musicOn && curAudio) curAudio.play().catch(()=>{});
+  if(document.hidden){ if(curAudio) curAudio.pause(); if(amb) amb.pause(); syncState(); }
+  else if(musicOn){ if(curAudio) curAudio.play().catch(()=>{}); if(amb && ambKey) amb.play().catch(()=>{}); }
 });
 const CHAP_MUSIC = ['love','shock','drama','birth','life']; // Глава 1..5
 const MUSIC_VOL = 0.45, FADE_MS = 1500;
@@ -1209,6 +1244,27 @@ function playMusic(key){
   a.play().then(()=> fadeTo(a, MUSIC_VOL, FADE_MS)).catch(()=>{ /* браузер ждёт нажатия — запустим при первом клике */ });
   curAudio = a;
 }
+/* ---------- тихий звук места: двор, больница, поезд, дождь ---------- */
+const AMB_VOL = .5;   // сами файлы уже сделаны тише музыки
+let amb = null, ambKey = '';
+function ambOf(c){
+  if(!c || !hero || !hero.placeAmb) return '';
+  const p = placeOf(c); if(p && hero.placeAmb[p]) return hero.placeAmb[p];
+  return isNight(c) ? 'night' : '';
+}
+function ambient(c){ playAmb(ambOf(c)); }
+function playAmb(key){
+  if(key === ambKey) return; ambKey = key;
+  if(amb) fadeTo(amb, 0, 500, startAmb); else startAmb();
+}
+function startAmb(){
+  if(!ambKey || !musicOn){ if(amb) amb.pause(); return; }
+  if(!amb){ amb = new Audio(); amb.loop = true; }   // один на всю игру: на айфоне новый звук без нажатия не запустится
+  const src = 'audio/amb_' + ambKey + '.mp3';
+  if(amb.dataset.src !== src){ amb.dataset.src = src; amb.src = src; }
+  amb.volume = 0;
+  amb.play().then(()=> fadeTo(amb, AMB_VOL, 900)).catch(()=>{});
+}
 function sceneMusic(){
   if(!S) return 'menu';
   if(S.card && S.card.music) return S.card.music;          // можно задать сцене music:'drama'
@@ -1219,6 +1275,7 @@ function setMusic(on){
   musicOn = on; save('music', on);
   document.querySelectorAll('.music-btn').forEach(b=> b.textContent = on ? '🎵' : '🔇');
   const k = curTrack || 'menu';
+  startAmb();
   if(on){ curTrack = ''; playMusic(k); }
   else { if(heart){ heart.pause(); heart = null; } const old = curAudio; curAudio = null; if(old) fadeTo(old, 0, 400, ()=>old.pause()); if(window.Synth) Synth.stop(); }
 }
@@ -1226,6 +1283,7 @@ function setMusic(on){
 document.addEventListener('pointerdown', ()=>{
   if(window.Synth) Synth.resume();
   if(musicOn && curAudio && curAudio.paused) curAudio.play().then(()=>fadeTo(curAudio, MUSIC_VOL, FADE_MS)).catch(()=>{});
+  if(musicOn && ambKey && amb && amb.paused) startAmb();
 }, {capture:true});
 
 /* ================= КТО ЕСТЬ КТО ================= */
@@ -1360,17 +1418,33 @@ function speakerArt(sp){
   if(ga && (sp==='{g}' || (ga.alias||[]).includes(sp))) return ga;
   return (hero.castArt && hero.castArt[sp]) || null;
 }
+// место, где идёт сцена (extras_places.js)
+function placeOf(c){
+  const p = hero.places && hero.places[c.id.replace(/_res$/,'')]; if(!p) return '';
+  const m = /^\?([^:]+):([^|]*)\|(.*)$/.exec(p); return m ? (flagsOk(m[1]) ? m[2] : m[3]) : p;
+}
+const placePic = p => 'img/place/' + p + '.jpg';
+// в начале сцены и пока рассказывают про обстановку — видно место; когда речь о Насте — её лицо крупно
+function showPlace(c, sp, n, txt){
+  if(c.nar || sp) return false;
+  return !n || !/(^|[^а-яё])(ты|тебя|тебе|тобой)([^а-яё]|$)/i.test(txt || '');
+}
+const isNight = c => /ноч|(^|[^\d])(0[0-5]|2[2-3]):\d\d/i.test(sub(c.who||''));
+const isBig = c => /_cliff/.test(c.id) || !!(hero.timed && hero.timed[c.id]) || (hero.forks||[]).some(f => f[0] === c.id);
 // n — какая по счёту реплика этого персонажа в сцене; эмоция может быть «caring|hopeful» — по одной на реплику
-function artHTML(c, sp, n){
+function artHTML(c, sp, n, txt){
   // говорит персонаж со своими иллюстрациями — показываем его эмоцию в этой сцене, иначе — героиню
   const sa = speakerArt(sp);
   const guySpeaks = !!sa;
   const moods = String((sa && sa.scenes[c.id.replace(/_res$/,'')]) || (sa && sa.def) || '').split('|');
-  const ha = sa ? artFile(sa, moods[Math.min(n || 0, moods.length - 1)]) : heroArt(c);
+  const place = placeOf(c), here = place && !sa && showPlace(c, sp, n, txt);
+  const ha = sa ? artFile(sa, moods[Math.min(n || 0, moods.length - 1)]) : here ? placePic(place) : heroArt(c);
+  const wx = here && (hero.placeWx||{})[place];
   if(ha){
     // у героини есть иллюстрации — показываем её эмоцию в этой сцене
     return `
-      <img class="scene heroart${guySpeaks?' guyart':''}" src="${ha}" alt="" draggable="false" onerror="this.remove()">
+      <img class="scene heroart${guySpeaks?' guyart':here?' placeart':place?' close':''}" src="${ha}" alt="" draggable="false" onerror="this.remove()">
+      ${wx?`<div class="wx ${wx}"></div>`:''}
       ${c.tag?`<div class="tag">${c.tag}</div>`:''}
       ${sp?`<div class="spk${isMale(sp)?' male':''}">${spName(sp)}</div>`:''}
       <div class="choice l" id="ch-l"></div><div class="choice r" id="ch-r"></div>`;
@@ -1388,8 +1462,9 @@ function artHTML(c, sp, n){
 }
 
 // меняем картинку без мигания: та же самая остаётся на месте, новая проявляется поверх старой, когда загрузилась
-function setArt(art, c, sp, n){
-  const box = document.createElement('div'); box.innerHTML = artHTML(c, sp, n);
+function setArt(art, c, sp, n, txt){
+  const box = document.createElement('div'); box.innerHTML = artHTML(c, sp, n, txt);
+  art.classList.toggle('night', isNight(c)); art.classList.toggle('big', isBig(c));
   const pic = box.querySelector('.heroart'), olds = [...art.querySelectorAll('.heroart')], last = olds[olds.length-1];
   if(!pic){ art.innerHTML = box.innerHTML; return; }
   [...art.children].forEach(e => { if(!e.classList.contains('heroart')) e.remove(); });
@@ -1398,7 +1473,8 @@ function setArt(art, c, sp, n){
   else {
     const thumb = (window.THUMBS || {})[src];
     if(!last && thumb) art.style.backgroundImage = `url(${thumb})`;   // размытая копия, пока грузится настоящая
-    pic.style.opacity = 0; art.appendChild(pic);
+    pic.style.opacity = 0;
+    art.appendChild(pic);
     const on = () => { pic.style.opacity = 1; setTimeout(()=> olds.forEach(e => e.remove()), 200); };
     if(pic.complete && pic.naturalWidth) on(); else pic.addEventListener('load', on, {once:true});
   }
@@ -1410,7 +1486,7 @@ function preImg(src){ if(src && !PRE[src]){ const i = PRE[src] = new Image(); i.
 function cardPics(c){
   if(!c || !hero.art) return [];
   if(c.nar) return [heroArt(c)];
-  const out = [heroArt(c)], nth = {};
+  const pl = placeOf(c), out = pl ? [placePic(pl), heroArt(c)] : [heroArt(c)], nth = {};
   (c.lines||[]).filter(l => !l[2] || flagsOk(l[2])).forEach(([sp]) => {
     const a = speakerArt(sp); if(!a) return;
     const m = String(a.scenes[c.id] || a.def || '').split('|'), k = nth[sp] = (nth[sp] ?? -1) + 1;
@@ -1442,6 +1518,12 @@ function warm(){
   setTimeout(next, 4000);
 }
 
+// ссора, удар в дверь — карточка вздрагивает
+function shakeIf(card, t){
+  if(!hero.shake || !hero.shake.test(t)) return;
+  card.classList.remove('shake'); void card.offsetWidth; card.classList.add('shake'); haptic('heavy');
+  setTimeout(()=> card.classList.remove('shake'), 600);
+}
 let runId = 0;
 function renderCard(){
   const c = S.card, my = ++runId;
@@ -1483,9 +1565,9 @@ function renderCard(){
   // ждём, пока игрок долистает до последней показанной реплики
   const allSeen = () => new Promise(res => { const t = setInterval(()=>{ if(my !== runId || !hiddenPart()){ clearInterval(t); res(); } }, 120); });
 
-  preload(c); warm();
+  preload(c); warm(); ambient(c);
   if(c.nar){
-    setArt(art, c);
+    setArt(art, c); shakeIf(card, sub(c.text));
     body.innerHTML = `<div class="then">${c.title ? c.title.toUpperCase() : c.cold ? 'НО СНАЧАЛА' : 'ЧТО БЫЛО ДАЛЬШЕ'}</div><div>${sub(c.text)}</div>${c.mem ? `<div class="mem">👁 ${sub(c.mem)}</div>` : ''}${c.turn ? '<div class="turn">🧭 Это решение повернёт историю</div>' : ''}`;
     hintBtn(null);
     bl.classList.add('hide'); br.textContent = 'Дальше →'; br.disabled = false;
@@ -1518,6 +1600,7 @@ function renderCard(){
   const echoed = f => { const m = S.mem && S.mem[f]; if(!m || m.done || (S.count||0) - m.c < 3) return ''; m.done = 1; return m.t; };
   const echo = fs => { for(const f of fs){ const t = echoed(f); if(t){ const d = document.createElement('div'); d.className = 'echo'; d.textContent = `↩️ Из-за твоего выбора: «${t.replace(/[«»]/g,'')}»`; body.appendChild(d); return; } } };
   const sfxDone = {};
+  let narN = 0;
   const spoke = {};   // сколько реплик уже сказал каждый персонаж в этой карточке
   const addLine = (ln) => {
     const [sp, txt] = ln, t = sub(txt);
@@ -1537,8 +1620,9 @@ function renderCard(){
     }
     body.appendChild(el);
     // портрет говорящего
-    const nth = sp ? (spoke[sp] = (spoke[sp] ?? -1) + 1) : 0;
-    setArt(art, c, sp || undefined, nth);
+    const nth = sp ? (spoke[sp] = (spoke[sp] ?? -1) + 1) : narN++;
+    setArt(art, c, sp || undefined, nth, t);
+    if(!sp || sp !== 'Ты') shakeIf(card, t);
     art.classList.remove('talk'); void art.offsetWidth; art.classList.add('talk');
     fillChoiceLabels(card, c);
     setPad(Math.max(goal, body.scrollTop) + body.clientHeight - contentH()); sync();
@@ -1559,6 +1643,7 @@ function renderCard(){
       await pause(3500 + hero.about.length*25);
     }
     if(my===runId) echo([].concat(c.if||[], c.all||[], (c.any||[]).filter(has)));
+    if(my===runId && placeOf(c) && lines[0] && lines[0][0]) await pause(1100);   // сцена начинается с реплики — сначала секунду видно, где мы
     while(idx < lines.length){
       if(my!==runId) return;
       const extra = addLine(lines[idx]);
@@ -1743,7 +1828,7 @@ function statsLine(){
 
 function lose(endId){
   const again1 = S.dead === endId;   // вернулась на тот же экран проигрыша — второй раз в статистику не пишем
-  const e = ENDS[endId]; const isNew = unlock(endId); haptic('heavy'); stopVoice(); playMusic('bad');
+  const e = ENDS[endId]; const isNew = unlock(endId); haptic('heavy'); stopVoice(); playMusic('bad'); playAmb('');
   S.dead = endId; saveRun();   // закрыла игру на проигрыше — при входе снова покажем этот экран
   const rare = again1 ? track('rare', {result:endId}) : track('death', {result:endId}); syncState();
   if(!chapStart){ const l = load(snapKey(), []).filter(x => x.chap === S.chap).pop(); if(l) chapStart = fixPos(l.S); }
@@ -1788,6 +1873,44 @@ function rewind(){
   toast('⏪ Откат на 3 хода назад');
 }
 
+/* ---------- «Год Насти»: главные решения, кто остался рядом, что было бы иначе ---------- */
+// самое важное решение каждой главы: развилка > поворот > конец главы
+function noteYear(c, ch, side){
+  if(!hero.year) return;
+  const fork = (hero.forks||[]).some(f => f[0] === c.id), turn = (ch.set||[]).some(f => (hero.keyFlags||[]).includes(f));
+  const w = fork ? 3 : turn ? 2 : /_cliff/.test(c.id) || (hero.timed && hero.timed[c.id]) ? 1 : 0; if(!w || !ch.t) return;
+  S.year = S.year || {}; const n = chapNum(S.chap) || 1, was = S.year[n];
+  if(!was || w >= was.w) S.year[n] = {w, id:c.id, t:sub(ch.t), who:sub(c.who||''), side, chap:(S.chap.split('·')[1]||'').trim()};
+}
+function yearData(id, e){
+  const all = Object.keys(S.year||{}).map(n => Object.assign({n:+n}, S.year[n])).sort((a,b) => a.n - b.n);
+  // не больше восьми: сначала самые весомые, потом снова по порядку
+  const steps = all.slice().sort((a,b) => b.w - a.w || a.n - b.n).slice(0, 8).sort((a,b) => a.n - b.n)
+    .map(x => { const c = {id:x.id}, p = placeOf(c); return {n:x.n, chap:x.chap, who:x.who, t:x.t, pic: p ? placePic(p) : heroArt(c)}; });
+  const seen = meta.forks || {};
+  const other = all.filter(x => x.w === 3).map(x => { const f = hero.forks.find(y => y[0] === x.id), o = x.side === 'l' ? 'r' : 'l'; return f && !seen[x.id + ':' + o] ? {t:f[1], d:f[o === 'l' ? 2 : 3]} : null; }).filter(Boolean).slice(-3);
+  const people = hero.year.people(S.flags, id).map(([sp, st, near]) => { const a = speakerArt(sp); return {name:spName(sp).replace(/ \(.*\)$/,''), st:sub(st), near, pic: a ? artPic(a) : '', emo:cast(sp).emo}; });
+  return {id, e:e.e, t:e.t, steps, other, people, letter:sub(hero.year.letters[id] || hero.year.letter)};
+}
+function showYear(y, back){
+  if(!y) return; haptic();
+  modal(`
+    <div class="yr">
+      <div class="yr-k">Год Насти</div>
+      <h2>${y.e} ${y.t}</h2>
+      ${y.steps.length ? `<div class="yr-h">Ты решила так</div>${y.steps.map(x => `<div class="yr-s"><img src="${x.pic}" alt="" onerror="this.remove()"><div><i>Глава ${x.n}${x.chap ? ' · ' + x.chap : ''}</i><b>${x.t}</b></div></div>`).join('')}` : ''}
+      <div class="yr-h">Кто остался рядом</div>
+      <div class="yr-p">${y.people.map(x => `<div class="${x.near ? '' : 'far'}">${x.pic ? `<img src="${x.pic}" alt="">` : `<em>${x.emo}</em>`}<b>${x.name}</b><span>${x.st}</span></div>`).join('')}</div>
+      ${y.other.length ? `<div class="yr-h">А могло быть иначе</div>${y.other.map(x => `<div class="yr-o"><b>${x.t}</b><span>${x.d}</span></div>`).join('')}` : ''}
+      <div class="yr-l"><i>Себе — в то лето, на лавку у подъезда</i>${y.letter}</div>
+    </div>
+    <button class="cta" id="y-share">📤 Поделиться своим годом</button>
+    <button class="ghost" id="y-back">${back ? '← К концовке' : 'Закрыть'}</button>`);
+  document.getElementById('sheet').scrollTop = 0;
+  document.getElementById('y-share').onclick = ()=> shareCard({e:y.e, t:y.t, d:y.letter, year:y}, hero.art ? hero.art.win : '', null);
+  document.getElementById('y-back').onclick = ()=>{ closeModal(); if(back) back(); };
+}
+
 function finale(){
   const f = S.flags, st = S.st;
   // у героини может быть своя логика финала (story.js → finale)
@@ -1802,12 +1925,13 @@ function finale(){
         : f.g_moscow ? 'f_distance'
         : (f.at_svek || f.obey) && !f.fled ? 'f_svek'
         : (st.g >= 55 && !f.prison && !f.kicked) ? 'f_family' : 'f_solo';
-  const raw = ENDS[id], e = Object.assign({}, raw, {t:sub(raw.t), d:sub(raw.d)}); const isNew = unlock(id); haptic('heavy'); playMusic('good');
+  const raw = ENDS[id], e = Object.assign({}, raw, {t:sub(raw.t), d:sub(raw.d)}); const isNew = unlock(id); haptic('heavy'); playMusic('good'); playAmb('');
   // первая дойденная до конца история — в подарок один возврат к любой главе
   const gift = !meta.firstFinal; if(gift){ meta.firstFinal = 1; meta.chances = (meta.chances||0) + 1; save('meta', meta); }
   const mineEnds = (endGroups().find(g => g.ids.includes(id)) || {ids:[]}).ids, left = mineEnds.filter(x => !meta.ends.includes(x));
   const nextHint = left.map(endHint).filter(Boolean)[Math.floor(Math.random()*left.length)] || '';
   const rare = track('end', {result:id});
+  const year = hero.year ? yearData(id, e) : null; if(year){ meta.lastYear = year; save('meta', meta); }
   clearRun(); syncState();   // история пройдена — сохранение больше не нужно
   // ключевые решения, которые определили концовку
   let title, items;
@@ -1826,21 +1950,24 @@ function finale(){
     items = (S.log||[]).filter(x=>x.set.includes('kicked')||x.set.includes('college')||(x.fx.g||0)<=-10).slice(-3).reverse()
       .map(x=>({t:x.t, who:x.who, d:fmtFx(x.fx)||'', col:'#9fd3ff'}));
   }
-  modal(`
+  const view = ()=>{ modal(`
     ${heroPic(hero.art?hero.art.win:'', e.e)}
     <h2>Год прожит! ${e.t}</h2>
     <p>${e.d}</p>
+    ${year ? '<button class="cta" id="m-year" style="margin-bottom:16px">📖 Твой год: как всё было</button>' : ''}
     ${whyHTML(title, items, '')}${(rememberEnd(id, title, items, '', "Год прожит", e),"")}
     <div class="meta">Итог: ${statsLine()}</div>
     <div class="meta">${sub('{baby:д}').replace(/^./, ch=>ch.toUpperCase())} год · ${isNew?'<b style="color:#ffc83d">новая концовка!</b>':'концовка уже была'}</div>
     <div class="meta" id="m-rare" style="display:none"></div>
     ${left.length ? `<div class="nextchap"><b>Ещё ${left.length} из ${mineEnds.length} концовок впереди</b>${nextHint ? `<span>${nextHint}</span>` : ''}</div>
     <button class="cta gold" id="m-path">🗺️ Выбрать иначе${gift ? ' · 🔁 в подарок' : ''}</button>` : ''}
-    <button class="${left.length ? 'ghost' : 'cta'}" id="m-share">📤 Поделиться</button>
+    <button class="${left.length || year ? 'ghost' : 'cta'}" id="m-share">📤 Поделиться</button>
     <button class="ghost" id="m-menu">В меню</button>`);
+  const my = document.getElementById('m-year'); if(my) my.onclick = ()=> showYear(year, view);
   const mp = document.getElementById('m-path'); if(mp) mp.onclick = ()=>{ go('ends'); showPath(); };
   bindShare(e, hero.art ? hero.art.win : '', rare);
   document.getElementById('m-menu').onclick = ()=>{ closeModal(); go('menu'); };
+  }; view();
 }
 
 // энергии не хватает: купить, реклама, подписка или ждать. onGot — что сделать, когда энергия появилась
@@ -1924,9 +2051,11 @@ async function drawCard(e, mood, pct){
     do { x.font = `${weight} ${sz}px ${F}`; lines = []; let l = ''; for(const w of String(t).split(' ')){ const n = l ? l+' '+w : w; if(x.measureText(n).width > W-150 && l){ lines.push(l); l = w; } else l = n; } lines.push(l); sz -= 4; } while(lines.length > max && sz > 26);
     x.fillStyle = color; lines.forEach((l,i) => x.fillText(l, W/2, y + i*(sz+4)*lh)); return y + lines.length*(sz+4)*lh;
   };
-  let y = wrap('Моя концовка', 40, 600, '#e3bfe6', 1160, 1.2, 1);
+  const yr = e.year;
+  let y = wrap(yr ? 'Мой год' : 'Моя концовка', 40, 600, '#e3bfe6', 1160, 1.2, 1);
   y = wrap(e.t, 86, 800, '#ffffff', y + 50, 1.12, 2);
-  y = wrap(e.d, 42, 400, '#ecd3ee', y + 4, 1.35, 4);
+  y = wrap(yr ? '«' + e.d + '»' : e.d, 42, 400, '#ecd3ee', y + 4, 1.35, yr ? 5 : 4);
+  if(yr){ const near = yr.people.filter(p => p.near).map(p => p.name).slice(0, 4).join(', '); if(near) y = wrap('Рядом остались: ' + near, 38, 700, '#ffc83d', y + 14, 1.2, 2); }
   if(pct != null) y = wrap(`Такую получили ${pct}% игроков`, 42, 700, '#ffc83d', y + 24, 1.2, 1);
   wrap('А как бы решила ты?', 46, 700, '#ffffff', 1745, 1.2, 1);
   wrap('Маме не говори' + (botName ? ' · @' + botName : ''), 40, 600, '#ff8fb8', 1815, 1.2, 1);
@@ -1954,12 +2083,12 @@ async function shareCard(e, mood, pct){
   on('sc-story', async ()=>{
     const b = document.getElementById('sc-story'); b.disabled = true; b.textContent = 'Готовлю…';
     const r = await api('/story', {image: url.split(',')[1]});
-    if(r && r.url){ try{ tg.shareToStory(r.url, {text:'Моя концовка в «Мамке в 16»'}); close(); return; }catch(err){} }
+    if(r && r.url){ try{ tg.shareToStory(r.url, {text:'Моя концовка в «Маме не говори»'}); close(); return; }catch(err){} }
     b.disabled = false; b.textContent = 'Выложить в сторис'; toast('Не получилось. Попробуй отправить картинку');
   });
 }
 function share(e){
-  const text = `Моя концовка в «Мамке в 16»: ${e.e} ${e.t}. А ты сколько продержишься?`;
+  const text = `Моя концовка в «Маме не говори»: ${e.e} ${e.t}. А ты сколько продержишься?`;
   try{ if(tg && tg.switchInlineQuery){ tg.switchInlineQuery(text, ['users','groups']); return; } }catch(err){}
   try{ navigator.clipboard.writeText(text); }catch(err){}
   toast('📋 Текст скопирован');
@@ -1967,7 +2096,7 @@ function share(e){
 
 /* ================= ЭКРАНЫ ================= */
 function go(name){
-  if(name!=='game'){ stopVoice(); playMusic('menu'); }
+  if(name!=='game'){ stopVoice(); playMusic('menu'); playAmb(''); }
   document.querySelectorAll('.screen').forEach(s=>s.classList.toggle('on', s.id==='s-'+name));
   if(name==='menu'){ newHero(0); renderMenu(); }
   if(name==='ends') renderEnds();
@@ -2012,6 +2141,7 @@ function renderEnds(){
   document.querySelectorAll('[data-hint]').forEach(el=> el.onclick = ()=>{ haptic(); showEndHint(el.dataset.hint); });
   document.getElementById('e-path').onclick = ()=>{ haptic(); showPath(); };
   const tool = (id, on, fn) => { const b = document.getElementById(id); b.style.display = on ? '' : 'none'; b.onclick = ()=>{ haptic(); fn(); }; };
+  tool('e-year', !!(meta.lastYear && hero.id === 'nastya'), ()=> showYear(meta.lastYear));
   tool('e-forks', !!hero.forks, showForks); tool('e-board', !!hero.mystery, showBoard); tool('e-friend', !!(online && botName && myCode && hero.id === 'nastya'), showFriend);
   const dr = document.getElementById('e-drafts'); dr.style.display = hero.drafts ? '' : 'none'; dr.onclick = ()=>{ haptic(); showDrafts(); };
 }
