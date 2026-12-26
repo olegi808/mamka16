@@ -7,7 +7,7 @@
 <script src="https://telegram.org/js/telegram-web-app.js"></script>
 <script>
 // телефон мог открыть старую копию игры из памяти: сверяемся с version.txt и, если вышла новая, перезагружаемся (номер ставит stamp.py)
-window.M16_VER = '20261226224028';
+window.M16_VER = '20261226224647';
 if(/^http/.test(location.protocol)) fetch('version.txt?' + Date.now(), {cache:'no-store'}).then(r => r.ok ? r.text() : '').then(v => {
   v = v.trim(); const u = new URL(location.href), g = document.getElementById('s-game');
   if(!/^\d{14}$/.test(v) || v === window.M16_VER || u.searchParams.get('v') === v || (g && g.classList.contains('on'))) return;
@@ -219,6 +219,20 @@ if(/^http/.test(location.protocol)) fetch('version.txt?' + Date.now(), {cache:'n
   .cmp{font-size:56px;font-weight:800;line-height:1.1}
   .endtools .ghost{margin-top:0}
   .adbox{width:100%;aspect-ratio:16/9;background:#000;border-radius:16px;display:grid;place-items:center;font-size:14px;color:#aaa;margin-bottom:14px}
+  /* низкий экран (Safari и встроенный браузер Telegram съедают высоту): нижнее меню всегда на месте, прокручивается середина */
+  html,body{height:100dvh}
+  .nav,.topbar{flex:none}
+  #s-menu .hero{flex:1 1 0;min-height:0;overflow-y:auto;-webkit-overflow-scrolling:touch;justify-content:safe center}
+  #s-menu .hero>*{flex:none}
+  @media (max-height:740px){
+    #s-menu .logo{font-size:32px;margin-bottom:2px}
+    #s-menu .hero{padding:8px 24px}
+    #s-menu .bigemo .avatar{width:104px;height:104px}
+    #s-menu .bigemo{margin:4px 0}
+    #s-menu .girl{padding:9px 14px;line-height:1.4}
+    #s-menu .cta,#s-menu .ghost{padding-top:11px;padding-bottom:11px;margin-top:7px}
+    .nav{padding:5px 8px 8px}
+  }
 </style>
 </head>
 <body>
@@ -296,18 +310,18 @@ if(/^http/.test(location.protocol)) fetch('version.txt?' + Date.now(), {cache:'n
   <div class="toast" id="toast"></div>
 </div>
 
-<script src="story.js?v=20261226224028"></script>
-<script src="extras_nastya.js?v=20261226224028"></script>
-<script src="extras_phone.js?v=20261226224028"></script>
-<script src="extras_bridge.js?v=20261226224028"></script>
-<script src="thumbs.js?v=20261226224028"></script>
+<script src="story.js?v=20261226224647"></script>
+<script src="extras_nastya.js?v=20261226224647"></script>
+<script src="extras_phone.js?v=20261226224647"></script>
+<script src="extras_bridge.js?v=20261226224647"></script>
+<script src="thumbs.js?v=20261226224647"></script>
 <!-- Карина, Алина и Вика отложены: чтобы вернуть, подключить их файлы и убрать отбор героинь ниже
 <script src="story_karina.js"></script>
 <script src="story_alina.js"></script>
 <script src="story_vika.js"></script>
 -->
 <script>HEROES.splice(0, HEROES.length, ...HEROES.filter(h => h.id === 'nastya'));</script>
-<script src="music.js?v=20261226224028"></script>
+<script src="music.js?v=20261226224647"></script>
 <script>
 /* =====================================================================
    ПЕРСОНАЖИ
