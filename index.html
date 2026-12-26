@@ -7,7 +7,7 @@
 <script src="https://telegram.org/js/telegram-web-app.js"></script>
 <script>
 // телефон мог открыть старую копию игры из памяти: сверяемся с version.txt и, если вышла новая, перезагружаемся (номер ставит stamp.py)
-window.M16_VER = '20261226234044';
+window.M16_VER = '20261227023851';
 if(/^http/.test(location.protocol)) fetch('version.txt?' + Date.now(), {cache:'no-store'}).then(r => r.ok ? r.text() : '').then(v => {
   v = v.trim(); const u = new URL(location.href), g = document.getElementById('s-game');
   if(!/^\d{14}$/.test(v) || v === window.M16_VER || u.searchParams.get('v') === v || (g && g.classList.contains('on'))) return;
@@ -340,21 +340,22 @@ if(/^http/.test(location.protocol)) fetch('version.txt?' + Date.now(), {cache:'n
   <div class="toast" id="toast"></div>
 </div>
 
-<script src="story.js?v=20261226234044"></script>
-<script src="extras_nastya.js?v=20261226234044"></script>
-<script src="extras_phone.js?v=20261226234044"></script>
-<script src="extras_bridge.js?v=20261226234044"></script>
-<script src="extras_memory.js?v=20261226234044"></script>
-<script src="extras_places.js?v=20261226234044"></script>
-<script src="extras_year.js?v=20261226234044"></script>
-<script src="thumbs.js?v=20261226234044"></script>
+<script src="story.js?v=20261227023851"></script>
+<script src="extras_nastya.js?v=20261227023851"></script>
+<script src="extras_phone.js?v=20261227023851"></script>
+<script src="extras_bridge.js?v=20261227023851"></script>
+<script src="extras_memory.js?v=20261227023851"></script>
+<script src="extras_places.js?v=20261227023851"></script>
+<script src="extras_year.js?v=20261227023851"></script>
+<script src="extras_tempo.js?v=20261227023851"></script>
+<script src="thumbs.js?v=20261227023851"></script>
 <!-- Карина, Алина и Вика отложены: чтобы вернуть, подключить их файлы и убрать отбор героинь ниже
 <script src="story_karina.js"></script>
 <script src="story_alina.js"></script>
 <script src="story_vika.js"></script>
 -->
 <script>HEROES.splice(0, HEROES.length, ...HEROES.filter(h => h.id === 'nastya'));</script>
-<script src="music.js?v=20261226234044"></script>
+<script src="music.js?v=20261227023851"></script>
 <script>
 /* =====================================================================
    ПЕРСОНАЖИ
@@ -392,7 +393,7 @@ const ENDS = {
   n_grandpa: {e:'🧔', t:'Дед Игорь', d:'Главным мужчиной в жизни дочки стал Игорь. Кто бы мог подумать.'},
   n_young:   {e:'💑', t:'Молодая семья', d:'Вам нет и двадцати, а у вас дочь, штамп в паспорте и {?own_flat:своя однушка|одна комната на троих}. И вы всё ещё держитесь за руки.'},
   n_divorce: {e:'📝', t:'Развод в 17', d:'Брак продержался чуть больше года. Делите {?wed_big:кредит за свадьбу|посуду с той свадьбы} и дочку по выходным.'},
-  n_vahta:   {e:'🚛', t:'Жена вахтовика', d:'Месяц ждёшь, десять дней вместе. Дочка узнаёт папу по голосу в телефоне.'},
+  n_vahta:   {e:'🚛', t:'Папа на Севере', d:'Месяц ждёшь, десять дней вместе. Дочка узнаёт папу по голосу в телефоне.'},
   n_return:  {e:'🏡', t:'Блудная дочь', d:'Питер вас не принял. Ты вернулась в Сызрань — к маме, пирожкам и своей комнате.'},
   n_spb:     {e:'🌉', t:'Питерская однушка', d:'Маленькая квартира на окраине Питера, колледж, Дэн — старший в пекарне. А мама — на видеосвязи каждый вечер.'},
   n_lost:    {e:'🌧️', t:'Одни в большом городе', d:'Вы остались в Питере, отрезав себя от дома. Чужой город, чужие люди и только вы втроём.'},
@@ -693,8 +694,14 @@ function sub(s){
 }
 function flagsOk(q){ return q.split('&').every(x => x[0]==='!' ? !(S && S.flags[x.slice(1)]) : !!(S && S.flags[x])); }
 function has(f){ return !!(S.flags[f]); }
+// бытовые сцены-«близнецы»: в этом прохождении показываем часть группы, в следующем — другие (extras_tempo.js)
+function restsNow(id){
+  const g = hero.rotate[id]; if(!g) return false;
+  const [i, all, keep] = g; return ((i - S.salt*keep) % all + all) % all >= keep;
+}
 function ok(c){
   if(c.hero && c.hero!==hero.id) return false;
+  if(S && S.salt !== undefined && hero.rotate && restsNow(c.id)) return false;
   if(c.if && !has(c.if)) return false;
   if(c.ifnot && has(c.ifnot)) return false;
   if(c.ifnot2 && has(c.ifnot2)) return false;
@@ -722,7 +729,8 @@ function startGame(force){
     return;
   }
   clearRun(); save(snapKey(), []);
-  S = {i:0, w:0, chap:'', st:{m:50,n:45,p:55,g:50,b:50}, flags:{}, usedF:{}, fill:0, baby:'', card:null};
+  S = {i:0, w:0, chap:'', st:{m:50,n:45,p:55,g:50,b:50}, flags:{}, usedF:{}, fill:0, baby:'', card:null, salt:meta.plays||0};
+  meta.plays = (meta.plays||0) + 1; save('meta', meta);
   track('start');
   hist = [];
   go('game'); buildStats(); nextCard();
@@ -1360,6 +1368,11 @@ function buildStats(){
   STATS.forEach(s=> document.getElementById('st-'+s.k).onclick = ()=>{ haptic(); showStatHelp(s.k); });
   updateStats();
 }
+// возраст малышки в шапке: недели истории идут неровно, поэтому по опорным точкам
+function babyAge(w){
+  const P=[[40,0],[44,1],[46,2],[50,3],[52,4],[57,5],[62,6],[66,7],[69,8],[71,9],[76,10],[82,11],[92,12]];
+  let m=0; P.forEach(p=>{ if(w>=p[0]) m=p[1]; }); return m;
+}
 function updateStats(){
   STATS.forEach(s=>{
     const el = document.getElementById('st-'+s.k), v = S.st[s.k];
@@ -1368,7 +1381,7 @@ function updateStats(){
   });
   document.getElementById('st-b').classList.toggle('locked', !has('pregnant'));
   document.getElementById('g-chap').textContent = S.chap || 'Глава 1 · Знакомство';
-  document.getElementById('g-week').textContent = !has('pregnant') ? '💘' : has('born') ? `👶 ${Math.max(0,Math.round((S.w-40)/4.3))} мес` : `🤰 ${S.w} нед`;
+  document.getElementById('g-week').textContent = !has('pregnant') ? '💘' : has('born') ? `👶 ${babyAge(S.w)} мес` : `🤰 ${S.w} нед`;
 }
 function showDeltas(fx){
   for(const k in fx){
@@ -1427,6 +1440,7 @@ const placePic = p => 'img/place/' + p + '.jpg';
 // в начале сцены и пока рассказывают про обстановку — видно место; когда речь о Насте — её лицо крупно
 function showPlace(c, sp, n, txt){
   if(c.nar || sp) return false;
+  if(/^mom_/.test(placeOf(c))) return true;   // главный момент: своя большая картинка на всю сцену
   return !n || !/(^|[^а-яё])(ты|тебя|тебе|тобой)([^а-яё]|$)/i.test(txt || '');
 }
 const isNight = c => /ноч|(^|[^\d])(0[0-5]|2[2-3]):\d\d/i.test(sub(c.who||''));
@@ -1784,14 +1798,14 @@ const FIN_WHY = {
   f_svek:    {flags:['at_svek','obey'],           text:'Ты переехала к его маме и стала жить по её правилам.'},
   // финалы Насти
   n_relapse: {flags:['den_home','den_probation','den_choice_free'], text:'Когда за Дэном пришёл Шрам, ты отошла в сторону. Одному ему было не устоять.'},
-  n_clean:   {flags:['took_blame','den_home','den_probation','den_defended'], text:'Ты взяла на себя часть его вины, а когда он вышел — не отпустила его обратно к пацанам.'},
+  n_clean:   {flags:['took_blame','den_home','den_probation','den_defended'], text:'Ты взяла на себя часть его вины. А когда за ним пришли старые друзья, ему уже было к кому возвращаться.'},
   n_shino:   {flags:['den_quit_try','den_legit','den_clean','own_flat'], text:'Ты поставила ультиматум и поддержала его честную работу — и он выбрал вас, а не пацанов.'},
   n_kostya:  {flags:['den_out','prison','kostya','kostya_yes'], text:'Ты не стала ждать Дэна и подпустила к себе человека, который просто был рядом.'},
   n_weekend: {flags:['den_out','den_visits'], text:'Ты отпустила Дэна, но не закрыла ему дверь к дочери.'},
   n_grandpa: {flags:['den_out','prison','igor_peace'], text:'Ты помирилась с Игорем — и он стал для дочки тем, кем не стал Дэн.'},
   n_young:   {flags:['wedding','marriage_work','den_stay'], text:'Ты сказала «да» — и потом не раз выбирала мир вместо скандала.'},
   n_divorce: {flags:['wedding','wed_scandal','wed_cracks','den_vahta','wed_big'], text:'Вы поженились, но после скандала с чужими духами так и не помирились: брак не выдержал ссор и молчания.'},
-  n_vahta:   {flags:['wedding','den_vahta'], text:'Ты поверила ему и отпустила на вахту — ради денег и своего жилья.'},
+  n_vahta:   {flags:['wedding','den_vahta'], text:'Ты поверила ему, отпустила на вахту — и не попросила вернуться.'},
   n_return:  {flags:['run','run_back'], text:'Ты сбежала с Дэном в Питер, но в итоге выбрала дом и маму.'},
   n_spb:     {flags:['run','mom_contact','run_stay'], text:'Ты осталась в Питере, но не сожгла мосты: помирилась с мамой и строишь свою жизнь сама.'},
   g_blood:   {flags:['den_choose_g','g_adopt','shram_no_rights'], text:'Ты позволила Дэну стать её отцом — не по крови, а по выбору.'},

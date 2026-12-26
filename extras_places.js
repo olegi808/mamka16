@@ -26,7 +26,7 @@
     "exit":'=discharge =discharge_p discharge_alone discharge_back discharge_quiet discharge_two spb_discharge',
     "garage":'c10g_cliff c11g_open c2_alena c4a_pacany c4a_tokha c5_igor_garage c5a_tokha_party c5c_den_yard c6a_igor_garage c9a_shram_open',
     "hall":'c8r_nurik_wedding wedding',
-    "kitchen":'c14_opeka_open c13b_gulya c9b_mom_kitchen =college =mom_finds =where c10c_luba_dinner c10c_shift c11_numbers c11a_mom_den c11b_den_father c11c_deal c11c_igor_toast c11g_mothers c11r_mom_den c13a_luba c13a_mom_den c14_budget c14_porridge c14a_vahta c14b_mom_chest c14b_nails c14c_money c14c_morning c14g_mom c15_chair c15_mom_talk c15a_money c15r_homesick c16_spoon c16a_cliff c16a_luba_photo c16a_open c17_banana c17_word c18_haircut c18_night_think c18a_dinner c18c_dad_tea c18c_tamara c18g_den_adopt c18r_luba_den c18r_mom c19b_cliff c19g_open c20_cake c20_guests c20_letter18 c20b_open c20g_open_hide c20r_open_back c2_den_college c2_dinner c2_dinner_invite c2_igor_caught c3_cravings c3_den_cooks c4_igor_knows c4a_mom_den c5_igor_lemons c5a_igor_den c5b_igor_said c5b_luba c6_mom_bday c6a_guests c6a_luba_dinner c6a_mom_sorry c6b_faucet c6c_mom_talk c6g_igor c6r_kommunalka c7c_dinner c7r_borscht c8a_borscht c8b_budget c8b_cliff_passport c8c_triangle c9a_igor_mom c9a_loan_open c9b_loan_open c9c_mom_tea c9c_open c9g_igor_watch c9g_mom_money c9r_nurik_family catch council d_igor d_lecture2 d_vahta igor_leave kostya2 wed_parents wed_vahta',
+    "kitchen":'relapse_back c14_opeka_open c13b_gulya c9b_mom_kitchen =college =mom_finds =where c10c_luba_dinner c10c_shift c11_numbers c11a_mom_den c11b_den_father c11c_deal c11c_igor_toast c11g_mothers c11r_mom_den c13a_luba c13a_mom_den c14_budget c14_porridge c14a_vahta c14b_mom_chest c14b_nails c14c_money c14c_morning c14g_mom c15_chair c15_mom_talk c15a_money c15r_homesick c16_spoon c16a_cliff c16a_luba_photo c16a_open c17_banana c17_word c18_haircut c18_night_think c18a_dinner c18c_dad_tea c18c_tamara c18g_den_adopt c18r_luba_den c18r_mom c19b_cliff c19g_open c20_cake c20_guests c20_letter18 c20b_open c20g_open_hide c20r_open_back c2_den_college c2_dinner c2_dinner_invite c2_igor_caught c3_cravings c3_den_cooks c4_igor_knows c4a_mom_den c5_igor_lemons c5a_igor_den c5b_igor_said c5b_luba c6_mom_bday c6a_guests c6a_luba_dinner c6a_mom_sorry c6b_faucet c6c_mom_talk c6g_igor c6r_kommunalka c7c_dinner c7r_borscht c8a_borscht c8b_budget c8b_cliff_passport c8c_triangle c9a_igor_mom c9a_loan_open c9b_loan_open c9c_mom_tea c9c_open c9g_igor_watch c9g_mom_money c9r_nurik_family catch council d_igor d_lecture2 d_vahta igor_leave kostya2 wed_parents wed_vahta',
     "lake":'c3_lake_night c3_lake_quarrel lake_fight',
     "lakeday":'c3_lake_day c3_lake_return',
     "living":'=bday c11g_lisa_shower c15_newyear_prep c16_crawl c16_sit c17_crawl_fast c17_stand c17c_move c17r_luba c19c_boxes c2_cliff c5_tree c5a_cold c6a_svek_life c6c_hockey c7a_crib c7a_dance c8a_cart c8a_married c9a_flee c9b_tv_crew wed_money',
@@ -59,12 +59,33 @@
   };
   h.places = {};
   for(const p in P) P[p].split(' ').forEach(id => h.places[id[0] === '=' ? id.slice(1) : 'nastya_' + id] = p);
+  // большие картинки главных моментов: держатся всю сцену, пока говорит рассказчик (img/place/mom_*.jpg)
+  Object.assign(h.places, {
+    nastya_c1_rain:'mom_rain', nastya_c4_bath:'mom_bath', nastya_c5a_cliff_train:'mom_train',
+    nastya_c11j_open:'mom_court', h_court:'mom_court', nastya_c12_first_touch:'mom_birth',
+    nastya_c12a_den:'mom_dad', nastya_c12b_den:'maternity', discharge:'mom_balloon',
+    nastya_c20a_open:'?den_defended:mom_horse|crib', bday:'mom_cake',
+  });
+  Object.assign(h.places, {
+    nastya_svek:'living', nastya_c5c_exam:'kitchen', nastya_c12a_igor_den:'exit', nastya_c19_dress:'shop', nastya_c15c_kostya_testify:'court',
+  });
+  // лицо Насти: «pregnant» — коридор больницы, «labor» — магазин; дома и в родзале они не к месту
+  const N = {
+    worried:'c6_jeans c10b_open bag c12_admission c15j_open c15g_open c15g_hearing c15c_kostya_testify c15j_luba_visit c14g_lawyer relapse_back c16g_cliff_jail',
+    happy:'c6b_flutter c9_wash',
+    relief:'c8b_alone_talk c9r_metro c10_lullaby c10c_mobile_test c11_night_walk c18j_new_colony',
+    thoughtful:'c6b_bag c7_belly c9g_name c10j_night c11_last_photo c15j_udo c15c_lawyer c18j_luba_long c20g_mom',
+    crying:'c11c_open c12_contractions c12_epidural c12_give_up', determined:'c12_push c17g_open',
+  };
+  for(const m in N) N[m].split(' ').forEach(id => { h.art.scenes[id === 'bag' ? id : 'nastya_' + id] = m; });
+  // «dad» — Дэн с малышкой на руках: до родов и в колонии так нельзя
+  Object.assign(h.guy.art.scenes, {nastya_c11a_den_room:'happy', nastya_c11r_bridge:'tender', nastya_c17j_open_long:'prison'});
   // погода на картинке места
-  h.placeWx = {winter:'snow', market:'snow', platform:'snow', bus:'rain'};
+  h.placeWx = {winter:'snow', market:'snow', platform:'snow', bus:'rain', mom_rain:'rain', mom_train:'snow'};
   // звук места: audio/amb_*.mp3
   h.placeAmb = {
     yard:'yard', yard2:'yard', bakery:'cafe', park:'yard', river:'yard', exit:'yard', garage:'yard', roof:'yard', balcony:'yard', spb:'yard', platform2:'train',
-    winter:'wind', market:'wind', platform:'wind', bus:'rain',
+    winter:'wind', market:'wind', platform:'wind', bus:'rain', mom_rain:'rain', mom_train:'wind', mom_court:'hall', mom_birth:'hospital', mom_dad:'hospital', mom_balloon:'yard',
     ward:'hospital', clinic:'hospital', maternity:'hospital', delivery:'hospital', ambulance:'hospital', pharmacy:'hospital',
     train:'train', metro:'train', lake:'lake', lakeday:'lake', cafe:'cafe', hall:'cafe',
     prison:'hall', visit:'hall', court:'hall', stairs:'hall', church:'hall',
