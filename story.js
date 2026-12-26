@@ -93,7 +93,7 @@ const HEROES = [
                    nastya_school_wait:'cocky', nastya_cafe_broke:'stressed', nastya_lake_fight:'angry',
                    nastya_lake_stories:'cocky', nastya_control:'jealous', nastya_ultimatum:'sullen',
                    nastya_den_job:'work', nastya_shram:'stressed', nastya_legit_life:'work',
-                   nastya_release:'sorry', nastya_relapse_test:'stressed', nastya_discharge_alone:'sorry',
+                   nastya_release:'sorry', nastya_relapse_test:'stressed', nastya_discharge_alone:'sorry', nastya_discharge_back:'dad', nastya_discharge_two:'dad', nastya_c16b_open2:'tender',
                    nastya_proposal:'tender', nastya_wed_money:'cocky', nastya_wedding:'wedding', nastya_run_offer:'serious',
                    nastya_spb_room:'chill', nastya_spb_boss:'angry', nastya_wed_fight:'sullen', nastya_spb_discharge:'dad',
                    nastya_wed_jealous:'angry', nastya_wed_vahta:'vahta', nastya_spb_choice:'serious', night:'serious', nastya_den_playground:'sorry', nastya_birth_spb:'shocked', nastya_birth_spb2:'stressed',
@@ -374,8 +374,8 @@ const HEROES = [
         nastya_c11g_luba:'crying', nastya_c11g_igor:'relief', nastya_c11g_lisa_shower:'happy', nastya_c11g_den_father:'love', nastya_c11g_mothers:'thoughtful',
         nastya_c11r_opening:'happy', nastya_c11r_nina:'love', nastya_c11r_valentina:'determined', nastya_c11r_mom_den:'worried', nastya_c11r_den_exam:'happy', nastya_c11r_nurik_wife:'happy',
         // главы 12–14
-        nastya_c12_stitches:'tired', nastya_c12_milk:'tired', nastya_c12_tests:'worried', nastya_c12_weight:'worried', nastya_c12_shower:'with_baby', nastya_c12a_night_window:'with_baby', nastya_c12a_igor_den:'with_baby', nastya_c12a_tokha:'with_baby', nastya_c12a_den_name:'with_baby', nastya_c12j_call:'with_baby', nastya_c12j_ashot:'with_baby', nastya_c12j_mom_night:'with_baby', nastya_c12j_lisa:'with_baby', nastya_c12b_mom:'with_baby', nastya_c12b_luba:'with_baby', nastya_c12b_katya:'with_baby', nastya_c12b_igor_night:'with_baby', nastya_c12c_night_shift:'with_baby', nastya_c12c_coffee:'with_baby', nastya_c12c_lisa:'with_baby', nastya_c12c_igor:'with_baby', nastya_c12g_investigator:'with_baby', nastya_c12g_alena:'with_baby', nastya_c12g_mom:'with_baby', nastya_c12g_igor:'with_baby', nastya_c12r_den_bread:'with_baby', nastya_c12r_mom:'with_baby', nastya_c12r_nina:'with_baby', nastya_c12r_nurik:'with_baby', nastya_c13_walk:'with_baby', nastya_c13_clinic:'with_baby', nastya_c13_friends:'thoughtful', nastya_c13_sleep:'tired', nastya_c13a_ashot:'with_baby', nastya_c13a_den_tired:'tired', nastya_c13a_mom_den:'with_baby', nastya_c13j_luba:'with_baby', nastya_c13j_letter:'with_baby', nastya_c13j_igor:'with_baby', nastya_c13b_dad:'with_baby', nastya_c13b_gulya:'with_baby', nastya_c13b_lisa_walk:'with_baby', nastya_c13c_kostya_bath:'with_baby', nastya_c13c_den_bath:'with_baby', nastya_c13c_kostya_mom:'worried', nastya_c13g_den_bath:'with_baby', nastya_c13g_lisa:'with_baby', nastya_c13g_alena:'with_baby', nastya_c13r_den_night:'with_baby', nastya_c13r_valentina:'with_baby', nastya_c13r_grandpa_walk:'with_baby',
-        nastya_c12_admission:'labor', nastya_c12_contractions:'labor', nastya_c12_epidural:'labor', nastya_c12_feeding:'with_baby', nastya_c12_first_touch:'with_baby', nastya_c12_give_up:'labor', nastya_c12_mom_letter:'crying', nastya_c12_night1:'with_baby', nastya_c12_pediatrician:'with_baby', nastya_c12_photos:'with_baby', nastya_c12_push:'labor', nastya_c12_ward:'with_baby', nastya_c12_window:'with_baby', nastya_c12a_ashot:'worried', nastya_c12a_cliff:'shocked', nastya_c12a_den:'with_baby', nastya_c12a_grandmas:'with_baby', nastya_c12b_cliff:'shocked', nastya_c12b_den:'with_baby', nastya_c12b_igor:'with_baby', nastya_c12b_vera:'with_baby', nastya_c12c_cliff:'shocked', nastya_c12c_den_window:'with_baby', nastya_c12c_kostya:'with_baby', nastya_c12c_kostya_mom:'with_baby', nastya_c12g_alena:'with_baby', nastya_c12g_cliff:'shocked', nastya_c12g_den:'with_baby', nastya_c12g_face:'with_baby', nastya_c12j_cliff:'shocked', nastya_c12j_letter:'crying', nastya_c12j_luba:'with_baby', nastya_c12j_mittens:'with_baby', nastya_c12r_cake:'with_baby', nastya_c12r_cliff:'shocked', nastya_c12r_dilnoza:'with_baby', nastya_c12r_valentina:'with_baby', nastya_c13_baby_blues:'crying', nastya_c13_bath:'with_baby', nastya_c13_cliff_opeka:'shocked', nastya_c13_colic:'tired', nastya_c13_home:'with_baby', nastya_c13_lisa:'with_baby', nastya_c13_mirror:'tired', nastya_c13_navel:'tired', nastya_c13_registration:'with_baby', nastya_c13_shura:'with_baby', nastya_c13_smell:'with_baby', nastya_c13a_den_night:'with_baby', nastya_c13a_luba:'with_baby', nastya_c13a_open:'worried', nastya_c13a_stroller:'with_baby', nastya_c13b_den:'with_baby', nastya_c13b_igor:'with_baby', nastya_c13b_open:'thoughtful', nastya_c13b_vera:'with_baby', nastya_c13c_cliff:'shocked', nastya_c13c_den:'with_baby', nastya_c13c_kostya_mom:'with_baby', nastya_c13c_kostya_shift:'with_baby', nastya_c13c_open:'relief', nastya_c13g_cliff:'shocked', nastya_c13g_den:'with_baby', nastya_c13g_grandma:'thoughtful', nastya_c13g_lawyer:'with_baby', nastya_c13g_open:'relief', nastya_c13j_mom:'with_baby', nastya_c13j_open:'relief', nastya_c13j_photo:'with_baby', nastya_c13r_grandpa:'with_baby', nastya_c13r_mom_leaves:'with_baby', nastya_c13r_neighbors:'with_baby', nastya_c13r_open:'thoughtful', nastya_c14_opeka_open:'worried', nastya_c14c_open:'relief', nastya_c14g_open:'shocked',
+        nastya_c12_stitches:'tired', nastya_c12_milk:'tired', nastya_c12_tests:'worried', nastya_c12_weight:'worried', nastya_c12_shower:'with_baby', nastya_c12a_night_window:'with_baby', nastya_c12a_igor_den:'with_baby', nastya_c12a_tokha:'with_baby', nastya_c12a_den_name:'with_baby', nastya_c12j_call:'with_baby', nastya_c12j_ashot:'with_baby', nastya_c12j_mom_night:'with_baby', nastya_c12j_lisa:'with_baby', nastya_c12b_mom:'with_baby', nastya_c12b_luba:'with_baby', nastya_c12b_katya:'with_baby', nastya_c12b_igor_night:'with_baby', nastya_c12c_night_shift:'with_baby', nastya_c12c_coffee:'with_baby', nastya_c12c_lisa:'with_baby', nastya_c12c_igor:'with_baby', nastya_c12g_investigator:'with_baby', nastya_c12g_alena:'with_baby', nastya_c12g_alena2:'with_baby', nastya_c12g_mom:'with_baby', nastya_c12g_igor:'with_baby', nastya_c12r_den_bread:'with_baby', nastya_c12r_mom:'with_baby', nastya_c12r_nina:'with_baby', nastya_c12r_nurik:'with_baby', nastya_c13_walk:'with_baby', nastya_c13_clinic:'with_baby', nastya_c13_friends:'thoughtful', nastya_c13_sleep:'tired', nastya_c13a_ashot:'with_baby', nastya_c13a_den_tired:'tired', nastya_c13a_mom_den:'with_baby', nastya_c13j_luba:'with_baby', nastya_c13j_letter:'with_baby', nastya_c13j_igor:'with_baby', nastya_c13b_dad:'with_baby', nastya_c13b_gulya:'with_baby', nastya_c13b_lisa_walk:'with_baby', nastya_c13c_kostya_bath:'with_baby', nastya_c13c_den_bath:'with_baby', nastya_c13c_kostya_mom:'worried', nastya_c13g_den_bath:'with_baby', nastya_c13g_lisa:'with_baby', nastya_c13g_alena:'with_baby', nastya_c13r_den_night:'with_baby', nastya_c13r_valentina:'with_baby', nastya_c13r_grandpa_walk:'with_baby',
+        nastya_c12_admission:'labor', nastya_c12_contractions:'labor', nastya_c12_epidural:'labor', nastya_c12_feeding:'with_baby', nastya_c12_first_touch:'with_baby', nastya_c12_give_up:'labor', nastya_c12_mom_letter:'crying', nastya_c12_night1:'with_baby', nastya_c12_pediatrician:'with_baby', nastya_c12_photos:'with_baby', nastya_c12_push:'labor', nastya_c12_ward:'with_baby', nastya_c12_window:'with_baby', nastya_c12a_ashot:'worried', nastya_c12a_cliff:'shocked', nastya_c12a_den:'with_baby', nastya_c12a_grandmas:'with_baby', nastya_c12b_cliff:'shocked', nastya_c12b_den:'with_baby', nastya_c12b_igor:'with_baby', nastya_c12b_vera:'with_baby', nastya_c12c_cliff:'shocked', nastya_c12c_den_window:'with_baby', nastya_c12c_kostya:'with_baby', nastya_c12c_kostya_mom:'with_baby', nastya_c12g_alena:'with_baby', nastya_c12g_alena2:'with_baby', nastya_c12g_cliff:'shocked', nastya_c12g_den:'with_baby', nastya_c12g_face:'with_baby', nastya_c12j_cliff:'shocked', nastya_c12j_letter:'crying', nastya_c12j_luba:'with_baby', nastya_c12j_mittens:'with_baby', nastya_c12r_cake:'with_baby', nastya_c12r_cliff:'shocked', nastya_c12r_dilnoza:'with_baby', nastya_c12r_valentina:'with_baby', nastya_c13_baby_blues:'crying', nastya_c13_bath:'with_baby', nastya_c13_cliff_opeka:'shocked', nastya_c13_colic:'tired', nastya_c13_home:'with_baby', nastya_c13_lisa:'with_baby', nastya_c13_mirror:'tired', nastya_c13_navel:'tired', nastya_c13_registration:'with_baby', nastya_c13_shura:'with_baby', nastya_c13_smell:'with_baby', nastya_c13a_den_night:'with_baby', nastya_c13a_luba:'with_baby', nastya_c13a_open:'worried', nastya_c13a_stroller:'with_baby', nastya_c13b_den:'with_baby', nastya_c13b_igor:'with_baby', nastya_c13b_open:'thoughtful', nastya_c13b_vera:'with_baby', nastya_c13c_cliff:'shocked', nastya_c13c_den:'with_baby', nastya_c13c_kostya_mom:'worried', nastya_c13c_kostya_soup:'with_baby', nastya_c13c_kostya_shift:'with_baby', nastya_c13c_open:'relief', nastya_c13g_cliff:'shocked', nastya_c13g_den:'with_baby', nastya_c13g_grandma:'thoughtful', nastya_c13g_lawyer:'with_baby', nastya_c13g_open:'relief', nastya_c13j_mom:'with_baby', nastya_c13j_open:'relief', nastya_c13j_photo:'with_baby', nastya_c13r_grandpa:'with_baby', nastya_c13r_mom_leaves:'with_baby', nastya_c13r_neighbors:'with_baby', nastya_c13r_open:'thoughtful', nastya_c14_opeka_open:'worried', nastya_c14c_open:'relief', nastya_c14g_open:'shocked',
         nastya_c1_selfie:'happy', nastya_c1_bus:'happy', nastya_c1_beach:'happy', nastya_c1_regular:'calm', nastya_c1_babysit:'tired', nastya_c1_mom_photo:'thoughtful',
         nastya_c1_den_whistle:'worried', nastya_c1_blackout:'happy', nastya_c1_den_bday:'love', nastya_c1_gulya_late:'determined', nastya_c1_cracked:'shocked',
         nastya_c1_bracelet:'love', nastya_c1_lisa_party:'happy', nastya_c1_igor_help:'thoughtful',
@@ -395,7 +395,7 @@ const HEROES = [
         nastya_cafe_broke:'thoughtful', nastya_igor:'determined', nastya_lake:'thoughtful', nastya_lake_fight:'shocked',
         nastya_lake_stories:'crying', nastya_jealous:'worried', nastya_control:'worried', nastya_ring:'love', sick:'worried',
         // глава 2
-        test:'test', mom_finds:'shocked', nastya_tell:'lost', nastya_den_gone:'crying', nastya_council:'lost',
+        nastya_cold:'test', test:'test', mom_finds:'shocked', nastya_tell:'lost', nastya_den_gone:'crying', nastya_council:'lost',
         nastya_svek:'thoughtful', nastya_svek_alone:'relief', nastya_proposal:'shocked', nastya_wed_parents:'determined',
         where:'thoughtful', nastya_run_offer:'lost', nastya_run_night:'thoughtful',
         // глава 3
@@ -409,7 +409,7 @@ const HEROES = [
         birth:'labor', nastya_birth_alone:'labor', nastya_birth_spb:'labor', nastya_birth_spb2:'labor',
         born:'with_baby', nastya_born_alone:'with_baby',
         // глава 5
-        discharge:'with_baby', discharge_p:'with_baby', nastya_discharge_alone:'with_baby', nastya_discharge_quiet:'with_baby',
+        discharge:'with_baby', discharge_p:'with_baby', nastya_discharge_alone:'with_baby', nastya_discharge_back:'with_baby', nastya_discharge_two:'with_baby', nastya_c16b_open2:'thoughtful', nastya_c11_mom_call:'thoughtful', nastya_c16r_open:'worried', nastya_c18r_mom:'lost', nastya_discharge_quiet:'with_baby',
         nastya_spb_discharge:'with_baby', night:'tired', nastya_d_neighbor:'lost', nastya_d_svek:'calm', nastya_d_lecture2:'tired',
         allowance:'worried', nastya_wed_jealous:'angry', h_letter:'thoughtful', nastya_legit_life:'happy', nastya_d_formula:'tired',
         nastya_d_nails:'thoughtful', party:'thoughtful', nastya_d_vacc:'worried', h_visit:'worried', nastya_den_playground:'with_baby',
@@ -455,7 +455,7 @@ const HEROES = [
                  nastya_c7g_lawyer:'worried', nastya_c7r_mom_video:'happy|stern', nastya_c7_cramps:'worried', nastya_c7b_mom_salary:'tired', nastya_c7b_school_finish:'warm', nastya_c7g_gift_den:'warm', nastya_c8b_budget:'tired', nastya_c8a_where_live:'stern', nastya_c8a_cliff_loan:'shocked', nastya_c9a_loan_open:'stern',
                  nastya_c8b_cliff_passport:'tired', nastya_c9b_passport_open:'worried', nastya_c8c_triangle:'warm', nastya_c8c_cliff:'worried', nastya_c9c_open:'stern',
                  nastya_c8g_tell_mom:'crying', nastya_c8g_igor_iron:'shocked', nastya_c8g_baby_room:'happy', nastya_c8g_cliff:'angry', nastya_c9g_open:'worried', nastya_c8r_mom_may:'crying',
-                 nastya_catch:'worried|stern', sick:'tired', test:'stern', mom_finds:'finds|stern', nastya_council:'angry|stern',
+                 nastya_catch:'worried|stern', sick:'tired', nastya_cold:'stern', test:'stern', mom_finds:'finds|stern', nastya_council:'angry|stern',
                  nastya_svek_alone:'worried', nastya_wed_parents:'angry|angry|stern', where:'stern', nastya_wed_money:'warm',
                  nastya_d_sleep:'angry', nastya_spb_mom:'crying', bag:'stern|warm', discharge:'stern', night:'tired',
                  nastya_d_lecture2:'tired|angry', nastya_legit_life:'worried', nastya_igor_leave:'crying', college:'warm',
@@ -470,7 +470,7 @@ const HEROES = [
                  nastya_c12b_igor_night:'soft', nastya_c12c_igor:'grumpy|soft', nastya_c12g_igor:'grandpa|soft', nastya_c13b_den:'grumpy', nastya_c13b_igor:'soft',
                  nastya_c13j_igor:'soft', nastya_c14_stairs:'grumpy', nastya_c14b_igor:'awkward', nastya_c15_igor_crib:'crib', nastya_c15b_igor:'awkward',
                  nastya_c16a_luba_photo:'awkward', nastya_c16b_igor:'smirk', nastya_c17b_igor:'awkward', nastya_c17r_room:'awkward', nastya_c1_dinner:'grumpy', nastya_c2_igor_caught:'angry', nastya_c2_igor_ride:'awkward', nastya_c3_mom_sick:'soft',
-                 nastya_c4_igor_knows:'smirk|grumpy|awkward|soft', nastya_c4_igor_balcony:'soft', nastya_c4a_den_late:'angry', nastya_c4a_cliff:'angry',
+                 nastya_c4_igor_knows:'grumpy|awkward|soft', nastya_c4_igor_balcony:'soft', nastya_c4a_den_late:'angry', nastya_c4a_cliff:'angry',
                  nastya_c4b_igor_goes:'angry', nastya_c4b_er:'soft', nastya_c5b_open:'awkward',
                  nastya_c5_igor_lemons:'awkward', nastya_c5_igor_garage:'crib', nastya_c5_tree:'smirk', nastya_c5a_igor_den:'grumpy', nastya_c5b_ride_home:'angry',
                  nastya_c5b_igor_said:'grumpy|soft', nastya_c5c_igor_kostya:'grumpy|awkward', nastya_c5a_cliff_train:'angry', nastya_c6a_run_open:'soft',
@@ -525,7 +525,7 @@ const HEROES = [
                  nastya_c13c_kostya_bath:'happy', nastya_c14_colic:'baby', nastya_c14c_morning:'caring', nastya_c14c_nightshift:'caring', nastya_c14c_den_kostya:'caring',
                  nastya_c14c_anatomy:'shy', nastya_c15_snot:'baby', nastya_c15c_lawyer:'caring', nastya_c15c_kostya_testify:'caring', nastya_c15c_cliff:'hopeful',
                  nastya_c16c_exam:'shy', nastya_c16c_room:'happy', nastya_c17c_open:'baby', nastya_c17c_again:'hopeful|shy', nastya_c17c_promotion:'happy|hopeful',
-                 nastya_c18c_cliff:'hopeful', nastya_c19c_open:'hopeful', nastya_c19c_cliff_yes:'hopeful', nastya_c19c_cliff_no:'hopeful', nastya_c20c_open_yes:'ring', nastya_c20c_final:'heli', nastya_c2_kostya:'shy', nastya_c3_pharmacy:'shy', nastya_c4_kostya_stairs:'caring', nastya_c4c_cliff:'caring', nastya_c5c_discharge:'shy', nastya_c5c_pressure:'caring', nastya_c5c_textbook:'happy',
+                 nastya_c18c_cliff:'hopeful', nastya_c19c_open:'hopeful', nastya_c19c_cliff_yes:'hopeful', nastya_c19c_cliff_no:'hopeful', nastya_c20c_open_yes:'ring', nastya_discharge_two:'caring', nastya_c20c_final:'heli', nastya_c2_kostya:'shy', nastya_c3_pharmacy:'shy', nastya_c4_kostya_stairs:'caring', nastya_c4c_cliff:'caring', nastya_c5c_discharge:'shy', nastya_c5c_pressure:'caring', nastya_c5c_textbook:'happy',
                  nastya_c5c_igor_kostya:'caring', nastya_c5c_room:'hopeful', nastya_c5c_exam:'shy', nastya_c5c_school_lecture:'shy', nastya_c5c_night_shift:'happy',
                  nastya_c6c_open:'hopeful', nastya_c5g_kostya:'caring', nastya_c5c_ambulance:'caring', nastya_c5c_den_yard:'shy', nastya_c6_screening:'hopeful', nastya_c6_flu:'caring', nastya_c6c_ny:'happy',
                  nastya_c6c_corridor:'happy', nastya_c6c_stipend:'shy', nastya_c6c_newborns:'caring', nastya_c6c_flutter:'happy', nastya_c6c_snowman:'happy', nastya_c6c_cliff:'caring', nastya_c6c_liver:'shy', nastya_c6c_library:'shy', nastya_c7_kick:'happy', nastya_c7c_exam_fail:'sad', nastya_c7c_date:'hopeful', nastya_c7c_uzi_den:'shy', nastya_c7c_cliff:'caring', nastya_c8_march8:'happy', nastya_c8c_council:'shy', nastya_c8c_den_sorry:'shy', nastya_c8c_night_shifts:'caring', nastya_c8c_triangle:'shy',
@@ -540,7 +540,7 @@ const HEROES = [
                  nastya_lake_fight:'drunk', nastya_wedding:'party|bloody', nastya_shram:'smirk', nastya_relapse_test:'menacing' } },
       'Тоха':   { dir:'img/char/toha/',  ext:'.jpg', def:'worried', avatar:'laughing', scenes:{nastya_c1_moped:'laughing', nastya_c3_den18:'laughing', nastya_c4a_pacany:'laughing', nastya_c4a_tokha:'laughing', nastya_c5b_tokha:'worried', nastya_c5a_tokha_party:'laughing', nastya_c6b_tokha:'worried', nastya_c7b_den_left:'worried', nastya_c8a_tokha_free:'worried', nastya_c9a_tokha_warn:'worried', nastya_c9b_tokha_news:'worried', nastya_c9c_lisa_double:'laughing', nastya_c9g_den_out_visit:'worried', nastya_c10a_toha:'worried', discharge:'filming', nastya_c13a_stroller:'laughing', nastya_c14a_cliff:'worried', nastya_c15a_tokha:'worried'} },
       'Сторис': { dir:'img/char/alena/', ext:'.jpg', def:'stories', scenes:{} },   // сторис Дэна с Алёной, сестрой Шрама
-      'Алёна':  { dir:'img/char/alena/', ext:'.jpg', def:'sly', scenes:{nastya_c2_alena:'sly', nastya_c3_lake_road:'sly', nastya_c3_lake_day:'sly', nastya_c3_lake_quarrel:'sly', nastya_c3_after_lake:'sly', nastya_c4b_rumors:'sly', nastya_c4g_alena:'sly', nastya_c5g_alena_cafe:'sly', nastya_c5g_stories:'stories', nastya_c5g_cliff:'sly', nastya_c6g_open:'sly', nastya_c6g_alena_call:'scared', nastya_c7g_alena:'scared', nastya_c9g_alena_testify:'sorry', nastya_c9g_alena_bruise:'scared', nastya_c10g_alena:'scared', nastya_c11g_alena_free:'sorry', nastya_c12g_alena:'sorry', nastya_c13g_alena:'sorry', nastya_c14g_alena:'sorry', nastya_c15g_alena_court:'scared', nastya_c16g_alena:'sorry'} },   // эмоции: sly scared sorry; stories — кадр из сторис с Дэном
+      'Алёна':  { dir:'img/char/alena/', ext:'.jpg', def:'sly', scenes:{nastya_c2_alena:'sly', nastya_c3_lake_road:'sly', nastya_c3_lake_day:'sly', nastya_c3_lake_quarrel:'sly', nastya_c3_after_lake:'sly', nastya_c4b_rumors:'sly', nastya_c4g_alena:'sly', nastya_c5g_alena_cafe:'sly', nastya_c5g_stories:'stories', nastya_c5g_cliff:'sly', nastya_c6g_open:'sly', nastya_c6g_alena_call:'scared', nastya_c7g_alena:'scared', nastya_c9g_alena_testify:'sorry', nastya_c9g_alena_bruise:'scared', nastya_c10g_alena:'scared', nastya_c11g_alena_free:'sorry', nastya_c12g_alena:'sorry', nastya_c12g_alena2:'sorry', nastya_c13g_alena:'sorry', nastya_c14g_alena:'sorry', nastya_c15g_alena_court:'scared', nastya_c16g_alena:'sorry'} },   // эмоции: sly scared sorry; stories — кадр из сторис с Дэном
       // эпизодические — по одной картинке (у врача две)
       'Классуха':  { dir:'img/char/teacher/',      ext:'.jpg', def:'stern',   scenes:{} },
       'Врач':      { dir:'img/char/doctor/',       ext:'.jpg', def:'stern',   scenes:{nastya_c8b_open:'er', nastya_c9b_girl:'smile', nastya_c9c_girl:'smile', nastya_c9r_cliff:'er', nastya_c10r_open:'er', nastya_c10_position:'smile', nastya_c10h_round:'smile', nastya_c10r_ktg:'smile', nastya_c11_36weeks:'smile', nastya_c15b_open:'er', nastya_c19b_open:'er',  uzi:'smile', nastya_uzi_alone:'smile', nastya_c8_weight:'stern', nastya_c8r_cast:'er', nastya_c4b_uzi:'smile', nastya_c4b_cliff:'smile', nastya_c5c_open:'smile', nastya_c6_screening:'smile' } },
@@ -553,7 +553,7 @@ const HEROES = [
       'Соседка':   { dir:'img/char/neighbor/',     ext:'.jpg', def:'angry',   scenes:{} },
       // AUTO-ART-START (новые персонажи глав 2–20)
       'Палыч': { dir:'img/char/palych/', ext:'.jpg', def:'stern', scenes:{nastya_c2_palych:'stern', nastya_c5a_palych:'stern', nastya_c6a_palych2:'stern', nastya_c8c_open:'stern', nastya_c11a_open:'stern', nastya_c7a_palych_den:'stern', nastya_c11a_shram_arrest:'office', nastya_c11a_palych_bear:'kind', nastya_c13j_open:'stern', nastya_c14j_palych:'stern', nastya_c19g_caught:'office', nastya_c18j_open:'office', nastya_c9a_palych:'office', nastya_c10a_case:'office', nastya_c10j_palych:'office', nastya_c15j_open:'office', nastya_c16j_palych:'office', nastya_c16r_cliff:'office'} },
-      'Мама Кости': { dir:'img/char/kostya_mom/', ext:'.jpg', def:'cold', scenes:{nastya_c5c_kostya_mom:'cold', nastya_c6c_kostya_mom:'cold', nastya_c7c_dinner:'cold', nastya_c8c_cliff:'cold', nastya_c9c_open:'cold', nastya_c10c_open:'cold|cold|soft', nastya_c14c_kostya_mom:'cold', nastya_c7c_kostya_mom_cry:'soft', nastya_c9c_kostya_mom_blanket:'soft', nastya_c9c_mom_tea:'soft', nastya_c10c_kostya_mom_shop:'soft', nastya_c11c_kostya_mom:'soft', nastya_c11c_kostya_mom_gift:'soft', nastya_c12c_kostya_mom:'soft', nastya_c13c_kostya_mom:'soft', nastya_c15c_kostya_mom:'soft', nastya_c16c_kostya_mom:'soft', nastya_c17c_tamara:'soft', nastya_c20c_tamara:'soft', nastya_c17c_cliff:'festive', nastya_c18c_tamara:'baking'} },
+      'Мама Кости': { dir:'img/char/kostya_mom/', ext:'.jpg', def:'cold', scenes:{nastya_c5c_kostya_mom:'cold', nastya_c6c_kostya_mom:'cold', nastya_c7c_dinner:'cold', nastya_c8c_cliff:'cold', nastya_c9c_open:'cold', nastya_c10c_open:'cold|cold|soft', nastya_c14c_kostya_mom:'cold', nastya_c7c_kostya_mom_cry:'soft', nastya_c9c_kostya_mom_blanket:'soft', nastya_c9c_mom_tea:'soft', nastya_c10c_kostya_mom_shop:'soft', nastya_c11c_kostya_mom:'soft', nastya_c11c_kostya_mom_gift:'soft', nastya_c12c_kostya_mom:'soft', nastya_c13c_kostya_mom:'cold', nastya_c13c_kostya_soup:'soft', nastya_c15c_kostya_mom:'soft', nastya_c16c_kostya_mom:'soft', nastya_c17c_tamara:'soft', nastya_c20c_tamara:'soft', nastya_c17c_cliff:'festive', nastya_c18c_tamara:'baking'} },
       'Ашот': { dir:'img/char/ashot/', ext:'.jpg', def:'stern', scenes:{nastya_c4a_ashot:'stern', nastya_c11a_toha_ashot:'stern', nastya_c6a_ashot_raise:'warm', nastya_c9a_ashot_talk:'warm', nastya_c10a_ashot_job:'warm', nastya_c11a_ashot_gift:'warm', nastya_c11j_ashot:'warm', nastya_c12j_ashot:'warm', nastya_c13a_ashot:'warm', nastya_c14a_ashot:'warm', nastya_c16a_ashot:'warm', nastya_c17j_ashot:'warm', nastya_c18a_ashot:'warm', nastya_c6a_ashot_warn:'worried|worried|stern', nastya_c8a_shram_ashot:'stern', nastya_c9a_ashot_brothers:'worried', nastya_c12a_ashot:'warm'} },
       'Мать Шрама': { dir:'img/char/shram_mom/', ext:'.jpg', def:'tired', scenes:{nastya_c7g_shram_mother:'tired|firm', nastya_c14g_shram_mom:'soft', nastya_c10g_alena_mom:'firm', nastya_c15g_shram_mom:'firm', nastya_c11g_mothers:'soft', nastya_c13g_grandma:'soft', nastya_c16g_shram_mom:'soft', nastya_c18g_grandma:'soft'} },
       'Ника': { dir:'img/char/nika/', ext:'.jpg', def:'smirk', scenes:{nastya_c3_nika_meet:'smirk', nastya_c5a_cliff_wed:'smirk', nastya_c5b_cliff:'smirk', nastya_c6b_open:'smirk', nastya_c6a_cliff:'smirk', nastya_c16a_nika_shop:'smirk', nastya_c2_cliff:'story', nastya_c5a_nika:'story', nastya_c7a_open:'story', nastya_c15a_cliff:'story', nastya_c15j_cliff:'story', nastya_c16b_cliff:'smirk', nastya_c16j_nika:'hurt'} },
@@ -738,6 +738,16 @@ const STORY = [
   //             конец сентября — озеро · ноябрь — тест (6–7 недель)
   // Скрытая линия «ребёнок от Шрама»: shram_smile (гл.1) + shram_ride (гл.2) + ночь на озере (гл.3)
 
+  // Холодное начало: кадр из третьей главы. Показывается один раз — при первой партии
+  {id:'nastya_cold', hero:'nastya', once:true, cold:true, music:'shock', chap:'Глава 1 · Знакомство', who:'Ванная, ноябрь', av:'🧪', bg:'#ffd6e7',
+   lines:[['','Две полоски.'],
+          ['Ты','(нет. нет-нет-нет.)'],
+          ['','Стук в дверь.'],
+          ['{P1}','Настя, открой. Я знаю, что ты там.'],
+          ['','Телефон вибрирует. Дэн: «ну чё там???»'],
+          ['{P1}','Настя!']],
+   l:{mood:'worried', t:'Молчать', res:'Ты зажимаешь рот рукой. К этой двери ты ещё вернёшься — и ответишь по-настоящему. Но сначала — пятью месяцами раньше. Июнь, лавка, семечки и парень в спортивках.'},
+   r:{mood:'worried', t:'Открыть', res:'Твоя рука — на замке. К этой двери ты ещё вернёшься — и решишь по-настоящему. Но сначала — пятью месяцами раньше. Июнь, лавка, семечки и парень в спортивках.'}},
   {id:'nastya_meet', hero:'nastya', chap:'Глава 1 · Знакомство', tag:'ГЛАВА 1', who:'Двор у твоего дома, июнь', av:'🌇', bg:'#ffe9c7',
    lines:[['','Последнее лето перед десятым классом. Вы с Лизой сидите у подъезда и щёлкаете семечки. К лавке подходит парень в спортивках.'],
           ['{g}','Девчонки, а чё такие грустные?'],
@@ -820,7 +830,7 @@ const STORY = [
 
   {id:'nastya_c1_shawarma', hero:'nastya', who:'Остановка, полночь', av:'🌯', bg:'#ffe0cc',
    lines:[['','Ночная шаурма на остановке. Дэн отдаёт тебе свою половину картошки.'],
-          ['{g}','Мой батя сидит. Шестой год уже. Я его почти не помню.'],
+          ['{g}','Мой батя сидит. Шестой год уже. Уже лицо забывать начал.'],
           ['{g}','Мать говорит, я в него. А я не хочу в него. Понимаешь?'],
           ['Ты','(он впервые говорит так тихо)']],
    l:{mood:'love', t:'Обнять молча', fx:{g:10,n:-5}, res:'Вы сидели на остановке, пока не ушёл последний автобус. Потом он нёс тебя на спине до подъезда, потому что ты натёрла ногу.'},
@@ -838,7 +848,7 @@ const STORY = [
           ['{g}','На, держи олимпийку. Я не замёрзну, я горячий.'],
           ['','Под козырьком подъезда он вдруг замолкает и смотрит на тебя.']],
    l:{mood:'shocked', t:'Убежать домой', fx:{g:-5,n:5}, res:'Ты захлопнула дверь подъезда и прижалась к ней спиной. Сердце колотилось. Олимпийка так и осталась у тебя.'},
-   r:{mood:'love', t:'Поцеловать первой', fx:{g:15,n:-5}, set:['first_kiss'], res:'Первый поцелуй был мокрым, холодным и самым лучшим на свете. Сверху из окна вам аплодировала баба Шура.'}},
+   r:{mood:'love', t:'Поцеловать первой', fx:{g:15,n:-5}, set:['first_kiss'], res:'Первый поцелуй был мокрым, холодным и самым лучшим на свете. Из окна первого этажа вам аплодировала баба Шура.'}},
 
   {id:'nastya_c1_moped', hero:'nastya', who:'Пустырь за гаражами', av:'🛵', bg:'#ffe9c7',
    lines:[['','Тоха притащил чей-то мопед. Дэн садится за руль и хлопает по сиденью сзади.'],
@@ -857,7 +867,7 @@ const STORY = [
   {id:'nastya_c1_mom_photo', hero:'nastya', who:'Мамин альбом', av:'📷', bg:'#f2e6d6',
    lines:[['','На антресолях ты находишь старый альбом. Мама в двадцать: смеётся, рядом парень в кожанке.'],
           ['{P1}','(заглядывает в комнату) Убери. Пожалуйста.'],
-          ['{P1}','Это твой отец. Он ушёл, когда тебе было полгода. Сказал «я не готов». Мне был двадцать один.'],
+          ['{P1}','Это твой отец. Он ушёл, когда я была беременная. Сказал «я не готов». Мне было двадцать два.'],
           ['Ты','(мама никогда о нём не говорила)']],
    l:{mood:'worried', t:'Убрать альбом и обнять маму', fx:{p:10,n:-5}, set:['know_mom_past'], res:'Мама долго держала тебя и сказала в макушку: «Я так боюсь, что ты повторишь. Просто боюсь».'},
    r:{mood:'worried', t:'«А почему ты мне не рассказывала?»', fx:{p:-5,n:5}, set:['know_mom_past'], res:'«Потому что нечего рассказывать. Был и ушёл». Мама захлопнула альбом. Вечером ты слышала, как она плачет на балконе с Игорем.'}},
@@ -869,8 +879,8 @@ const STORY = [
    l:{mood:'determined', t:'Схватить его за руку: «Не надо»', fx:{g:-5,n:5}, set:['den_calm_early'], res:'Он постоял, тяжело дыша, и отвернулся. «Только из-за тебя». Парни быстро ушли. Ты поняла: ты единственная, кого он слушает.'},
    r:{mood:'worried', t:'Промолчать', fx:{g:5,n:10}, res:'Дэн догнал их. Ты не видела, что было за углом. Он вернулся через минуту, потирая кулак: «Всё. Больше свистеть не будут».'}},
 
-  {id:'nastya_c1_den_bday', hero:'nastya', who:'День рождения Дэна', av:'🎁', bg:'#fff0f6',
-   lines:[['','У Дэна день рождения. Он делает вид, что ему всё равно: «Да чё там, просто дата».'],
+  {id:'nastya_c1_den_bday', hero:'nastya', who:'Месяц вместе', av:'🎁', bg:'#fff0f6',
+   lines:[['','Сегодня ровно месяц, как вы с Дэном вместе. Он делает вид, что ему всё равно: «Да чё там, просто дата».'],
           ['{F}','Ты что, без подарка пойдёшь? Купи ему духи, как у рэперов!','!lisa_lost'],
           ['Ты','(на карте — две тысячи. Это всё, что осталось от зарплаты)']],
    l:{mood:'love', t:'Сделать подарок своими руками', fx:{g:10,n:5}, res:'Ты собрала альбом из ваших фото, подписала каждое. Дэн листал его молча, потом отвернулся к окну. Пацаны потом рассказали — он плакал.'},
@@ -922,7 +932,8 @@ const STORY = [
    r:{mood:'relief', t:'Молча проводить Дэна', fx:{p:5,g:-5}, res:'Игорь ничего не сказал маме. Утром только буркнул: «Должна будешь».'}},
 
   {id:'nastya_c2_alena', hero:'nastya', who:'Гаражи, у костра', av:'🦊', bg:'#ffe3c2',
-   lines:[['','К костру подсаживается рыжая девчонка с пирсингом в брови.'],
+   lines:[['','Дэн и Шрам уже помирились. Пожали руки, поржали — «свои же, с детства». Будто и не было той ночи с разбитой губой.'],
+          ['','К костру подсаживается рыжая девчонка с пирсингом в брови.'],
           ['Алёна','Я Алёна, сестра Шрама. А ты, значит, новенькая у Дэна?'],
           ['Алёна','Ты не обижайся, но у него до тебя Ника была. Полтора года. Она до сих пор ему пишет.'],
           ['Ты','(Ника. Ника. Ника.)']],
@@ -947,11 +958,11 @@ const STORY = [
    r:{mood:'lost', t:'Отменить кино ради Дэна', fx:{g:10,p:-5,n:5}, set:['lisa_lost'], res:'Лиза прочитала и не ответила. Первого сентября она села за другую парту. Теперь у тебя есть только Дэн.'}},
 
   {id:'nastya_c2_kostya', hero:'nastya', who:'Подъезд, лифт сломан', av:'🧺', bg:'#e0f5f0',
-   lines:[['','Лифт опять не работает. Ты тащишь на девятый этаж две пятилитровые бутылки воды и пакет картошки.'],
-          ['','На четвёртом этаже сверху спускается парень в смешных круглых очках.'],
+   lines:[['','Лифт опять не работает. Ты тащишь на свой четвёртый этаж две пятилитровые бутылки воды и пакет картошки.'],
+          ['','На втором этаже сверху спускается парень в смешных круглых очках.'],
           ['Костя','Давай помогу. Я Костя, с пятого. Учусь на фельдшера, так что носить тяжёлое — моя специальность.'],
           ['Ты','(он смешной. И не пялится)']],
-   l:{mood:'tired', t:'«Спасибо, я сама»', fx:{n:5}, res:'Костя кивнул и пошёл дальше. На восьмом этаже ты пожалела: руки отваливались.'},
+   l:{mood:'tired', t:'«Спасибо, я сама»', fx:{n:5}, res:'Костя кивнул и пошёл дальше. На третьем этаже ты пожалела: руки отваливались.'},
    r:{mood:'happy', t:'Отдать ему картошку и поболтать', fx:{n:-5}, set:['kostya_met'], res:'Пока поднимались, он рассказал, как на практике в скорой бабушка подарила ему банку огурцов. Ты смеялась до самой двери.'}},
 
   {id:'nastya_c2_shram_ride', hero:'nastya', who:'Остановка, ливень', av:'🚘', bg:'#d6e6ff',
@@ -1028,7 +1039,8 @@ const STORY = [
    r:{mood:'happy', t:'Перевести разговор на голубцы', fx:{p:10,n:-5}, res:'Голубцы спасли вечер. Дэн съел пять и похвалил так искренне, что мама растаяла: «Заходи ещё, Денис».'}},
 
   {id:'nastya_c2_rain_roof', hero:'nastya', who:'Крыша заброшки, сентябрь', av:'🌆', bg:'#e0e0ff',
-   lines:[['','Вы снова на той крыше. Город внизу, Волга, огни моста.'],
+   lines:[['','Вы снова на той крыше. Город внизу, Волга, огни моста.','late'],
+          ['','Дэн всё-таки затащил тебя на крышу той самой заброшки. Город внизу, Волга, огни моста.','!late'],
           ['{g}','Когда-нибудь у меня будет машина. Я посажу тебя и увезу отсюда. В Питер. Или на море.'],
           ['{g}','А ты будешь визажистом у звёзд. А я — их водителем, ха.'],
           ['Ты','(звучит как мечта. И как сказка)']],
@@ -1145,13 +1157,17 @@ const STORY = [
    l:{mood:'determined', t:'Увести Дэна от драки', fx:{g:5,n:5}, set:['den_calm'], res:'Ты схватила его за руку и увела к палаткам. Он трясся от злости, но послушался: «Только ради тебя». Он запомнит, что ты умеешь его остановить.'},
    r:{mood:'shocked', t:'Не вмешиваться', fx:{g:10,n:10}, set:['den_violent'], res:'Дэн разбил Шраму нос. Пацаны их еле разняли. Дэн, весь в чужой крови, пнул бутылку и ушёл в темноту, к воде.'}},
 
-  // СКРЫТАЯ ВЕТКА: ночь со Шрамом. Только если она улыбалась Шраму, тайно ездила с ним, поссорилась с Дэном и не остановила драку
-  {id:'nastya_c3_lake_night', hero:'nastya', all:['lake_yes','shram_smile','shram_ride','lake_quarrel','den_violent'], who:'Озеро, за палатками, 01:30', av:'🌑', bg:'#2a2340',
-   lines:[['','Дэна нет уже час. Он не берёт трубку. У костра храпит Тоха.'],
-          ['','У своей машины стоит Шрам. Прикладывает к разбитому носу банку из холодильника.'],
-          ['Шрам','Твой психанул и ушёл. Он всегда так. Ты ему не нужна, малая, ты ему — трофей.'],
+  // СКРЫТАЯ ВЕТКА: ночь со Шрамом. Только если поехала на озеро и поссорилась с Дэном либо не остановила драку
+  {id:'nastya_c3_lake_night', hero:'nastya', if:'lake_yes', any:['den_violent','lake_quarrel'], who:'Озеро, за палатками, 01:30', av:'🌑', bg:'#2a2340',
+   lines:[['','Дэна нет уже час. Он не берёт трубку. У костра храпит Тоха.','den_violent'],
+          ['','Дэн обещал вернуться через минуту — и снова ушёл за деревья с телефоном. Прошёл час. У костра храпит Тоха.','!den_violent'],
+          ['','У своей машины стоит Шрам. Прикладывает к разбитому носу банку из холодильника.','den_violent'],
+          ['','У своей машины стоит Шрам. Крутит на пальце ключи.','!den_violent'],
+          ['Шрам','Твой психанул и ушёл. Он всегда так. Ты ему не нужна, малая, ты ему — трофей.','den_violent'],
+          ['Шрам','Твой всё с телефоном? Он всегда так. Ты ему не нужна, малая, ты ему — трофей.','!den_violent'],
           ['Шрам','Поехали отсюда. Довезу до города. Тут холодно.'],
-          ['Ты','(обида. холод. и его голос — спокойный, как тогда, под дождём)']],
+          ['Ты','(обида. холод. и его голос — спокойный, как тогда, под дождём)','shram_ride'],
+          ['Ты','(холодно. темно. телефон Дэна не отвечает. а до города двадцать километров)','!shram_ride']],
    l:{mood:'worried', t:'Пойти искать Дэна', fx:{g:5,n:10}, res:'Ты пошла к воде с фонариком от телефона. Шрам что-то сказал тебе вслед — ты не расслышала.'},
    r:{mood:'lost', t:'Уехать со Шрамом', fx:{g:-10,n:15}, set:['shram_night'], res:'Ты села в его машину. Домой ты вернулась только утром. Что было той ночью, ты потом старалась не вспоминать. Шрам сказал одно: «Никому. Поняла?»'}},
 
@@ -1166,18 +1182,18 @@ const STORY = [
 
   // ВЕТКА: не поехала → ревность
   {id:'nastya_lake_stories', hero:'nastya', if:'lake_no', who:'Воскресенье, ночь', av:'📱', bg:'#e6e0ff',
-   lines:[['Сторис','Дэн: озеро, костёр 🔥 и рыжая девчонка у него на плече.'],
-          ['{F}','Это Алёна, сестра Шрама. Она за всеми пацанами бегает.','!lisa_lost'],
+   lines:[['Сторис','Дэн: озеро, костёр 🔥 и рыжая Алёна у него на плече.'],
+          ['{F}','Опять эта Алёна. Не бери в голову, она за всеми пацанами бегает.','!lisa_lost'],
           ['Ты','(два дня не отвечал. А тут — сторис)']],
    l:{mood:'crying', t:'Написать ей гадость', fx:{n:10,g:-5}, set:['jealous_me'], res:'Она отправила скрин твоего сообщения в общий чат пацанов. Дэн написал: «ты чё творишь». Над тобой смеялся весь двор.'},
    r:{mood:'relief', t:'Спросить Дэна прямо', fx:{g:5}, res:'«Она сама села, я чё, оттолкну?» Через час он стоял под окном с шаурмой: «Мир?»'}},
 
   {id:'nastya_c3_after_lake', hero:'nastya', if:'shram_night', who:'Понедельник', av:'🤐', bg:'#e6e6ee',
-   lines:[['{g}','Ты где была ночью?! Я до утра тебя искал! Тоха сказал, ты уехала!'],
+   lines:[['{g}','Ты где была ночью?! Я до утра тебя искал! Проснулись — тебя нет!'],
           ['Ты','(Шрам сказал: «Никому»)'],
           ['Алёна','(в чате) я видела, как ты садилась в машину к брату 👀 не переживай, я никому. пока что'],
           ['Ты','(«пока что»)']],
-   l:{mood:'worried', t:'Соврать: «Уехала с Тохой»', fx:{g:5,n:15}, set:['shram_secret'], res:'Тоха был пьян и ничего не помнил. Дэн поверил. Ты не спала две ночи.'},
+   l:{mood:'worried', t:'Соврать: «Вызвала такси»', fx:{g:5,n:15}, set:['shram_secret'], res:'«Такси. На озеро. Ночью», — повторил Дэн. Но поверил. Ты не спала две ночи.'},
    r:{mood:'crying', t:'«Уехала одна на попутке»', fx:{g:-10,n:10}, res:'«Ты дура?! На трассе ночью?!» Дэн орал час. Потом обнял и не отпускал. Ты чувствовала себя самым гадким человеком на свете.'}},
 
   {id:'nastya_c3_shram_texts', hero:'nastya', if:'shram_night', who:'Ночь, телефон', av:'📳', bg:'#2a2340',
@@ -1220,6 +1236,8 @@ const STORY = [
   {id:'nastya_c3_den_job', hero:'nastya', who:'Ноябрь, первый снег', av:'❄️', bg:'#e6f0ff',
    lines:[['{g}','Короче, новости. Мне работу предложили.'],
           ['{g}','Шрам говорит — дело простое: возить «посылки». Двадцать тысяч в неделю.','!shram_night'],
+          ['{g}','Шрам опять зовёт. Говорит, за нос не в обиде. Возить «посылки», двадцать тысяч в неделю.','shram_night&den_violent'],
+          ['{g}','Шрам опять зовёт. Добрый какой-то стал. Возить «посылки», двадцать тысяч в неделю.','shram_night&!den_violent'],
           ['{g}','Ашот с шиномонтажа берёт учеником. Пятнадцать в месяц, но честно.'],
           ['Ты','(«посылки» от Шрама… или шиномонтаж за копейки)']],
    l:{mood:'relief', t:'«Иди к Ашоту»', fx:{g:-5,p:5}, set:['den_ashot_hint'], res:'Дэн скривился: «Пятнадцать тысяч — это смешно». Но на следующий день пришёл с чёрными от мазута руками.'},
@@ -1258,8 +1276,8 @@ const STORY = [
 
   {id:'nastya_c3_app', hero:'nastya', who:'Уведомление в телефоне', av:'📅', bg:'#ffd6e7',
    lines:[['','На экране всплывает уведомление от приложения-календаря.'],
-          ['','«Задержка: 9 дней. Хотите отметить симптомы?»'],
-          ['Ты','(девять дней… это же просто стресс. Контрольные, мама, Шрам у школы…)'],
+          ['','«Задержка: 3 недели. Хотите отметить симптомы?»'],
+          ['Ты','(три недели… это же просто стресс. Контрольные, мама, Шрам у школы…)'],
           ['Ты','(та ночь на озере…)','shram_night']],
    l:{mood:'worried', t:'Удалить уведомление', fx:{n:15}, res:'Ты смахнула уведомление. Потом ещё одно, через день. Потом удалила приложение совсем.'},
    r:{mood:'worried', t:'Отметить: «тошнота, усталость»', fx:{n:10}, res:'Приложение предложило: «Рекомендуем сделать тест на беременность». Ты выключила телефон и долго сидела в темноте.'}},
@@ -1296,11 +1314,11 @@ const STORY = [
    lines:[['','Ты сунула тест в карман джинсов и сказала маме, что живот болит. Через три дня джинсы отправились в стирку.'],
           ['{P1}','Я [[стирал|стирала]] твои джинсы.'],['','На стол ложится тест с двумя полосками.'],['{P1}','Не ври мне. Только не сейчас.']],
    l:{mood:'worried', t:'«Это тест {F:р}!»', fx:{p:-15,n:10}, set:['told'], res:'Враньё вскрылось за пять минут — один звонок маме {F:р}.'},
-   r:{mood:'relief', t:'«Да. Мой»', fx:{p:-5,n:-5}, set:['told'], res:'{P1} [[обнял|обняла]] тебя. Впервые за год.'}},
+   r:{mood:'relief', t:'«Да. Мой»', fx:{p:-5,n:-5}, set:['told'], res:'{P1} [[обнял|обняла]] тебя. Молча и очень крепко.'}},
 
 
   // ---- глава 4: неделя после теста (общая для всех линий) ----
-  {id:'nastya_c4_night_after', hero:'nastya', w:7, who:'Первая ночь после теста, 03:20', av:'🌙', bg:'#2a2340',
+  {id:'nastya_c4_night_after', hero:'nastya', w:7, who:'Ночь после разговора, 03:20', av:'🌙', bg:'#2a2340',
    lines:[['','Ты лежишь и смотришь в потолок. На тумбочке — телефон. В переписке с Дэном курсор мигает уже час.'],
           ['Ты','(«нам надо поговорить» — нет. «я беременна» — нет. «привет» — глупо)'],
           ['','За стенкой мама тоже не спит. Ты слышишь, как она ходит по кухне.']],
@@ -1372,15 +1390,17 @@ const STORY = [
    lines:[['','Очередь из беременных женщин. Ты самая младшая. Одна женщина смотрит на тебя и на маму и качает головой.'],
           ['Врач','Так. Срок — семь-восемь недель. По датам зачатие — где-то в конце сентября. Двадцать шестое — двадцать восьмое.'],
           ['Врач','Встаём на учёт. Анализы, витамины, никаких энергетиков. Ясно, мамочка?'],
-          ['Ты','(конец сентября. Двадцать седьмое. Озеро.)'],
+          ['Ты','(конец сентября. Двадцать седьмое. Озеро.)','lake_yes'],
+          ['Ты','(конец сентября. Дэн как раз вернулся с озера, и вы мирились)','!lake_yes'],
           ['Ты','(та ночь. Ты уехала со Шрамом. А с Дэном — когда было в последний раз? До озера? После?)','shram_night']],
    l:{mood:'worried', t:'Пересчитать даты по календарю', fx:{n:10}, set:['dates_checked'], res:'Ты листала календарь в телефоне прямо в коридоре консультации.'},
    r:{mood:'calm', t:'Не думать. Просто срок', fx:{n:-5}, res:'Семь недель. Ты записала в заметки «7 нед» и сфотографировала направление на анализы.'}},
 
   // СКРЫТАЯ ЛИНИЯ Г: дата совпадает с ночью на озере
-  {id:'nastya_c4_shram_count', hero:'nastya', all:['shram_night','dates_checked'], w:8, who:'Коридор консультации', av:'📅', bg:'#2a2340',
-   lines:[['','Ты сверяешь даты. Раз. Другой. Третий.'],
-          ['Ты','(с Дэном вы поссорились за неделю до озера. Помирились только в октябре)'],
+  {id:'nastya_c4_shram_count', hero:'nastya', if:'shram_night', w:8, who:'Коридор консультации', av:'📅', bg:'#2a2340',
+   lines:[['','Ты сверяешь даты. Раз. Другой. Третий.','dates_checked'],
+          ['','Ты обещала себе не думать. Но пальцы сами открывают календарь. Раз. Другой. Третий.','!dates_checked'],
+          ['Ты','(с Дэном в те дни — ничего. До озера вы ругались, а помирились только в октябре)'],
           ['Ты','(двадцать седьмое сентября. Машина Шрама. Трасса. Утро)'],
           ['','Мама зовёт тебя из кабинета. Ты не слышишь.'],
           ['Ты','(это не Дэн.)']],
@@ -1394,8 +1414,8 @@ const STORY = [
    l:{mood:'happy', t:'Сфотографировать «до»', fx:{n:-5}, res:'Первая фотка в новой папке «Мы». Через полгода ты будешь смеяться: какой же он тут плоский.'},
    r:{mood:'thoughtful', t:'Выключить свет и уйти', fx:{n:5}, res:'В темноте было проще. Но ты ещё долго лежала, держа руку на животе.'}},
 
-  {id:'nastya_c4_kostya_stairs', hero:'nastya', w:8, who:'Лестница, четвёртый этаж', av:'🚑', bg:'#e0f5f0',
-   lines:[['','Лифт опять не работает. На четвёртом этаже ты садишься на ступеньку — кружится голова.'],
+  {id:'nastya_c4_kostya_stairs', hero:'nastya', w:8, who:'Лестница, третий этаж', av:'🚑', bg:'#e0f5f0',
+   lines:[['','Лифт опять не работает. На третьем этаже ты садишься на ступеньку — кружится голова.'],
           ['Костя','Эй. Ты чего? Голову ниже колен. Дыши. Вот так.'],
           ['Костя','(тихо) Я в аптеке видел, что ты покупала. Я никому. Просто… если что — я на пятом. Ночью тоже.','kostya_met'],
           ['Костя','Я Костя, с пятого. Учусь на фельдшера. Если станет плохо — стучи. Ночью тоже.','!kostya_met'],
@@ -1417,7 +1437,7 @@ const STORY = [
           ['{g}','или это из-за шрама опять','shram_told_off'],
           ['Ты','(пора.)']],
    l:{mood:'worried', t:'«Нам надо встретиться»', fx:{n:10}, res:'Он ответил через секунду: «где и когда». Ты назначила на завтра. Ночь была длинной.'},
-   r:{mood:'worried', t:'Ничего не отвечать ещё день', fx:{n:15,g:-5}, res:'Он писал каждый час. Потом позвонил двадцать раз. Ты поняла: тянуть больше нельзя.'}},
+   r:{mood:'worried', t:'Ничего не отвечать ещё день', fx:{n:15,g:-5}, res:'Он писал каждый час. Потом позвонил двадцать раз. Ты сдалась: «завтра. на лавочке».'}},
 
   // ---- сообщить парню ----
   {id:'nastya_tell', hero:'nastya', w:8, who:'Переписка с Дэном, ночь', av:'💬', bg:'#dfe9ff',
@@ -1429,7 +1449,7 @@ const STORY = [
 
   // ВЕТКА: заблокировала → Дэн исчез. Главная развилка: жить без него или вернуть
   {id:'nastya_den_gone', hero:'nastya', if:'den_gone', w:9, who:'Прошло три недели', av:'🕳️', bg:'#e6e6ee',
-   lines:[['','Дэн удалился из всех соцсетей. Не пишет, не звонит, во дворе не появляется. Ты его разблокировала — тишина.'],
+   lines:[['','Дэн не пишет, не звонит, во дворе не появляется. Ты его разблокировала — тишина.'],
           ['{F}','Видела его у ТЦ с пацанами. Спросила про тебя. Он сказал: «Это не моё».','!lisa_lost'],
           ['','Знакомая из параллели пишет: видела Дэна у ТЦ. Про тебя он сказал: «Это не моё».','lisa_lost'],
           ['Ты','(«не моё»)'],
@@ -1445,7 +1465,7 @@ const STORY = [
           ['{P2}','Что «Игорь»? Кормить их кто будет? Я? На мою зарплату с маршрутки?'],
           ['{P2}','А папаша где? Сбежал, как я и говорил.','den_out'],
           ['{P2}','Нашёлся, значит, твой герой? Три недели бегал, а теперь что — жениться прибежит?','den_back'],
-          ['Ты','(Дэн обещал: «Завтра приду знакомиться с твоими». Ты сама не знаешь, придёт ли)','den_back'],
+          ['Ты','(Дэн обещал: «Завтра приду говорить с твоими». Ты сама не знаешь, придёт ли)','den_back'],
           ['{P1}','(тебе) Решать тебе. Помогать буду. Но нянчить — нет, у меня две смены.']],
    l:{mood:'determined', t:'«Я справлюсь сама»', fx:{n:10}, res:'Игорь закатил глаза. Мама впервые посмотрела на тебя как на взрослую.'},
    r:{mood:'thoughtful', t:'«Пусть его семья тоже помогает»', fx:{p:-5,g:5}, res:'Мама вздохнула: «Значит, будем знакомиться с его роднёй. Хочет он того или нет».'}},
@@ -1532,7 +1552,7 @@ const STORY = [
   {id:'nastya_c4a_den_late', hero:'nastya', none:['den_out','shram_knows'], w:10, who:'Поздний вечер', av:'🍺', bg:'#d6d6f0',
    lines:[['','Дэн обещал прийти к девяти — поговорить с Игорем по-мужски. Сейчас одиннадцать.'],
           ['','Звонок в дверь. Дэн еле стоит. Пацаны «обмывали» новость.'],
-          ['{g}','Нас-тя! Я пришёл… знакомиться с папой. Ну, с не-папой. Неважно!'],
+          ['{g}','Нас-тя! Я пришёл… поговорить с папой. Ну, с не-папой. Неважно!'],
           ['','В коридор выходит Игорь. Медленно. В майке.']],
    l:{t:'Встать между ними', fx:{n:15}, set:['stood_between']},
    r:{t:'Захлопнуть дверь перед Дэном', fx:{n:10,g:-10}}},
@@ -1548,7 +1568,7 @@ const STORY = [
    r:{t:'Схватить Игоря за руку', fx:{p:5,g:-5,n:10}, set:['held_igor']}},
 
   /* ---- ГЛАВА 4 · ЛИНИИ Б и В: без Дэна ---- */
-  {id:'nastya_c4b_silence', hero:'nastya', if:'den_out', w:9, who:'Первая неделя без него', av:'📵', bg:'#e6e6ee',
+  {id:'nastya_c4b_silence', hero:'nastya', if:'den_out', w:9, who:'Неделя, как ты его «забыла»', av:'📵', bg:'#e6e6ee',
    lines:[['','Телефон молчит. Ты проверяешь его каждые пять минут. «Был(а) в сети вчера в 23:14».'],
           ['','Ты удалила его номер. Потом восстановила. Потом снова удалила.'],
           ['{P1}','Насть, поешь хоть что-нибудь. Ради неё. Или него.']],
@@ -1575,7 +1595,7 @@ const STORY = [
           ['Алёна','мне брат сказал. брат вообще про тебя часто спрашивает 👀','shram_night'],
           ['Ты','(«с кем-то ещё»)']],
    l:{mood:'worried', t:'Ответить: «Пусть говорит»', fx:{n:10}, res:'Алёна прислала «💪». Но ты весь вечер прокручивала в голове: кто ещё это слышал? Кто поверил?'},
-   r:{mood:'worried', t:'Заблокировать Алёну', fx:{n:5}, res:'Ты заблокировала её. Но слова остались. Ночью ты не спала.'}},
+   r:{mood:'worried', t:'Не отвечать Алёне', fx:{n:5}, res:'Ты убрала телефон в ящик. Но слова остались. Ночью ты не спала.'}},
 
   {id:'nastya_c4b_igor_goes', hero:'nastya', if:'den_out', w:9, who:'Игорь уезжает на Заречный', av:'🚐', bg:'#e6e6e6',
    lines:[['{P2}','Где он живёт? Адрес. Я просто поговорю.'],
@@ -1604,7 +1624,7 @@ const STORY = [
    lines:[['','Ты зашла к Гуле за самсой. Она посмотрела на тебя один раз — и всё поняла.'],
           ['Гуля','Садись. Чай. С мятой — от тошноты.'],
           ['Гуля','Я говорила тебе про мальчиков с Заречного? Говорила. Но я не скажу «я же говорила». Я скажу: приходи работать. Посуду мыть можно и сидя.']],
-   l:{mood:'relief', t:'«Спасибо. Я приду»', fx:{m:5,n:-5}, set:['gulya_job2'], res:'Гуля дала тебе фартук и стул у раковины. «Тысяча за смену. Сколько сможешь». Дед Миша сунул тебе ириску.'},
+   l:{mood:'relief', t:'«Спасибо. Я приду»', fx:{m:5,n:-5}, set:['gulya_job2'], res:'Гуля дала тебе фартук и стул у раковины. «Тысяча за смену. Сколько сможешь». Дед Миша, который ест здесь плов каждый день, сунул тебе ириску.'},
    r:{mood:'crying', t:'Расплакаться у неё на кухне', fx:{n:-10}, res:'Гуля гладила тебя по голове жирной от плова рукой и пела что-то на своём языке. Стало легче.'}},
 
   {id:'nastya_c4b_katya', hero:'nastya', if:'den_out', w:10, who:'Школьный коридор', av:'🙄', bg:'#eaf2ff',
@@ -1710,7 +1730,8 @@ const STORY = [
   {id:'nastya_c5a_igor_den', hero:'nastya', none:['den_out','shram_knows'], w:11, who:'Кухня, мужской разговор', av:'☕', bg:'#e6e6e6',
    lines:[['','Дэн пришёл трезвым. С пакетом пряников. Бровь заклеена пластырем.'],
           ['{P2}','Садись. Чай. Рассказывай, как жить собираешься.'],
-          ['{g}','Работаю у Ашота. Летом — в колледж на автомеханика. Пить не буду. Это… за коридор. Простите.'],
+          ['{g}','Работаю у Ашота. Летом — в колледж на автомеханика. Пить не буду. Это… за коридор. Простите.','!den_college'],
+          ['{g}','Работаю у Ашота. Учусь заочно на автомеханика. Пить не буду. Это… за коридор. Простите.','den_college'],
           ['{P2}','(пауза) Рука у тебя крепкая. А голова — посмотрим.']],
    l:{mood:'relief', t:'Остаться и держать Дэна за руку', fx:{g:5,p:-5}, res:'Игорь покосился на ваши руки и ничего не сказал. Чай пили сорок минут. Сорок минут без драки — это рекорд.'},
    r:{mood:'happy', t:'Уйти и дать им поговорить', fx:{p:5,g:-5}, res:'Через стенку ты слышала только «ну», «понял» и «смотри у меня». Дэн вышел красный, но живой: «Он нормальный, кстати». Ты чуть не упала.'}},
@@ -1723,7 +1744,7 @@ const STORY = [
    r:{mood:'thoughtful', t:'Промолчать', fx:{g:-5,n:-5}, res:'Палыч ушёл. Дэн пнул сугроб: «Ему лишь бы докопаться». Но ты видела: ему было стыдно перед тобой.'}},
 
   /* ---- ГЛАВА 5 · линия Б, начало ---- */
-  {id:'nastya_c5b_ride_home', hero:'nastya', all:['den_out','route_alone'], none:['shram_knows'], w:11, who:'Маршрутка №47', av:'🚐', bg:'#e6e6e6',
+  {id:'nastya_c5b_ride_home', hero:'nastya', all:['den_out','route_alone'], none:['shram_knows'], w:11, who:'Маршрутка №12', av:'🚐', bg:'#e6e6e6',
    lines:[['','Игорь везёт тебя из больницы на своей маршрутке. Рейс по расписанию — пассажиры, остановки, «за проезд передаём».'],
           ['','Мужик на переднем сиденье курит в форточку. Игорь тормозит так, что все подпрыгивают.'],
           ['{P2}','Выйди. Беременная в салоне. Пешком дойдёшь — полезно.']],
@@ -1747,7 +1768,8 @@ const STORY = [
   /* ---- ГЛАВА 5 · линия В, начало ---- */
   {id:'nastya_c5c_discharge', hero:'nastya', all:['den_out','route_kostya'], none:['shram_knows'], w:11, who:'Выписка, крыльцо больницы', av:'🏥', bg:'#e0f5f0',
    lines:[['','Мама прибежала с ночной смены прямо в рабочем халате. Обнимает тебя, а потом — неожиданно — Костю.'],
-          ['{P1}','Это ты её привёз? Ты? Господи, сколько тебе — восемнадцать?'],
+          ['{P1}','Это ты её привёз? Ты? Господи, сколько тебе — восемнадцать?','!kostya_helped'],
+          ['{P1}','Опять ты! Сначала меня с давлением откачал, теперь её. Сколько ж тебе лет, спаситель?','kostya_helped'],
           ['Костя','Девятнадцать. Я фельдшер. Почти. Третий курс.'],
           ['{P1}','Почти фельдшер… (смеётся сквозь слёзы) Пойдём, почти фельдшер, накормлю тебя пирогом.']],
    l:{mood:'happy', t:'Взять Костю под руку', fx:{n:-5,p:5}, res:'Костя покраснел до ушей и всю дорогу нёс твою сумку, как хрустальную. Мама шла сзади и улыбалась.'},
@@ -1760,7 +1782,7 @@ const STORY = [
    l:{mood:'happy', t:'«Останься на чай»', fx:{n:-10}, set:['kostya_tea'], res:'Он пил чай с вареньем и рассказывал про вызовы: бабушка вызывает скорую поговорить, дед с аппендицитом просит не говорить жене. Ты смеялась впервые за неделю.'},
    r:{mood:'happy', t:'«Спасибо. До завтра»', fx:{n:5}, res:'Он кивнул и ушёл. Завтра ровно в семь — снова звонок. И послезавтра. Ты начала ждать семи часов.'}},
 
-  {id:'nastya_c5c_kostya_mom', hero:'nastya', all:['den_out','route_kostya'], none:['shram_knows'], w:11, who:'Лестница, пятый этаж', av:'👩‍💼', bg:'#e6e6ee',
+  {id:'nastya_c5c_kostya_mom', hero:'nastya', all:['den_out','route_kostya'], none:['shram_knows'], w:11, who:'Лестница, четвёртый этаж', av:'👩‍💼', bg:'#e6e6ee',
    lines:[['','На лестнице — женщина в норковой шапке. Смотрит на тебя, на живот, которого ещё не видно, — и всё равно видит.'],
           ['Мама Кости','Вы, я так понимаю, та самая соседка. Константин теперь каждый вечер «на вызове» на четвёртом этаже.'],
           ['Мама Кости','У него сессия. Красный диплом. И, простите, своя жизнь.']],
@@ -1844,25 +1866,25 @@ const STORY = [
 
   // ---- его мама ----
   {id:'nastya_svek', hero:'nastya', none:['den_out'], w:10, who:'Квартира Дэна, вечер', av:'👵', bg:'#ffe6d6',
-   lines:[['','Хрущёвка на Заречном. Дэн впервые ведёт тебя к себе домой — знакомиться с мамой.','!den_back'],
-          ['','Ты снова в этой хрущёвке на Заречном. В прошлый раз тётя Люба только открыла тебе дверь. Сегодня — официальное знакомство.','den_back'],
+   lines:[['','Знакомая хрущёвка на Заречном. Раньше ты приходила сюда просто «Настей Дэна». Сегодня — первый раз с тех пор, как его мама всё знает.','!den_back'],
+          ['','Ты снова в этой хрущёвке на Заречном. В прошлый раз тётя Люба молча открыла тебе дверь. Сегодня вы пришли поговорить.','den_back'],
           ['','Его мама, тётя Люба, только пришла с рынка, где торгует овощами. Руки в трещинах, на плите кипит суп.'],
-          ['{g}','Мам, это Настя. Ну… про которую я говорил.'],
-          ['Свекровь','Говорил он… Недавно буркнул «мам, ты бабушкой будешь» — и ушёл к пацанам.','!den_back'],
+          ['{g}','Мам, мы с Настей. Поговорить. Ну… про то самое.'],
+          ['Свекровь','Знаю я про то самое. Буркнул на бегу «мам, ты бабушкой будешь» — и ушёл к пацанам.','!den_back'],
           ['Свекровь','Говорил он… Три недели от тебя прятался, дурень. Хорошо, что ты сама пришла.','den_back'],
           ['Свекровь','Проходи, дочка, не стой в дверях. Чай будешь? С сушками.'],
           ['Ты','(она смотрит на тебя без злости. Просто очень устало)'],
           ['Свекровь','Скажу тебе честно, по-женски. Дэна моего ты особо не жди. Он в отца пошёл.'],
           ['Свекровь','Но внука или внучку я не брошу. Чем смогу — помогу.']],
-   l:{mood:'thoughtful', t:'Спросить, где его отец', fx:{n:5}, set:['know_father'],
-      res:'Тётя Люба помолчала: «Сидит. Шестой год. Тоже начинал с „подработки с пацанами“». Дэн вышел на балкон и не возвращался до конца разговора.'},
+   l:{mood:'thoughtful', t:'Спросить, за что сидит его отец', fx:{n:5}, set:['know_father'],
+      res:'Тётя Люба помолчала: «Шестой год уже. А начинал тоже с „подработки с пацанами“». Дэн вышел на балкон и не возвращался до конца разговора.'},
    r:{mood:'relief', t:'«Спасибо, тётя Люба»', fx:{g:5,n:-5}, set:['luba_close'],
       res:'Она сунула тебе пакет яблок с рынка и пакет детских вещей: «От соседки, ей уже не надо». Дэн впервые за вечер улыбнулся.'}},
 
   // ВЕТКА: без Дэна → его мама приходит сама
   {id:'nastya_svek_alone', hero:'nastya', if:'den_out', w:10, who:'Звонок в дверь', av:'🍎', bg:'#ffe6d6',
-   lines:[['','На пороге — незнакомая уставшая женщина с пакетом яблок.'],
-          ['Свекровь','Ты Настя? Я Люба. Мама этого… оболтуса. Адрес мне его дружки сказали.'],
+   lines:[['','На пороге — тётя Люба, мама Дэна. С пакетом яблок. За этот месяц она будто постарела.'],
+          ['Свекровь','Можно, Настя? Я ненадолго. Адрес мне Тоха сказал.'],
           ['Свекровь','Он сбежал. А я — нет. Внук или внучка — моя кровь.'],
           ['{P1}','(из кухни) Настя, кто там?']],
    l:{mood:'thoughtful', t:'Закрыть дверь', fx:{n:5,p:5}, res:'Тётя Люба оставила пакет у двери. Утром там же лежал второй — с пелёнками.'},
@@ -1887,7 +1909,7 @@ const STORY = [
   {id:'nastya_c5a_nika', hero:'nastya', none:['den_out','shram_knows'], w:11, who:'Сторис Ники', av:'💋', bg:'#ffe6ea',
    lines:[['Ника','(в сторис) некоторые залетают, чтоб удержать парня 🤰🤡 ну-ну, удачи'],
           ['','Сорок лайков за десять минут. Половина — из твоей школы.'],
-          ['Ты','(Дэн был с ней два года. До тебя)']],
+          ['Ты','(Дэн был с ней полтора года. До тебя)']],
    l:{mood:'relief', t:'Показать Дэну', fx:{g:5,n:5}, res:'Дэн написал Нике одно слово. Какое — ты не видела. Через минуту сторис исчезла, а Ника заблокировала вас обоих.'},
    r:{mood:'determined', t:'Ответить ей самой', fx:{n:-5,g:-5}, res:'«Удержать? Его? Забирай, если сможешь 😘». Ника не ответила. Но ты знала: это не конец.'}},
 
@@ -1903,8 +1925,8 @@ const STORY = [
    lines:[['','Ты идёшь из школы и видишь Дэна. Он стоит у ломбарда, прижавшись лбом к стеклу.'],
           ['','Ты прячешься за остановкой. Он заходит внутрь и выходит через пять минут — без своей цепочки.'],
           ['Ты','(цепочка отца. Единственное, что у него от отца осталось)']],
-   l:{mood:'crying', t:'Догнать и спросить', fx:{g:5,n:-5}, res:'«Сдал. На кроватку задаток внёс. Белую. Ты чё ревёшь?» Ты ревела до самого дома, а он шёл рядом и не понимал, что сделал не так.'},
-   r:{mood:'thoughtful', t:'Сделать вид, что не видела', fx:{n:5}, res:'Ты пошла домой другой дорогой. Через неделю у вас в коридоре стояла белая кроватка. Дэн ходил с голой шеей и делал вид, что так и было.'}},
+   l:{mood:'crying', t:'Догнать и спросить', fx:{g:5,n:-5}, res:'«Сдал. Сапоги тебе купил, зимние. Твои ж текут. Ты чё ревёшь?» Ты ревела до самого дома, а он шёл рядом и не понимал, что сделал не так.'},
+   r:{mood:'thoughtful', t:'Сделать вид, что не видела', fx:{n:5}, res:'Ты пошла домой другой дорогой. Вечером он принёс тебе тёплые сапоги: «Твои ж текут». Дэн ходил с голой шеей и делал вид, что так и было.'}},
 
   /* ---- ГЛАВА 5 · общие сцены (часть 2) ---- */
   {id:'nastya_c5_igor_garage', hero:'nastya', w:12, who:'Гараж Игоря', av:'🛠️', bg:'#e6e6e6',
@@ -1939,7 +1961,7 @@ const STORY = [
   {id:'nastya_c5_names', hero:'nastya', w:12, who:'Ночь, заметки', av:'📝', bg:'#ffe6f2',
    lines:[['','Ты не спишь и пишешь в заметках имена. Если девочка: Алиса. Мирослава. Вероника. Ева.'],
           ['','Если мальчик — пусто. Почему-то ты уверена, что будет девочка.'],
-          ['{g}','(смс) не спишь? я тоже. Мирослава, да? 😄','!den_out&!shram_knows'],
+          ['{g}','(смс) не спишь? я тоже. опять имена придумываешь? 😄','!den_out&!shram_knows'],
           ['Ты','(а отчество? Какое у неё будет отчество?)','shram_knows']],
    l:{mood:'happy', t:'Подчеркнуть «Алиса»', fx:{n:-5}, res:'«Алиса». Как в Стране чудес. Ты уснула с этим словом.'},
    r:{mood:'worried', t:'Удалить список', fx:{n:5}, res:'Рано. Страшно загадывать. Ты удалила заметку — но имена всё равно остались в голове.'}},
@@ -2034,7 +2056,7 @@ const STORY = [
   {id:'nastya_c5b_mom_dress', hero:'nastya', all:['den_out','route_alone'], none:['shram_knows'], w:12, who:'Мамин шкаф', av:'👗', bg:'#fff0f6',
    lines:[['','В глубине маминого шкафа — чехол. Внутри белое платье. Простое, с кружевным воротником. Ни разу не надетое.'],
           ['{P1}','Мы с твоим отцом должны были расписаться в июне. Платье я купила в мае. А в апреле он уехал.'],
-          ['{P1}','Двадцать лет вожу его с квартиры на квартиру. Глупо, да?']],
+          ['{P1}','Семнадцать лет вожу его с квартиры на квартиру. Глупо, да?']],
    l:{mood:'happy', t:'«Примерь. Сейчас»', fx:{p:5,n:-5}, res:'Мама надела платье поверх домашних штанов. Оно сидело идеально. Вы стояли перед зеркалом и смеялись так, что прибежал Игорь — и замолчал на полуслове.'},
    r:{mood:'thoughtful', t:'Молча обнять её', fx:{n:5}, res:'Мама застегнула чехол и убрала платье обратно. «Не глупо», — сказала ты. Она кивнула. Шкаф закрылся тихо, как дверь в чужую жизнь.'}},
 
@@ -2184,7 +2206,7 @@ const STORY = [
   // РАЗВИЛКА ПУТЕЙ: предложение руки и сердца
   {id:'nastya_proposal', hero:'nastya', none:['den_out'], w:12, who:'Декабрь, вечер', av:'💍', bg:'#ffd6e7',
    lines:[['','Дэн ведёт тебя на ту самую крышу на заброшке. Город внизу в огнях. Холодно, он отдаёт тебе свою шапку.','late'],
-          ['','Дэн ведёт тебя гулять по набережной. Ветер с Волги, первый снег, ларёк с шаурмой.','!late'],
+          ['','Дэн ведёт тебя гулять по набережной. Ветер с Волги, снег в лицо, ларёк с шаурмой.','!late'],
           ['{g}','Короче. Я тут подумал.'],
           ['{g}','Давай поженимся. По-нормальному. В ЗАГСе.'],
           ['{g}','Мать узнавала: когда ребёнок будет, и в шестнадцать распишут. Надо только разрешение от администрации.'],
@@ -2279,7 +2301,7 @@ const STORY = [
   {id:'nastya_c5a_cliff_train', hero:'nastya', if:'run', none:['den_out','shram_knows'], w:13, who:'Вокзал Сызрань-1, 23:34', av:'🚆', bg:'#d6d6f0',
    lines:[['','Платформа. Снег. Поезд на Петербург подходит, шипя.'],
           ['{g}','Седьмой вагон. Давай сумку. Быстрее, Насть.'],
-          ['','За спиной визжат тормоза. Белая маршрутка влетает прямо на привокзальную площадь. Номер 47.'],
+          ['','За спиной визжат тормоза. Белая маршрутка влетает прямо на привокзальную площадь. Номер 12.'],
           ['{P2}','(бежит по перрону в одной майке) НАСТЯ!']],
    l:{t:'Запрыгнуть в вагон', fx:{n:15,p:-10}},
    r:{t:'Обернуться', fx:{n:10,p:5}}},
@@ -2296,15 +2318,15 @@ const STORY = [
   // линия А · свадьба: звонок Ники
   {id:'nastya_c5a_cliff_wed', hero:'nastya', if:'wedding', none:['den_out','shram_knows'], w:13, who:'Звонок, 23:50', av:'📞', bg:'#ffe6ea',
    lines:[['Ника','Поздравляю с помолвкой, мамочка. Правда, от души.'],
-          ['Ника','Только один вопрос. Он тебе сказал, где ночевал двадцать седьмого сентября? Вы тогда как раз из-за меня ругались.'],
-          ['Ты','(двадцать седьмое. Та самая ночь)','shram_night'],
+          ['Ника','Только один вопрос. Он тебе сказал, где ночевал четырнадцатого сентября? Вы тогда как раз из-за меня ругались.'],
           ['Ника','У меня. Спроси его. Спокойной ночи 😘']],
    l:{t:'Позвонить Дэну прямо сейчас', fx:{g:-5,n:15}},
    r:{t:'Удалить номер Ники', fx:{n:10}}},
 
   // линия А · без свадьбы и без Питера: свёрток ночью
   {id:'nastya_c5a_cliff_pkg', hero:'nastya', if:'no_wedding', none:['run','den_out','shram_knows'], w:13, who:'03:05, звонок в дверь', av:'📦', bg:'#2a2340',
-   lines:[['','Звонок. Один, короткий. Ты открываешь в пижаме. На пороге Дэн: капюшон, тяжёлое дыхание, снег на плечах.'],
+   lines:[['','После вчерашнего скандала ты осталась ночевать у мамы.','at_svek'],
+          ['','Звонок. Один, короткий. Ты открываешь в пижаме. На пороге Дэн: капюшон, тяжёлое дыхание, снег на плечах.'],
           ['{g}','Насть. Не спрашивай. Спрячь до утра. У вас искать не будут.'],
           ['','Он суёт тебе в руки свёрток в пакете из «Пятёрочки». Тяжёлый.'],
           ['','Где-то внизу хлопает дверь подъезда.']],
@@ -2313,8 +2335,8 @@ const STORY = [
 
   // линия Б: Ника с конвертом
   {id:'nastya_c5b_cliff', hero:'nastya', all:['den_out','route_alone'], none:['shram_knows'], w:13, who:'Кафе у школы, 15:40', av:'💋', bg:'#ffe6ea',
-   lines:[['','За твой столик садится девушка. Длинные ногти, белая шуба. Ты узнаёшь её по фото из ТЦ.'],
-          ['Ника','Не бойся, я ненадолго. Я Ника. Он просил передать.'],
+   lines:[['','За твой столик садится девушка. Длинные ногти, белая шуба, идеальные брови. Ника.'],
+          ['Ника','Не бойся, я ненадолго. Он просил передать.'],
           ['','На стол ложится конверт. Толстый.'],
           ['Ника','Тридцать тысяч. Он сказал — ты знаешь, на что. Пока срок позволяет.']],
    l:{t:'Швырнуть конверт ей в лицо', fx:{n:15,g:-10}, set:['nika_slap']},
@@ -2362,7 +2384,7 @@ const STORY = [
    lines:[['','Ты спросила прямо. Дэн долго молчал, потом сел на заснеженную лавку.'],
           ['{g}','Поехал к ней. Да. Мы тогда с тобой поругались, я был злой и тупой.'],
           ['{g}','Ничего не было. Почти. Я ушёл в три ночи. Клянусь мамой.'],
-          ['Ты','(двадцать седьмое. Ты в ту ночь тоже была не дома)','shram_night'],
+          ['Ты','(а ты сама? Озеро. Чужая машина. Ты ему так и не сказала)','shram_night'],
           ['Ты','(«почти»)','!shram_night']],
    l:{mood:'thoughtful', t:'«Почти — это сколько?»', fx:{g:-10,n:10}, res:'«Поцеловала она меня. Я её оттолкнул». Ты поверила наполовину. И свадьбу не отменила. Наполовину — это тоже много.'},
    r:{mood:'relief', t:'«Мы тогда были не вместе. Проехали»', fx:{g:5,n:5}, res:'Дэн выдохнул, будто сбросил мешок картошки. Обнял тебя прямо на лавке. Снег таял у вас на волосах.'}},
@@ -2502,8 +2524,8 @@ const STORY = [
           ['{g}','Это ей. А это — тебе.'],
           ['','Во второй коробке — тапки-зайцы. Розовые, с ушами.'],
           ['{g}','Ты ж мёрзнешь всё время. Ноги, говорю, береги.']],
-   l:{mood:'happy', t:'Надеть тапки при нём', fx:{g:5,n:-5}, res:'Ты ходила в зайцах весь январь. Игорь ржал. Мама сфотографировала. Дэн поставил это фото на заставку.'},
-   r:{mood:'happy', t:'«Дэн, медведь никуда не влезет»', fx:{g:-5,n:5}, res:'Медведь поселился в коридоре и пугал всех по ночам. Игорь назвал его Михалычем и здоровался с ним по утрам.'}},
+   l:{mood:'happy', t:'Надеть тапки при нём', fx:{g:5,n:-5}, res:'Ты ходила в зайцах весь январь. {?at_svek:Тётя Люба хохотала и сфотографировала.|Игорь ржал. Мама сфотографировала.} Дэн поставил это фото на заставку.'},
+   r:{mood:'happy', t:'«Дэн, медведь никуда не влезет»', fx:{g:-5,n:5}, res:'Медведь поселился в коридоре и пугал всех по ночам. {?at_svek:Тётя Люба назвала его Михалычем и здоровалась|Игорь назвал его Михалычем и здоровался} с ним по утрам.'}},
 
   {id:'nastya_c6a_luba_dinner', hero:'nastya', none:['den_out','run','shram_knows'], w:14, who:'Старый Новый год у тёти Любы', av:'🍲', bg:'#ffe6d6',
    lines:[['','Мама и тётя Люба впервые за одним столом. Голубцы, селёдка под шубой, компот.'],
@@ -2513,7 +2535,7 @@ const STORY = [
    l:{mood:'relief', t:'Поднять тост «за бабушек»', fx:{p:5,n:-5}, res:'Бабушки чокнулись компотом и неожиданно расплакались обе. Игорь с Дэном переглянулись и ушли «курить». Дэн не курит. Просто ушёл.'},
    r:{mood:'calm', t:'Молча есть голубцы', fx:{b:5}, res:'Ты ела голубцы и слушала, как две мамы спорят про пелёнки: марля или одноразовые. Победила марля. Пока.'}},
 
-  {id:'nastya_c6a_college', hero:'nastya', none:['den_out','run','shram_knows'], w:14, who:'Приёмная колледжа', av:'🎓', bg:'#e6eef5',
+  {id:'nastya_c6a_college', hero:'nastya', none:['den_college','den_out','run','shram_knows'], w:14, who:'Приёмная колледжа', av:'🎓', bg:'#e6eef5',
    lines:[['','Дэн понёс документы в автотранспортный колледж. Ты пошла с ним — «для поддержки».'],
           ['Секретарь','С такими оценками — только на платное. Или ждите лета, вдруг недобор будет.'],
           ['{g}','(тихо) Ну и ладно. Пошли.']],
@@ -2634,7 +2656,8 @@ const STORY = [
    r:{mood:'worried', t:'«Мам, а если копия есть?»', fx:{n:10}, res:'Мама долго молчала. «Если есть — значит, будем жить с этим. Но платить ей — никогда».'}},
 
   {id:'nastya_c6g_alena', hero:'nastya', if:'shram_knows', w:14, who:'Школьный коридор', av:'🦊', bg:'#e6e0ff',
-   lines:[['','Алёна идёт тебе навстречу. Увидела — и свернула к лестнице.'],
+   lines:[['','Ты на домашнем, но раз в неделю приходишь в школу — сдавать задания.','home_school'],
+          ['','Алёна идёт тебе навстречу. Увидела — и свернула к лестнице.'],
           ['','На запястье у неё синяк. Свежий. Она тянет рукав пониже.','g_to_shram'],
           ['','Она удалила все сторис. Кажется, и всех подписчиков.','!g_to_shram'],
           ['Ты','(ты этого хотела? Этого?)']],
@@ -2713,7 +2736,7 @@ const STORY = [
   {id:'nastya_c6a_dress', hero:'nastya', if:'wedding', none:['den_out','shram_knows'], w:15, who:'Мамин шкаф', av:'👗', bg:'#fff0f6',
    lines:[['{P1}','Подожди. Не покупай пока ничего.'],
           ['','Мама достаёт из шкафа чехол. Внутри — белое платье. Простое, с кружевным воротником. Ни разу не надетое.'],
-          ['{P1}','Двадцать лет вожу его с квартиры на квартиру. Расставим в талии, чтобы живот поместился. Если хочешь.']],
+          ['{P1}','Семнадцать лет вожу его с квартиры на квартиру. Расставим в талии, чтобы живот поместился. Если хочешь.']],
    l:{mood:'thoughtful', t:'Примерить', fx:{p:5,n:-5}, set:['mom_dress'], res:'Оно было длинновато и узко в груди. Мама подшивала его три вечера. В последний вечер ты увидела, как она плачет над иголкой, и сделала вид, что не заметила.'},
    r:{mood:'thoughtful', t:'«Мам, я хочу своё»', fx:{p:-5,m:-5}, res:'Мама кивнула и быстро убрала чехол. «Конечно. Своё. Правильно». Платье ты купила на Авито за четыре тысячи. Хорошее. Но не то.'}},
 
@@ -2770,10 +2793,11 @@ const STORY = [
    r:{mood:'angry', t:'«Никакой коляски на эти деньги»', fx:{g:-10,n:5}, res:'Вы ушли молча. Дэн шёл впереди и пинал снег. У подъезда сказал: «Ты не знаешь, как это — когда нет денег». Ты знала. Лучше него.'}},
 
   {id:'nastya_c6a_palych2', hero:'nastya', if:'no_wedding', none:['den_out','run','shram_knows'], w:16, who:'Звонок в дверь', av:'👮', bg:'#e6e6ee',
-   lines:[['Палыч','Здравствуй, девочка. Мама дома? Нет? Тогда с тобой.'],
-          ['Палыч','Ковалёв в ночь со второго на третье где был? У тебя? Всю ночь?'],
+   lines:[['Палыч','Здравствуй, девочка. Мама дома? Нет? Тогда с тобой.','!at_svek'],
+          ['Палыч','Здравствуй, девочка. Люба на рынке? Ну, тогда с тобой.','at_svek'],
+          ['Палыч','Ковалёв в ночь со второго на третье где был? С тобой? Всю ночь?'],
           ['Ты','(в ту ночь он принёс тебе свёрток)']],
-   l:{mood:'lost', t:'«Да. Всю ночь у меня»', fx:{g:10,n:10}, set:['alibi'], res:'Палыч посмотрел долго и устало. «Ну смотри. Потом не плачь». Ушёл. Ты закрыла дверь и сползла по ней на пол.'},
+   l:{mood:'lost', t:'«Да. Всю ночь со мной»', fx:{g:10,n:10}, set:['alibi'], res:'Палыч посмотрел долго и устало. «Ну смотри. Потом не плачь». Ушёл. Ты закрыла дверь и сползла по ней на пол.'},
    r:{mood:'worried', t:'«Не знаю. Я спала»', fx:{g:-5,n:5}, res:'Палыч кивнул: «Спать — правильно». И что-то записал в блокнот. Вечером Дэн спросил: «К тебе мент приходил?» Ты сказала «нет».'}},
 
   {id:'nastya_c6a_night_fear', hero:'nastya', none:['den_out','run','shram_knows'], w:16, who:'Ночь, переписка', av:'🌙', bg:'#dfe9ff',
@@ -2781,7 +2805,7 @@ const STORY = [
           ['{g}','мне страшно, насть. реально. а если я буду как батя?'],
           ['{g}','я ж не знаю, как это. быть отцом. меня никто не учил']],
    l:{mood:'love', t:'«Будете учиться вместе»', fx:{g:5,n:-5}, res:'«это как?» — «Она ведь тоже не знает, как быть дочкой. Вот и научитесь». Он прислал сорок смайликов и уснул. Ты — нет.'},
-   r:{mood:'love', t:'«Мне тоже страшно»', fx:{n:5}, res:'Вы переписывались до пяти утра. Про страх, про отцов, про то, что «как-нибудь». Утром в школе ты проспала три урока.'}},
+   r:{mood:'love', t:'«Мне тоже страшно»', fx:{n:5}, res:'Вы переписывались до пяти утра. Про страх, про отцов, про то, что «как-нибудь». Утром ты проспала всё на свете.'}},
 
   /* ---- линия Б: середина января ---- */
   {id:'nastya_c6b_mom_faint', hero:'nastya', all:['den_out','route_alone'], none:['shram_knows'], w:15, who:'Звонок с маминой работы', av:'🚑', bg:'#ffd6d6',
@@ -2809,7 +2833,7 @@ const STORY = [
   {id:'nastya_c6b_dad_reply', hero:'nastya', all:['den_out','route_alone','wrote_dad'], none:['shram_knows'], w:15, who:'Ответ во ВКонтакте', av:'✉️', bg:'#e6e0ff',
    lines:[['','Через месяц — ответ. Короткий.'],
           ['','«Настя. Я рад, что ты есть. Но у меня семья, и жена не знает. Не пиши сюда больше. Прости. А.»'],
-          ['Ты','(«прости». Двадцать лет — и снова «прости»)']],
+          ['Ты','(«прости». Семнадцать лет — и снова «прости»)']],
    l:{mood:'relief', t:'Показать маме', fx:{p:5,n:5}, res:'Мама прочитала и вернула телефон. «Узнаю почерк». Потом сняла коробку с антресоли и вынесла на помойку целиком. Вы пили чай до ночи и почти не говорили.'},
    r:{mood:'thoughtful', t:'Удалить и никому не говорить', fx:{n:10}, res:'Ты удалила переписку. Но «я рад, что ты есть» удалить не смогла. Это осталось где-то внутри. Как заноза. Или как подарок.'}},
 
@@ -2851,14 +2875,16 @@ const STORY = [
 
   /* ---- линия Г: середина января ---- */
   {id:'nastya_c6g_flowers', hero:'nastya', if:'shram_knows', w:15, who:'Школа, вахта', av:'💐', bg:'#ffe6ea',
-   lines:[['','На вахте школы для тебя букет. Огромный. Белые розы. Вахтёрша сияет.'],
+   lines:[['','Ты на домашнем, но раз в неделю приходишь в школу — сдавать задания.','home_school'],
+          ['','На вахте школы для тебя букет. Огромный. Белые розы. Вахтёрша сияет.'],
           ['','На карточке: «Для мамочки. Береги себя». Без подписи.'],
           ['Катя','Ого! От Дэна, что ли? Разбогател?']],
    l:{mood:'determined', t:'Выбросить в урну у всех на глазах', fx:{n:10}, res:'Розы торчали из урны весь день. Вечером кто-то их забрал. Ты надеялась, что не он. И знала, что он узнает.'},
    r:{mood:'worried', t:'Отдать вахтёрше', fx:{n:-5}, res:'Вахтёрша поставила розы в ведро у турникета. Они простояли там две недели. Ты проходила мимо каждый день и отворачивалась.'}},
 
   {id:'nastya_c6g_psych', hero:'nastya', if:'shram_knows', w:15, who:'Кабинет психолога', av:'🛋️', bg:'#e6e0ff',
-   lines:[['Психолог','Настя, я не буду ничего выпытывать. Просто ты с осени другая. Садишься у двери. Вздрагиваешь от звонков.'],
+   lines:[['','Ты на домашнем, но раз в неделю приходишь в школу — сдавать задания.','home_school'],
+          ['Психолог','Настя, я не буду ничего выпытывать. Просто ты с осени другая. Садишься у двери. Вздрагиваешь от звонков.'],
           ['Психолог','Если с тобой случилось что-то, на что ты не соглашалась или не могла отказать, — это не твоя вина. Слышишь? Не твоя.'],
           ['Ты','(«не могла отказать». Ты ведь даже не помнишь, могла или нет)']],
    l:{mood:'crying', t:'Рассказать про ту ночь', fx:{n:-15}, set:['told_psych'], res:'Ты говорила сорок минут. Психолог не перебивала. В конце сказала: «Ему двадцать, тебе было шестнадцать. Это важно. Об этом можно заявить — когда будешь готова». Ты не была готова. Но впервые узнала, что так вообще можно.'},
@@ -2953,7 +2979,8 @@ const STORY = [
    r:{mood:'thoughtful', t:'«Сходите в другой раз»', fx:{p:-5,n:5}, res:'Игорь отменил столик. Вы ели пельмени втроём перед телевизором. Мама сказала: «Так даже лучше». Ты знала, что она врёт.'}},
 
   {id:'nastya_c6b_katya', hero:'nastya', all:['den_out','route_alone'], none:['shram_knows'], w:16, who:'Катя в раздевалке', av:'🙄', bg:'#eaf2ff',
-   lines:[['Катя','Это… я тогда смайлик нарисовала. На конверте. Ну ты поняла.'],
+   lines:[['','Ты на домашнем, но раз в неделю приходишь в школу — сдавать задания.','home_school'],
+          ['Катя','Это… я тогда смайлик нарисовала. На конверте. Ну ты поняла.'],
           ['Катя','Меня мама в семнадцать родила. Отец тоже свалил. Она мне всю жизнь говорила: «из-за тебя». Я… не хочу, чтобы твоей так говорили.'],
           ['Ты','(Катя. Которая писала про тебя в чат)']],
    l:{mood:'relief', t:'«Спасибо, Кать»', fx:{n:-5}, set:['katya_friend'], res:'Катя кивнула и быстро ушла, будто сказала что-то неприличное. На следующий день она села с тобой на химии. Молча. Но рядом.'},
@@ -2967,7 +2994,8 @@ const STORY = [
    r:{mood:'lost', t:'«Мне всё равно, Тоха»', fx:{g:-5,n:5}, res:'Ты сказала это и ушла. В подъезде остановилась у почтовых ящиков и простояла десять минут, пока не перестали дрожать руки.'}},
 
   {id:'nastya_c6b_toilet', hero:'nastya', all:['den_out','route_alone'], none:['shram_knows'], w:16, who:'Школьный туалет', av:'🚻', bg:'#e6e6ee',
-   lines:[['','После химии тебя накрывает. Без причины. Всё и сразу. Ты закрываешься в кабинке и ревёшь в рукав.'],
+   lines:[['','Ты на домашнем, но раз в неделю приходишь в школу — сдавать задания.','home_school'],
+          ['','После химии тебя накрывает. Без причины. Всё и сразу. Ты закрываешься в кабинке и ревёшь в рукав.'],
           ['','За дверью шорох. Хихиканье. Хлопает дверь туалета.'],
           ['Ты','(здесь кто-то был. Кто-то всё слышал)']],
    l:{mood:'determined', t:'Умыться и выйти как ни в чём не бывало', fx:{n:5}, res:'Холодная вода, глубокий вдох, стереть тушь. Ты дошла до кабинета с прямой спиной. Никто ничего не сказал. Пока.'},
@@ -3175,7 +3203,7 @@ const STORY = [
           ['{F}','(в чате) кто снял — найду и урою. серьёзно','!lisa_lost'],
           ['','В 00:20 видео удаляют. Но двести человек его уже видели.']],
    l:{mood:'determined', t:'Завтра пойти в школу', fx:{n:10}, res:'Ты пришла. Села за парту. Кто-то хихикнул — и тут же замолчал под взглядом классухи. Ты отсидела шесть уроков. Это была самая длинная победа в твоей жизни.'},
-   r:{mood:'relief', t:'Больше в школу не ходить', fx:{n:-5,p:-5}, set:['home_school'], res:'Мама сама написала заявление на домашнее обучение: «Хватит с них». Учителя присылали задания в мессенджер. Тихо. Даже слишком.'}},
+   r:{mood:'relief', t:'{?home_school:Остаться на домашнем|Больше в школу не ходить}', fx:{n:-5,p:-5}, set:['home_school'], res:'Мама сказала: «Хватит с них» — и сама обо всём договорилась с классухой. Учителя присылали задания в мессенджер. Тихо. Даже слишком.'}},
 
   {id:'nastya_c7c_open', hero:'nastya', all:['den_out','route_kostya'], none:['shram_knows'], chap:'Глава 7 · Двое у подъезда', tag:'ГЛАВА 7', w:17, who:'Подъезд, та же минута', av:'🧢', bg:'#2a2340',
    lines:[['','Ты стоишь между ними. Дэн — на голову выше Кости и в два раза шире.','stood_kostya'],
@@ -3201,7 +3229,7 @@ const STORY = [
           ['','Бабушка с тележкой громко, на весь салон: «Вот она, молодёжь! Сами дети, а туда же!»'],
           ['','Мужчина в рабочей куртке молча встаёт и уступает тебе место.']],
    l:{mood:'thoughtful', t:'Сесть и сказать «спасибо»', fx:{n:-5,b:5}, res:'Мужчина кивнул и отвернулся к окну. Бабушка ворчала до самой конечной. Ты смотрела в окно и гладила живот. Ей не надо это слышать.'},
-   r:{mood:'determined', t:'Ответить бабушке', fx:{n:10}, res:'«Мне шестнадцать, а вам — восемьдесят. И мы обе едем стоя». Салон засмеялся. Бабушка вышла на следующей. Сердце колотилось до самой школы.'}},
+   r:{mood:'determined', t:'Ответить бабушке', fx:{n:10}, res:'«Мне шестнадцать, а вам — восемьдесят. И мы обе едем стоя». Салон засмеялся. Бабушка вышла на следующей. Сердце колотилось ещё три остановки.'}},
 
   {id:'nastya_c7_glucose', hero:'nastya', w:17, who:'Тест на сахар', av:'🧪', bg:'#e0fff7',
    lines:[['Врач','Выпейте вот это. Залпом. Это глюкоза. Потом два часа сидите и ждёте. Есть нельзя, ходить нельзя.'],
@@ -3365,7 +3393,7 @@ const STORY = [
   {id:'nastya_wed_money', hero:'nastya', if:'wedding', w:16, who:'Квартира тёти Любы', av:'💸', bg:'#fff0f6',
    lines:[['','Разрешение из администрации пришло. До свадьбы месяц. Дэн хочет «как у людей»: ресторан, лимузин, сто гостей.'],
           ['{g}','Возьмём кредит. Потом подарками отобьём.'],
-          ['Ты','(вам обоим нет восемнадцати. Кредит дадут только на взрослого)'],
+          ['Ты','(тебе шестнадцать, Дэну едва восемнадцать. Такой кредит дадут разве что тёте Любе)'],
           ['Свекровь','Сынок, у меня кредит ещё за холодильник…'],
           ['{P1}','У меня есть немного отложенных. Возьмите.','mom_blessing']],
    l:{mood:'relief', t:'«Скромно: ЗАГС и столовая»', fx:{n:5}, set:['wed_simple'], res:'Дэн надулся, но тётя Люба выдохнула. Скромно — зато без долгов.'},
@@ -3409,7 +3437,7 @@ const STORY = [
    lines:[['','Большое УЗИ — сегодня скажут, кто будет. Ты одна в коридоре.'],
           ['','Ты пишешь Дэну.'],
           ['Ты','ты где? уже моя очередь'],
-          ['{g}','сорян, мастер не отпустил. потом расскажешь','run'],
+          ['{g}','сорян, заказ на другом конце города. потом расскажешь','run'],
           ['{g}','сорян, тут дела. потом расскажешь','!run'],
           ['Врач','Ну, мамочка, кто у нас тут… Девочка! Хотите послушать сердце?']],
    l:{mood:'happy', t:'Позвонить ему по видео', fx:{g:5,n:-5}, res:'Он ответил. Услышал, как бьётся сердце, и замолчал. Потом сказал: «Офигеть… Дочка»'},
@@ -3422,7 +3450,7 @@ const STORY = [
           ['','Рядом с тобой — мама. Отпросилась с работы.','!luba_close&!route_kostya'],
           ['','Рядом — Костя. В халате, прямо с практики. Держит твою сумку на коленях.','route_kostya'],
           ['Врач','Ну, мамочка, кто у нас тут… Девочка! Хотите послушать сердце?']],
-   l:{mood:'thoughtful', t:'Отправить запись сердца Дэну', fx:{g:10,n:5}, set:['den_heard'], res:'Сообщение прочитано. Ответа нет. Но через час он появился в сети — впервые за два месяца.'},
+   l:{mood:'thoughtful', t:'Отправить запись сердца Дэну', fx:{g:10,n:5}, set:['den_heard'], res:'{?route_kostya:Через минуту пришло: «я слушаю это десятый раз. спасибо».|Сообщение прочитано. Ответа нет. Но весь вечер он был «в сети». Просто молчал.}'},
    r:{mood:'love', t:'Оставить это только себе', fx:{n:-5,b:5}, res:'Ты слушала эту запись по ночам. Это было только твоё.'}},
 
   /* --- быт: Лиза в гостях --- */
@@ -3501,14 +3529,14 @@ const STORY = [
   {id:'nastya_c7a_dance', hero:'nastya', if:'wedding', none:['den_out','shram_knows'], w:19, who:'Репетиция первого танца', av:'💃', bg:'#ffe6ea',
    lines:[['','Зал тёти Любы. Ковёр сдвинут к стене. Дэн наступает тебе на ногу уже в седьмой раз.'],
           ['{g}','Насть, ну я не умею вальс! Давай просто покачаемся, как на дискотеке?'],
-          ['Свекровь','(из кухни) Денис! Вальс! Я на твою свадьбу двадцать лет копила!']],
+          ['Свекровь','(из кухни) Денис! Вальс! Я на твою свадьбу с твоего рождения копила!']],
    l:{mood:'love', t:'Учить его вальсу до ночи', fx:{g:5,n:-5}, res:'К одиннадцати он перестал наступать на ноги. К двенадцати — начал вести. Тётя Люба смотрела из дверей и тихо плакала в полотенце.'},
    r:{mood:'love', t:'«Давай просто покачаемся»', fx:{g:5,n:5}, res:'Вы качались под музыку из телефона. Тётя Люба махнула рукой: «Ну и ладно. Главное — вместе». И включила погромче.'}},
 
   {id:'nastya_c7a_wed_eve', hero:'nastya', if:'wedding', none:['den_out','shram_knows'], w:20, who:'Ночь перед свадьбой', av:'🌙', bg:'#fff0f6',
    lines:[['','Ты не спишь. Мама тоже. Вы сидите на кухне в темноте.'],
-          ['{P1}','Я двадцать лет ждала, что кто-то наденет это платье. Не думала, что это будешь ты. И так рано.','mom_dress'],
-          ['{P1}','Я двадцать лет ждала, что увижу тебя невестой. Не думала, что так рано.','!mom_dress'],
+          ['{P1}','Я столько лет ждала, что кто-то наденет это платье. Не думала, что это будешь ты. И так рано.','mom_dress'],
+          ['{P1}','Я с твоего рождения ждала, что увижу тебя невестой. Не думала, что так рано.','!mom_dress'],
           ['{P1}','Если завтра передумаешь — скажи. Я сама всё отменю. Никто тебя не осудит.']],
    l:{mood:'determined', t:'«Не передумаю»', fx:{p:5,n:-5}, res:'Мама кивнула и поцеловала тебя в макушку. «Тогда спать. Невеста с мешками под глазами — это моя прерогатива».'},
    r:{mood:'worried', t:'«Мам, мне страшно»', fx:{p:5,n:5}, res:'«Мне тоже. Всем страшно. Даже тем, кому тридцать». Вы просидели до четырёх утра, пока на небе не посветлело.'}},
@@ -3735,7 +3763,7 @@ const STORY = [
           ['Ты','(в банке из-под кофе — восемь тысяч. Твои)','jar_kept'],
           ['Ты','(у тебя нет ничего. Даже банки из-под кофе)','!jar_kept']],
    l:{mood:'relief', t:'Отдать маме всё, что есть', fx:{p:10,m:-5}, res:'Мама взяла молча. Вечером ты нашла на подушке шоколадку и записку: «Верну. С процентами. Мама»'},
-   r:{mood:'determined', t:'«Мам, давай я пойду работать»', fx:{m:5,b:-5}, res:'«Куда? С животом?» — «Куда возьмут». Тебя взяли раскладывать товар в «Магнит» — по три часа после школы. Мама смотрела, как ты уходишь, и молчала.'}},
+   r:{mood:'determined', t:'«Мам, давай я пойду работать»', fx:{m:5,b:-5}, res:'«Куда? С животом?» — «Куда возьмут». Тебя взяли раскладывать товар в «Магнит» — по три часа в день. Мама смотрела, как ты уходишь, и молчала.'}},
 
   {id:'nastya_c7b_school_finish', hero:'nastya', all:['den_out','route_alone'], none:['shram_knows'], w:20, who:'Мама и аттестат', av:'📚', bg:'#eaf2ff',
    lines:[['{P1}','Насть. Я не прошу тебя быть отличницей. Я прошу закончить десятый. И одиннадцатый. Хоть экстерном.'],
@@ -3775,7 +3803,8 @@ const STORY = [
 
   // ---- линия Г ----
   {id:'nastya_c7g_alena', hero:'nastya', if:'shram_knows', w:19, who:'Алёна в раздевалке', av:'🦊', bg:'#e6e0ff',
-   lines:[['Алёна','(шёпотом, оглядываясь) Слушай. Я тебе ничего не говорила.'],
+   lines:[['','Ты на домашнем, но раз в неделю приходишь в школу — сдавать задания.','home_school'],
+          ['Алёна','(шёпотом, оглядываясь) Слушай. Я тебе ничего не говорила.'],
           ['Алёна','У брата за городом «склад». Туда возят коробки. С Палычем у него договор. Мать знает и молчит.'],
           ['Алёна','Если ты в полицию пойдёшь — не к Палычу. В Самару. В областную. Поняла?']],
    l:{mood:'shocked', t:'«Почему ты мне помогаешь?»', fx:{n:5}, set:['alena_ally'], res:'Алёна закатала рукав. Старые синяки и новые. «Потому что я тоже хочу, чтоб он исчез». Она ушла раньше, чем ты успела ответить.'},
@@ -3789,7 +3818,8 @@ const STORY = [
    r:{mood:'relief', t:'Подойти и посмотреть', fx:{n:15}, res:'Ты прошла половину двора. Огонёк погас. Фары включились — и машина уехала. Белая «Лада». Не «девятка». Ты стояла посреди двора и смеялась. Нервно. Долго.'}},
 
   {id:'nastya_c7g_rumor', hero:'nastya', if:'shram_knows', w:20, who:'Шёпот в школе', av:'🗣️', bg:'#eaf2ff',
-   lines:[['Катя','Говорят, тебя Шрам на «девятке» возит. Это правда?'],
+   lines:[['','Ты на домашнем, но раз в неделю приходишь в школу — сдавать задания.','home_school'],
+          ['Катя','Говорят, тебя Шрам на «девятке» возит. Это правда?'],
           ['Катя','Говорят, ребёнок вообще не от Дэна. Ну так. Говорят.'],
           ['Ты','(«говорят». Значит, уже знают. Или почти)']],
    l:{mood:'worried', t:'«Кто говорит?»', fx:{n:10}, res:'Катя пожала плечами: «Все». И ушла. «Все» — это хуже, чем кто-то один. С кем-то одним можно поговорить.'},
@@ -3835,7 +3865,7 @@ const STORY = [
 
   {id:'nastya_c7r_fortress', hero:'nastya', if:'run', w:20, who:'Петропавловка', av:'🏰', bg:'#e0e6ff',
    lines:[['','Первый солнечный день. Вы идёте к Петропавловке. Нева ещё во льду, но на пляже у стен уже стоят «моржи».'],
-          ['{g}','Насть. Глянь. Мы в Питере. Живём. Сами. Полгода назад я в Сызрани у гаражей сидел.'],
+          ['{g}','Насть. Глянь. Мы в Питере. Живём. Сами. Три месяца назад я в Сызрани у гаражей сидел.'],
           ['{g}','Я не знаю, правильно ли мы сделали. Но я рад, что с тобой.']],
    l:{mood:'happy', t:'«Я тоже»', fx:{g:5,n:-10}, res:'Вы сидели на скамейке, пока не замёрзли. В пушку стреляли в полдень — ты вздрогнула, и малышка в животе тоже. Дэн засмеялся: «Вся в тебя, пугливая».'},
    r:{mood:'thoughtful', t:'«Я не знаю, Дэн»', fx:{g:-5,n:5}, res:'Он кивнул. «Я тоже не знаю». Вы молчали, глядя на лёд. Это было честно. Наверное, это и было главное.'}},
@@ -3851,7 +3881,7 @@ const STORY = [
    lines:[['','ЗАГС, потом столовая на районе. Ты в белом, живот уже видно. Дэн в костюме, который ему мал.','wed_simple'],
           ['','Ресторан «Венеция». Лимузин, сто гостей, тамада с баяном. Живот под платьем уже не спрятать.','wed_big'],
           ['','Мама поправляет тебе фату и шепчет: «Красивая. Красивее меня».','mom_blessing'],
-          ['{g}','(поправляет пиджак, который ему мал) Ну чё, жена. Красиво стоим?'],
+          ['{g}','(поправляет тесный пиджак) Ну чё, жена. Красиво стоим?'],
           ['{P2}','(с бокалом) Горько! И чтоб без глупостей, Денис!'],
           ['','В дверях появляется Шрам. Пьяный, без приглашения.','!shram_invited'],
           ['Шрам','О, жених! А чё друга не позвал? Я с подарком!','!shram_invited'],
@@ -3875,7 +3905,7 @@ const STORY = [
           ['','Последний конверт — толстый, без подписи. Внутри пачка пятитысячных. Сто тысяч.'],
           ['','И записка. Корявым почерком: «Молодым. На коляску. Отработает. Ш.»'],
           ['{g}','(читает через плечо и перестаёт улыбаться) …']],
-   l:{t:'Показать записку Дэну', fx:{n:15,g:-5}},
+   l:{t:'Отдать конверт Дэну', fx:{n:15,g:-5}},
    r:{t:'Спрятать конверт', fx:{n:15,m:5}}},
 
   {id:'nastya_c7a_cliff_cash', hero:'nastya', none:['wedding','den_out','run','shram_knows'], w:20, who:'03:10, Дэн пришёл', av:'💸', bg:'#d9ffe6',
@@ -3904,7 +3934,7 @@ const STORY = [
    r:{t:'«Мам, я… мне нельзя волноваться»', fx:{n:15,p:-5}}},
 
   {id:'nastya_c7c_cliff', hero:'nastya', all:['den_out','route_kostya'], none:['shram_knows'], w:20, who:'У подъезда, вечер', av:'👊', bg:'#2a2340',
-   lines:[['','Вы с Костей возвращаетесь из кино. Из-за угла выходит Дэн. Пьяный. За ним двое пацанов.'],
+   lines:[['','Вы с Костей возвращаетесь с вечерней прогулки. Из-за угла выходит Дэн. Пьяный. За ним двое пацанов.'],
           ['{g}','Доктор. Отойди от неё. Последний раз прошу.'],
           ['Костя','Не отойду.'],
           ['','Дэн бьёт первым. Костя падает в снег — и встаёт. Бьёт в ответ. Один раз. Дэн садится на лёд с разбитой губой.'],
@@ -3913,7 +3943,8 @@ const STORY = [
    r:{t:'Кинуться к Косте', fx:{n:15,g:-5}}},
 
   {id:'nastya_c7g_cliff', hero:'nastya', if:'shram_knows', w:20, who:'Ворота школы, пятница', av:'🚘', bg:'#2a2340',
-   lines:[['','Ты выходишь из школы. У ворот — «девятка». Шрам стоит рядом. С тюльпанами.'],
+   lines:[['','Ты на домашнем, но раз в неделю приходишь в школу — сдавать задания.','home_school'],
+          ['','Ты выходишь из школы. У ворот — «девятка». Шрам стоит рядом. С тюльпанами.'],
           ['Шрам','Восьмое марта на носу. Ну что, решила?','shram_talks'],
           ['Шрам','Садись. Подвезу. Поговорим.'],
           ['Шрам','(тише) Или мне к твоей маме зайти? Я адрес знаю.','!mom_knows_g'],
@@ -3967,7 +3998,7 @@ const STORY = [
           ['','Ты добегаешь до школьной двери. Охранник впускает тебя. Шрам кричит вслед, весело, на весь двор:','!g_car'],
           ['Шрам','Я не тороплюсь, Настя! У меня до июля время есть!','!g_car']],
    l:{mood:'worried', t:'Согласиться на тест', fx:{n:10}, set:['g_test'], res:'Через неделю ты сдала кровь в частной клинике. Шрам сидел в коридоре и листал журнал про рыбалку. Результат обещали через десять дней. Десять дней — как десять лет.'},
-   r:{mood:'shocked', t:'«Отстань. Я иду в полицию»', fx:{n:15}, set:['g_police_threat'], res:'Шрам улыбнулся: «Иди. Палыч — мой друг. Ты не знала?» Ты знала. Лиза показывала фото. Ты стояла и не могла вдохнуть.'}},
+   r:{mood:'shocked', t:'«Отстань. Я иду в полицию»', fx:{n:15}, set:['g_police_threat'], res:'Шрам улыбнулся: «Иди. Палыч — мой друг. Ты не знала?» {?lisa_evidence:Ты знала. Лиза показывала фото.|Теперь ты знала.} Ты стояла и не могла вдохнуть.'}},
 
   /* ================= ГЛАВА 8 · МАРТ (21–24 недели) ================= */
   // ---- общие сцены ----
@@ -4031,7 +4062,7 @@ const STORY = [
    lines:[['','Ты — Ковалёва. Странно. Ты пишешь фамилию в тетради и зачёркиваешь по привычке.'],
           ['{g}','(утром, в трусах на кухне) Жена! Где мои носки?'],
           ['Ты','(«жена». Тебе шестнадцать. Ты не знаешь, где твои собственные носки)']],
-   l:{mood:'happy', t:'«Там же, где вчера, муж»', fx:{g:5,n:-5}, res:'Он нашёл их под кроватью. Вместе с твоими. Вы смеялись до слёз. Тётя Люба постучала: «Молодые, на работу опоздаете!»'},
+   l:{mood:'happy', t:'«Там же, где вчера, муж»', fx:{g:5,n:-5}, res:'Он нашёл их под кроватью. Вместе с твоими. Вы смеялись до слёз. {?at_svek:Тётя Люба постучала|Мама постучала}: «Молодые, на работу опоздаете!»'},
    r:{mood:'angry', t:'«Я тебе не мама»', fx:{g:-5,n:5}, res:'Он замер. «Ты чё, Насть? Я ж в шутку». Носки нашёл сам. Но весь день был тихий. Ты пожалела, что сказала.'}},
 
   // ---- линия Б: начало марта ----
@@ -4040,7 +4071,7 @@ const STORY = [
           ['{P2}','Пижаму мать твоя принесла. Сказала — другой не было. Врёт. Специально.'],
           ['{P2}','Ты как? Не волнуешься? Тебе нельзя. Мне можно, я старый.']],
    l:{mood:'happy', t:'Рассмешить его', fx:{n:-5}, res:'Ты рассказала про вывернутый пупок. Игорь смеялся так, что заныли рёбра. «Не смеши, мне больно!» — и смеялся дальше. Соседи по палате тоже.'},
-   r:{mood:'love', t:'Побрить его', fx:{p:5,n:-5}, res:'Ты брила его одноразовым станком, медленно, боясь порезать. Он сидел смирно, как ребёнок. Потом сказал: «Мать тридцать лет не брила. А ты — сразу». И отвернулся к стенке.'}},
+   r:{mood:'love', t:'Побрить его', fx:{p:5,n:-5}, res:'Ты брила его одноразовым станком, медленно, боясь порезать. Он сидел смирно, как ребёнок. Потом сказал: «Меня лет сорок никто не брил. С армии». И отвернулся к стенке.'}},
 
   {id:'nastya_c8b_budget', hero:'nastya', all:['den_out','route_alone'], none:['shram_knows'], w:21, who:'Кухня, тетрадка', av:'🧮', bg:'#fff0f6',
    lines:[['','Мама сидит над тетрадкой. Её зарплата — тридцать две. Игоря — ноль, больничный копеечный.'],
@@ -4183,7 +4214,7 @@ const STORY = [
    r:{mood:'tired', t:'Встать и пройтись', fx:{n:5}, res:'Ты ходила по кухне в темноте, гладя живот. На пятом круге она уснула. Ты — нет. Утром в зеркале был зомби.'}},
 
   {id:'nastya_c8_swelling', hero:'nastya', w:23, who:'Отёки', av:'💧', bg:'#e0fff7',
-   lines:[['','Ноги к вечеру как подушки. Кроссовки не налезают. Кольцо на пальце впилось так, что палец посинел.'],
+   lines:[['','Ноги к вечеру как подушки. Кроссовки не налезают. Мамино колечко на пальце впилось так, что палец посинел.'],
           ['','Мыло, вода, нитка — кольцо не снимается.'],
           ['Ты','(врач предупреждала: отёки — это серьёзно)']],
    l:{mood:'worried', t:'Позвонить врачу', fx:{b:5,n:5}, res:'Врач велела меньше соли, лежать с ногами на подушке и сдать анализ мочи. Кольцо срезали в ювелирке за двести рублей. Ты носила его потом на цепочке.'},
@@ -4212,7 +4243,8 @@ const STORY = [
    r:{mood:'worried', t:'Покраснеть и ускорить шаг', fx:{n:5}, res:'Дэн догнал тебя у фонтана, всё ещё смеясь. «Насть, ну чё ты. Они ж по-доброму». Ты знала. Просто тебе ещё было неловко быть смешной.'}},
 
   {id:'nastya_c8a_where_live', hero:'nastya', none:['den_out','run','shram_knows'], w:24, who:'Где жить после роддома', av:'🏠', bg:'#e6f0ff',
-   lines:[['{g}','После роддома — к нам. Мать комнату отдаёт. Мы с тобой и мелкая.'],
+   lines:[['{g}','После роддома — к нам. Мать комнату отдаёт. Мы с тобой и мелкая.','!at_svek'],
+          ['{g}','После роддома — обратно к нам. Ты ж тут уже своя. Мы с тобой и мелкая.','at_svek'],
           ['{P1}','После роддома — домой. Тут я, тут кроватка Игоря, тут всё. А у вас — девять метров и плесень.'],
           ['Ты','(две мамы. Два дома. И ты посередине)']],
    l:{mood:'relief', t:'«Первый месяц — у мамы»', fx:{p:5,g:-5}, res:'Дэн надулся, но согласился. Тётя Люба сказала: «Правильно. Первый месяц — к своей маме. Я так же к своей ездила». И неожиданно подмигнула твоей.'},
@@ -4265,7 +4297,7 @@ const STORY = [
    lines:[['','Баба Шура ходит по подъезду с конвертом. От двери к двери. «Игорю на лекарства. Кто сколько может».'],
           ['','Вечером она приносит конверт. Четырнадцать тысяч триста. Мелочью и сотнями. И записка: «От 3-го подъезда».'],
           ['{P2}','(смотрит на конверт и отворачивается) Я… я не возьму.']],
-   l:{mood:'relief', t:'«Игорь, возьми. Это от сердца»', fx:{n:-5}, res:'Игорь взял. Долго держал конверт в руках. Потом сказал: «Я тридцать лет в этом подъезде с людьми не здоровался». И впервые за три месяца заплакал. Не стесняясь.'},
+   l:{mood:'relief', t:'«Игорь, возьми. Это от сердца»', fx:{n:-5}, res:'Игорь взял. Долго держал конверт в руках. Потом сказал: «Я три года в этом подъезде живу, а с людьми толком не здоровался». И заплакал. Не стесняясь.'},
    r:{mood:'relief', t:'Отдать конверт маме', fx:{n:5}, res:'Мама взяла и пошла благодарить соседей. Каждого. Вернулась через два часа с пирожками, банкой огурцов и новыми друзьями.'}},
 
   {id:'nastya_c8b_mom_cry', hero:'nastya', all:['den_out','route_alone'], none:['shram_knows'], w:24, who:'Ночью в ванной', av:'🚿', bg:'#2a2340',
@@ -4344,7 +4376,7 @@ const STORY = [
   {id:'nastya_c8r_mom_may', hero:'nastya', all:['run','mom_contact'], w:23, who:'Мама по телефону', av:'📱', bg:'#fff0f6',
    lines:[['{P1}','Насть. Я отпуск взяла. На май. Можно я приеду? Хоть на неделю. Я в гостинице буду жить, не стесню.'],
           ['{P1}','Просто посмотреть на тебя. Живую. С животом. Хоть одним глазком.'],
-          ['Ты','(мама. В Питере. В вашей комнате с плесенью)']],
+          ['Ты','(мама. В Питере. В вашей крошечной комнате)']],
    l:{mood:'crying', t:'«Приезжай, мам»', fx:{p:10,n:-5}, set:['mom_visit_may'], res:'Мама расплакалась прямо в трубку. «Я билет уже купила, — призналась она. — На всякий случай. Ещё в феврале». Ты смеялась сквозь слёзы.'},
    r:{mood:'thoughtful', t:'«Мам, давай после родов»', fx:{p:-5,n:5}, res:'«После родов», — повторила мама. Голос стал тихим. «Хорошо. Как скажешь». Ты знала, что билет она всё равно не сдаст.'}},
 
@@ -4366,14 +4398,14 @@ const STORY = [
           ['Друг','Сестра, садись! Ешь! Танцуй! Беременным — первый кусок!'],
           ['','Ты впервые за месяцы смеёшься до слёз. Дэн танцует лезгинку. Плохо. Очень плохо. Все аплодируют.']],
    l:{mood:'happy', t:'Танцевать медляк с Дэном', fx:{g:5,n:-10}, res:'Вы качались под какую-то узбекскую песню про любовь. Живот мешал обниматься. Вы смеялись. Нурик кричал: «Следующая свадьба — ваша!»'},
-   r:{mood:'relief', t:'Сидеть и смотреть', fx:{n:-5,b:5}, res:'Ты ела плов, смотрела, как Дэн учит лезгинку у Нуриковых дядек, и думала: вот бы так всегда. Без Гены, без Шрама. Просто плов и музыка.'}},
+   r:{mood:'relief', t:'Сидеть и смотреть', fx:{n:-5,b:5}, res:'Ты ела плов, смотрела, как Дэн учит лезгинку у Нуриковых дядек, и думала: вот бы так всегда. Без долгов, без Шрама. Просто плов и музыка.'}},
 
   /* ---- ГЛАВА 8 · ещё март ---- */
   {id:'nastya_c8_hiccups', hero:'nastya', w:22, who:'Ик', av:'🫧', bg:'#ffe6f2',
    lines:[['','Внутри что-то ритмично дёргается. Раз. Раз. Раз. Каждые три секунды.'],
           ['','Ты пугаешься, гуглишь — и начинаешь смеяться. Она икает. Внутри тебя. Икает.'],
           ['Ты','(у тебя в животе икает человек. Это самая странная фраза в твоей жизни)']],
-   l:{mood:'happy', t:'Положить руку и считать', fx:{n:-10}, res:'Сорок два ика. Потом тишина. Ты лежала и улыбалась, как дурочка. Мама заглянула: «Ты чего?» — «Она икает!» Мама села рядом и тоже положила руку.'},
+   l:{mood:'happy', t:'Положить руку и считать', fx:{n:-10}, res:'Сорок два ика. Потом тишина. Ты лежала и улыбалась, как дурочка. {?run:Дэн заглянул: «Ты чего?» — «Она икает!» Дэн сел рядом и тоже положил руку.|Мама заглянула: «Ты чего?» — «Она икает!» Мама села рядом и тоже положила руку.}'},
    r:{mood:'happy', t:'Записать видео', fx:{n:-5}, res:'На видео не было видно ничего — просто живот. Но ты пересматривала его десять раз и слышала, как сама смеёшься за кадром.'}},
 
   {id:'nastya_c8_toenails', hero:'nastya', w:22, who:'Ногти на ногах', av:'💅', bg:'#ffe6f2',
@@ -4395,7 +4427,8 @@ const STORY = [
    lines:[['','Бесплатные курсы в консультации. Восемь пар на ковриках — и ты.'],
           ['','Инструктор: «Партнёры, положите руки маме на поясницу». Все кладут. Тебе кладёт руки…'],
           ['{g}','(неловко, на корточках) Так? Насть, так? Сильнее или слабее?','!den_out&!run'],
-          ['{g}','(на корточках, в рабочей куртке) Тут так же, как у Валентины Сергеевны? Ну, дыхание?','run'],
+          ['{g}','(на корточках, в рабочей куртке) Тут так же, как у Валентины Сергеевны? Ну, дыхание?','run&spb_midwife'],
+          ['{g}','(на корточках, в рабочей куртке) Так? Насть, не больно? Я ладони согрел.','run&!spb_midwife'],
           ['Костя','(деловито) Крестец — вот тут. Давить ладонью, не пальцами. Я покажу остальным, можно?','route_kostya'],
           ['','…никто. Инструктор подходит и кладёт руки сама. «Ничего, — говорит она тихо. — Я двадцать лет так. Не первая ты».','den_out&!route_kostya']],
    l:{mood:'calm', t:'Дышать вместе со всеми', fx:{b:5,n:-5}, res:'Вдох на четыре, выдох на восемь. Через час ты поймала себя на том, что дышишь так весь день. Помогало даже от злости.'},
@@ -4585,8 +4618,9 @@ const STORY = [
 
   {id:'nastya_c8r_names', hero:'nastya', if:'run', w:24, who:'Имя для питерской', av:'📛', bg:'#e0e6ff',
    lines:[['{g}','Она в Питере родится. Значит, имя должно быть питерское. Екатерина? Елизавета? Как царица!'],
-          ['Ты','А если Нина? Как баба Нина. Или Валя — как Валентина Сергеевна.'],
-          ['{g}','Валя Ковалёва? Насть, это скороговорка.']],
+          ['Ты','А если Нина? Как баба Нина.','spb_own'],
+          ['Ты','А если Зинаида? Как Зинаида Петровна.','!spb_own'],
+          ['{g}','Насть, ей же не семьдесят. Она с таким именем сразу на пенсию выйдет.']],
    l:{mood:'happy', t:'«Тогда Ева. Просто Ева»', fx:{g:5,n:-5}, res:'«Ева Денисовна». Он повторил три раза, пробуя на вкус. «Нормально. Коротко. Как выстрел». Ты пихнула его в бок. Но имя осталось.'},
    r:{mood:'happy', t:'«Решим, когда увидим её»', fx:{n:-5}, res:'«Как скажешь». Но ночью ты слышала, как он шепчет животу: «Ну, Катя или Лиза? Пни, если Катя». Она пнула. Он засмеялся.'}},
 
@@ -4641,7 +4675,8 @@ const STORY = [
    r:{t:'Звонить Игорю', fx:{n:15}}},
 
   {id:'nastya_c8r_cliff', hero:'nastya', if:'run', w:24, who:'Звонок в дверь, 23:10', av:'🚪', bg:'#2a2340',
-   lines:[['','Звонок. В глазке — двое в кожаных куртках. Один из них — Гена.'],
+   lines:[['','Звонок. В глазке — двое в кожаных куртках. Один из них — Гена.','spb_dirty'],
+          ['','Звонок. В глазке — двое в кожаных куртках. Те самые, которым Дэн вернул деньги. Старшего зовут Гена.','!spb_dirty'],
           ['Гена','Денис дома? Аванс брал, товар не довёз. Пусть выйдет. А ты, мамочка, не бойся. Мы культурно.','spb_dirty'],
           ['Гена','Денис дома? Деньги вернул — а слово давал. Так не делается. Пусть выйдет. Поговорим.','!spb_dirty'],
           ['{g}','(за спиной, шёпотом) Не открывай. Слышишь? Не открывай.']],
@@ -4661,9 +4696,9 @@ const STORY = [
    lines:[['','Дэн пошёл. Один. Ты ждала у окна до часу ночи.','!saw_strelka'],
           ['','Ты прочитала всё. «Не придёшь — приду я. К ней». Дэн всё равно пошёл. Один.','saw_strelka'],
           ['','В час ночи он вернулся. Целый. Белый, как стена.'],
-          ['{g}','Шрам сказал: неделя. Через неделю — либо я на него работаю. Либо… он не договорил. Улыбнулся.']],
-   l:{mood:'lost', t:'«Уезжаем. К тётке. Куда угодно»', fx:{g:-5,n:10}, set:['flee_idea'], res:'Дэн долго молчал. «Куда, Насть? У меня тётка в Тольятти. А Шрам знает, где тётка». Он лёг на диван лицом к стене. Неделя началась.'},
-   r:{mood:'determined', t:'«Пойдём к Ашоту. Он поможет»', fx:{g:5,n:5}, set:['ask_ashot'], res:'Утром вы пошли к Ашоту. Он выслушал, закурил и сказал: «Мои братья — не бандиты. Но и не трусы. Дайте мне три дня». Три дня. Из семи.'}},
+          ['{g}','Шрам сказал: месяц. До конца апреля. А потом — либо я на него работаю. Либо… он не договорил. Улыбнулся.']],
+   l:{mood:'lost', t:'«Уезжаем. К тётке. Куда угодно»', fx:{g:-5,n:10}, set:['flee_idea'], res:'Дэн долго молчал. «Куда, Насть? У меня тётка в Тольятти. А Шрам знает, где тётка». Он лёг на диван лицом к стене. Месяц начался.'},
+   r:{mood:'determined', t:'«Пойдём к Ашоту. Он поможет»', fx:{g:5,n:5}, set:['ask_ashot'], res:'Утром вы пошли к Ашоту. Он выслушал, закурил и сказал: «Мои братья — не бандиты. Но и не трусы. Дайте мне три дня». Три дня. Из тридцати.'}},
 
   {id:'nastya_c9b_loan_open', hero:'nastya', all:['den_out','route_alone','loan'], none:['shram_knows'], chap:'Глава 9 · Тридцать одна тысяча', tag:'ГЛАВА 9', w:25, who:'Кухня, ночь', av:'🧮', bg:'#ffd6d6',
    lines:[['','Ты всё рассказала. Игорь сидит, положив загипсованную ногу на табуретку. Мама стоит у окна.','igor_knows_loan'],
@@ -4695,7 +4730,7 @@ const STORY = [
           ['{P1}','(садится на ступеньку) Он сказал, что «поможет». Деньгами. Что он «не зверь».'],
           ['{P1}','А потом сказал: «Только чтоб без глупостей, Татьяна Сергеевна. Без Самары». Насть. Откуда он знает про Самару?']],
    l:{mood:'worried', t:'«Значит, у него свои люди и там»', fx:{n:15}, set:['shram_knows_samara'], res:'Мама обняла тебя на ступеньках подъезда. Вы сидели в темноте, и мимо прошла баба Шура — и ничего не спросила. Только перекрестила обеих.'},
-   r:{mood:'determined', t:'«Мам, мы уедем. Куда угодно»', fx:{n:10,p:5}, set:['g_flee_idea'], res:'«Куда, дочка?» — «К тёте Вале в Пензу. Он не любит ездить далеко. Его мать сказала». Мама долго молчала. Потом сказала: «Я подумаю». Это было почти «да».'}},
+   r:{mood:'determined', t:'«Мам, мы уедем. Куда угодно»', fx:{n:10,p:5}, set:['g_flee_idea'], res:'«Куда, дочка?» — «К тёте Вале. Он про неё не знает. Никто не знает». Мама долго молчала. Потом сказала: «Я подумаю». Это было почти «да».'}},
 
   {id:'nastya_c9r_open', hero:'nastya', if:'run', chap:'Глава 9 · Двое у двери', tag:'ГЛАВА 9 · ПИТЕР', w:25, who:'Та же ночь', av:'🚔', bg:'#2a2340',
    lines:[['','Полиция приехала через двенадцать минут. Двое в куртках ушли раньше — по лестнице, не торопясь.','spb_called_police'],
@@ -4719,8 +4754,8 @@ const STORY = [
    lines:[['','Утром на футболке — два мокрых пятна. На груди.'],
           ['','Ты в панике гуглишь. «Молозиво. Норма с 25 недели». Норма. Твоё тело уже готовится кормить.'],
           ['Ты','(тебе никто не говорил, что так бывает. Никто вообще ничего не говорил)']],
-   l:{mood:'happy', t:'Спросить маму', fx:{p:5,n:-5}, res:'Мама засмеялась и принесла вкладыши для бюстгальтера. «Я тебе ещё в январе купила. Ждала, когда спросишь».'},
-   r:{mood:'tired', t:'Тихо застирать', fx:{n:5}, res:'Ты застирала футболку в раковине и надела толстовку поверх. В тридцать градусов. Весь день.'}},
+   l:{mood:'happy', t:'{?run:Спросить акушерку|Спросить маму}', fx:{p:5,n:-5}, res:'{?run:Акушерка в консультации засмеялась и дала пачку вкладышей: «Норма, мамочка. Тело у вас умнее интернета».|Мама засмеялась и принесла вкладыши для бюстгальтера. «Я тебе ещё в январе купила. Ждала, когда спросишь».}'},
+   r:{mood:'tired', t:'Тихо застирать', fx:{n:5}, res:'Ты застирала футболку в раковине и надела толстовку поверх. Дома топили так, что плавились шторы. Весь день.'}},
 
   {id:'nastya_c9_belly_moves', hero:'nastya', w:26, who:'Живот ходит', av:'🌊', bg:'#e0f0ff',
    lines:[['','Ты лежишь, задрав футболку. Живот ходит волнами — справа налево. Видно, как она переворачивается.'],
@@ -4741,10 +4776,10 @@ const STORY = [
   // ---- линия А: неделя до стрелки ----
   {id:'nastya_c9a_shram_msg', hero:'nastya', if:'loan', none:['den_out','run','shram_knows'], w:25, who:'Сообщение Дэну', av:'📱', bg:'#2a2340',
    lines:[['','Пока ты разбиралась с займом, Дэну пришло сообщение. Он показал его тебе сам.'],
-          ['Шрам','(в телефоне) неделя, брат. либо работаешь на меня, либо разговор будет другой'],
+          ['Шрам','(в телефоне) до конца апреля, брат. либо работаешь на меня, либо разговор будет другой'],
           ['{g}','Насть, я не хотел тебе говорить. У тебя и так… паспорт этот.']],
    l:{mood:'worried', t:'«Мы решим это вместе»', fx:{g:5,n:10}, res:'Он кивнул. Но ночью ты видела, как он сидит на кухне с выключенным светом и смотрит в окно. На двор. На гаражи.'},
-   r:{mood:'thoughtful', t:'«Иди к Ашоту»', fx:{g:5,n:5}, set:['ask_ashot'], res:'Утром он пошёл к Ашоту. Вернулся задумчивый: «Сказал — дайте три дня. У него братья». Три дня. Из семи.'}},
+   r:{mood:'thoughtful', t:'«Иди к Ашоту»', fx:{g:5,n:5}, set:['ask_ashot'], res:'Утром он пошёл к Ашоту. Вернулся задумчивый: «Сказал — дайте три дня. У него братья». Три дня. Из тридцати.'}},
 
   {id:'nastya_c9a_ashot_brothers', hero:'nastya', if:'ask_ashot', none:['den_out','run','shram_knows'], w:25, who:'Братья Ашота', av:'🧔', bg:'#e6eef5',
    lines:[['','В шиномонтаж приехали трое. Похожи на Ашота, только старше и молчаливее.'],
@@ -4774,6 +4809,17 @@ const STORY = [
    l:{mood:'relief', t:'«Игорь, спасибо»', fx:{p:5,g:5,n:-5}, res:'Игорь хлопнул Дэна по плечу так, что тот присел. «Сын у меня был. Сбежал я от него. От тебя — не сбегу». И ушёл курить. Дэн стоял, не шевелясь.'},
    r:{mood:'worried', t:'«Игорь, у тебя давление»', fx:{n:5}, res:'«Давление у меня, — проворчал Игорь. — А совесть у меня тоже есть». Но спорить не стал. Только монтировку из гаража переложил в маршрутку.'}},
 
+{id:'nastya_wed_fight', hero:'nastya', if:'wedding', w:26, who:'Вечер, вы дома', av:'🍲', bg:'#fff0f6',
+   lines:[['','Вы живёте у тёти Любы. Дэн днём у Ашота, по выходным на маршрутке. Приходит в десять, ест молча и засыпает.','at_svek'],
+          ['','Вы живёте в твоей комнате у мамы. Дэн днём у Ашота, по выходным на маршрутке. Приходит в десять, ест молча и засыпает.','!at_svek'],
+          ['Ты','Ты со мной вообще разговаривать будешь?'],
+          ['{g}','Насть, я устал. Я весь день колёса ворочал. Для вас.'],
+          ['{g}','Шрам после свадьбы всем рассказывает, что я подкаблучник. Пацаны ржут.','shram_enemy'],
+          ['{g}','Шрам зовёт на одно дело. Сто тысяч — и мамкин кредит закроем.','shram_guest&wed_big'],
+          ['{g}','Шрам зовёт на одно дело. Сто тысяч — и на своё жильё хватит.','shram_guest&!wed_big']],
+   l:{mood:'lost', t:'Обидеться и уйти ночевать к маме', fx:{g:-5,n:5}, set:['wed_cracks'], res:'Мама ничего не спросила. Только поставила чайник. Это было первое «мы разъехались».'},
+   r:{mood:'love', t:'Обнять и молча посидеть рядом', fx:{g:5,n:5}, set:['marriage_work'], res:'Он уснул у тебя на плече. Ты впервые увидела, какой он ещё ребёнок. Про Шрама он больше не заговаривал.'}},
+
   // линия А · свадьба
   {id:'nastya_c9a_married_debt', hero:'nastya', if:'married', none:['den_out','shram_knows'], w:25, who:'«Отработает»', av:'✉️', bg:'#fff0f6',
    lines:[['','Шрам встречает вас у ЗАГСа — вы пришли за свидетельством о браке, забыли забрать.'],
@@ -4785,16 +4831,16 @@ const STORY = [
 
   // ---- линия Б ----
   {id:'nastya_c9b_girl', hero:'nastya', all:['den_out','route_alone'], none:['shram_knows'], w:25, who:'Третий скрининг', av:'🎀', bg:'#e0f0ff',
-   lines:[['Врач','Ну, мамочка. Двадцать шесть недель. Девочка. Точно девочка. Вот, смотрите — ручку ко рту тянет.'],
+   lines:[['Врач','Ну, мамочка. Двадцать шесть недель. Растёт ваша девочка как надо. Вот, смотрите — ручку ко рту тянет.'],
           ['','Мама в коридоре. Ты выходишь — а она сидит и плачет. Просто плачет, глядя в стену.'],
-          ['{P1}','(вытирает глаза) Девочка. Внучка. У меня будет внучка. Господи, мне тридцать девять.']],
+          ['{P1}','(вытирает глаза) Она на экране зевнула. Как ты маленькая. Внучка моя. Господи, мне тридцать девять.']],
    l:{mood:'crying', t:'Сесть рядом и тоже заплакать', fx:{p:5,n:-10}, res:'Вы плакали вдвоём в коридоре консультации. Беременные смотрели и улыбались. Одна протянула вам пачку салфеток.'},
    r:{mood:'happy', t:'«Мам, ты будешь самой молодой бабушкой»', fx:{n:-5}, res:'Мама засмеялась сквозь слёзы: «Бабушкой. В тридцать девять. Игорю скажу — упадёт с костылей». Игорь не упал. Но долго смотрел на снимок.'}},
 
   {id:'nastya_c9b_igor_walk', hero:'nastya', all:['den_out','route_alone'], none:['shram_knows'], w:25, who:'Первые шаги Игоря', av:'🚶', bg:'#e6e6e6',
    lines:[['','Игорь ставит костыли к стене. Делает шаг. Второй. Третий. Хромает, морщится — но идёт.'],
           ['{P2}','Видала? Сам! Без палок!'],
-          ['{P2}','Через месяц — за руль. К июлю — точно. Я ж обещал, что довезу.']],
+          ['{P2}','Скоро и за руль. К июлю — точно. Я ж обещал, что довезу.']],
    l:{mood:'happy', t:'Захлопать', fx:{p:5,n:-5}, res:'Ты хлопала, мама кричала «ура!» из кухни. Игорь раскланялся, чуть не упал и выругался. Это был лучший вечер апреля.'},
    r:{mood:'happy', t:'Подставить плечо', fx:{p:5}, res:'Он оперся на тебя. Вы шли по коридору медленно — ты с животом, он с ногой. «Два калеки», — сказал он. «Две калеки», — поправила ты.'}},
 
@@ -4806,7 +4852,8 @@ const STORY = [
    r:{mood:'thoughtful', t:'Не отвечать', fx:{g:-5,n:5}, res:'Ты не ответила. Он больше не просил. Но ты знала: он каждый день проверяет, не пришло ли что-нибудь.'}},
 
   {id:'nastya_c9b_mom_kitchen', hero:'nastya', all:['den_out','route_alone'], none:['shram_knows'], w:26, who:'Мама у Гули', av:'🍲', bg:'#fff3d6',
-   lines:[['','Мама теперь работает у Гули на кухне. Приходит, пахнущая пловом и луком. Уставшая, но — странно — весёлая.'],
+   lines:[['','Мама теперь работает у Гули на кухне. Приходит, пахнущая пловом и луком. Уставшая, но — странно — весёлая.','asked_help'],
+          ['','Мамин магазин закрыли, всех сократили. Теперь она у Гули на кухне. Приходит, пахнущая пловом и луком. Уставшая, но — странно — весёлая.','!asked_help'],
           ['{P1}','Гуля меня ругает, как девочку. А дед Миша зовёт «Танечка». Я двадцать лет никому «Танечкой» не была.'],
           ['Ты','(мама улыбается. Ты забыла, когда видела это последний раз)']],
    l:{mood:'happy', t:'«Мам, тебе идёт»', fx:{p:5,n:-5}, res:'«Что идёт? Плов?» — «Улыбаться». Мама смутилась, как девчонка. И пошла на кухню — мурлыкать что-то себе под нос.'},
@@ -4878,7 +4925,7 @@ const STORY = [
           ['Друг','Сестра, тут тепло и тихо. Никто не знает. Живите сколько надо. Ну, до родов хотя бы.'],
           ['Ты','(ты рожаешь в июле. В комнате без окон)']],
    l:{mood:'happy', t:'Обустроить уголок', fx:{n:-5,b:5}, res:'Ты повесила на стену бумажное окно — нарисованное. С облаками и солнцем. Дэн засмеялся, а потом каждое утро говорил: «Доброе утро, окно».'},
-   r:{mood:'crying', t:'Плакать в подушку', fx:{n:10}, res:'Ты плакала тихо, чтобы Дэн не слышал. Он слышал. Просто сделал вид, что спит. Утром принёс тебе кофе — без кофеина, с молоком, как ты любишь.'}},
+   r:{mood:'crying', t:'Плакать в подушку', fx:{n:10}, res:'Ты плакала тихо, чтобы Дэн не слышал. Он слышал. Просто сделал вид, что спит. А утром на стене висело окно. Нарисованное фломастером, с облаками и кривым солнцем.'}},
 
   {id:'nastya_c9r_new_job', hero:'nastya', if:'run', w:26, who:'Новая работа Дэна', av:'🍞', bg:'#fff3d6',
    lines:[['','Дядя Нурика держит пекарню. Дэну дали работу — по ночам, у печи. Официально. С договором.'],
@@ -4889,7 +4936,7 @@ const STORY = [
 
   {id:'nastya_c9r_dilnoza_call', hero:'nastya', if:'run', w:26, who:'Звонок из Самарканда', av:'📱', bg:'#fff3d6',
    lines:[['Дильноза','Сестра! Как ты? Живот покажи! Ой, большой! Мальчик? Девочка? Девочка!'],
-          ['Дильноза','А мой Амир пошёл! Сам! Смотри! В твоём шарфе!','dilnoza'],
+          ['Дильноза','А мой Амир пошёл! Сам! Смотри!','dilnoza'],
           ['Дильноза','У нас тут абрикосы цветут. Приезжай! Шучу. Но если что — дом есть.']],
    l:{mood:'thoughtful', t:'Показать ей нарисованное окно', fx:{n:-10}, res:'Дильноза засмеялась, потом замолчала. «Сестра, ты в подвале живёшь?» — «Почти». — «Держись. Это не навсегда. Ничего не навсегда».'},
    r:{mood:'love', t:'Попросить спеть колыбельную', fx:{n:-5,b:5}, res:'Дильноза пела на узбекском — тихо, медленно. Ты не понимала ни слова. Но малышка внутри затихла, как будто слушала.'}},
@@ -4898,7 +4945,8 @@ const STORY = [
   // ультиматум
   {id:'nastya_ultimatum', hero:'nastya', none:['den_out','wedding','run'], w:25, who:'Его комната', av:'📱', bg:'#e6e6ee',
    lines:[['','Коляску вы купили на те деньги. Но каждую ночь тебе снится стук в дверь.','dirty'],
-          ['','У Дэна новый айфон и привычка пропадать по ночам.'],
+          ['','Месяц, который дал Шрам, тает. А у Дэна новый айфон и привычка пропадать по ночам. Кажется, он уже выбрал.','!shram_knows'],
+          ['','У Дэна новый айфон и привычка пропадать по ночам.','shram_knows'],
           ['Ты','Ты опять с пацанами?'],
           ['{g}','Насть, не начинай. Я ж для нас стараюсь.'],
           ['Ты','(ты вспоминаешь, как увела его от драки на озере. Тогда он послушался)','den_calm']],
@@ -4921,7 +4969,7 @@ const STORY = [
           ['{g}','Ты ж сама сказала — 25 тысяч это несерьёзно.','den_hurt'],
           ['Шрам','(на фоне) Да чё ты её спрашиваешь, ты мужик или кто?'],
           ['Шрам','(на фоне) Скажи своей — я за нос не в обиде. Дело есть дело.','den_violent']],
-   l:{mood:'determined', t:'«Не смей. Иди домой»', fx:{g:5,n:5}, set:['den_clean'], res:'Он пришёл через час. Злой, молчаливый. Но пришёл. Шрама в ту ночь взяли с поличным.'},
+   l:{mood:'determined', t:'«Не смей. Иди домой»', fx:{g:5,n:5}, set:['den_clean'], res:'Он пришёл через час. Злой, молчаливый. Но пришёл. А на складе в ту ночь была облава. Двоих взяли. Шрам ушёл через забор и решил, что Дэн всё знал заранее.'},
    r:{mood:'lost', t:'«Решай сам, ты мужик»', fx:{g:5}, set:['den_still'], unset:['den_legit'], res:'Он не пришёл ночевать. Утром на тумбочке лежали деньги. Много. Ашоту он больше не звонил.'}},
 
   /* --- быт: ночи без него, давление --- */
@@ -5043,7 +5091,7 @@ const STORY = [
           ['{P2}','(не заводя) Знаешь, я КамАЗ этот каждую ночь вижу. Фары. Как в кино.'],
           ['Ты','(ты сидишь на пассажирском. С животом. Рядом с ним)']],
    l:{mood:'worried', t:'«Поехали. Медленно»', fx:{p:5,n:-5}, res:'Он завёл мотор. Проехал круг по двору. Потом второй. На третьем улыбнулся. «Живой. Еду». Ты держалась за ручку двери и не дышала.'},
-   r:{mood:'relief', t:'«Не сегодня. Завтра»', fx:{n:-5}, res:'Он кивнул и вышел из машины. Но завтра сел снова. И послезавтра. На четвёртый день — выехал на маршрут.'}},
+   r:{mood:'relief', t:'«Не сегодня. Завтра»', fx:{n:-5}, res:'Он кивнул и вышел из машины. Но завтра сел снова. И послезавтра. На четвёртый день доехал до конечной и обратно. Без пассажиров: на маршрут врач обещал пустить через месяц.'}},
 
   {id:'nastya_c9b_pink', hero:'nastya', all:['den_out','route_alone'], none:['shram_knows'], w:26, who:'Розовый комбинезон', av:'🎀', bg:'#ffe6f2',
    lines:[['','Игорь приходит с работы с пакетом. Протягивает молча.'],
@@ -5083,8 +5131,8 @@ const STORY = [
   // ---- линия В ----
   {id:'nastya_c9c_kostya_job', hero:'nastya', all:['den_out','route_kostya'], none:['shram_knows'], w:26, who:'Костя на ставке', av:'🚑', bg:'#e0f5f0',
    lines:[['Костя','Меня взяли на полную ставку. Санитаром на скорую. Пока без диплома. Но — официально.'],
-          ['Костя','Тридцать тысяч. И опыт. Через год восстановлюсь — буду знать больше, чем все на курсе.'],
-          ['Ты','(он улыбается. По-настоящему. Как будто отчисление — не конец, а начало)']],
+          ['Костя','Тридцать тысяч. И опыт. Днём учёба, ночью смены. Доучусь — буду знать больше, чем все на курсе.'],
+          ['Ты','(он улыбается. По-настоящему. Как будто спать по три часа — это счастье)']],
    l:{mood:'love', t:'Обнять его', fx:{n:-10}, res:'Он обнял тебя осторожно — живот между вами, как третий. «Она пинается», — сказал он. «Она радуется», — сказала ты.'},
    r:{mood:'love', t:'«Я тобой горжусь»', fx:{n:-5}, res:'Он смутился и снял очки. Протёр. Надел. Снова снял. «Мне такого никто не говорил. Кроме папы». Ты не знала, что ответить. Просто взяла его за руку.'}},
 
@@ -5141,8 +5189,9 @@ const STORY = [
   {id:'nastya_c9g_igor_watch', hero:'nastya', if:'shram_knows', w:27, who:'Игорь не спит', av:'🧔', bg:'#e6e6e6',
    lines:[['','Ты встаёшь ночью в туалет. Игорь сидит на кухне в темноте. Смотрит в окно, на двор.'],
           ['{P2}','Иди спи. Я покараулю.'],
-          ['Ты','(он не знает всего. Или знает? Он что-то чувствует)']],
-   l:{mood:'love', t:'Сесть рядом', fx:{p:5,n:-5}, res:'Вы сидели в темноте. Он не спрашивал. Ты не рассказывала. В три часа он сказал: «Кто бы это ни был — сюда он не войдёт. Пока я живой». Ты положила голову ему на плечо.'},
+          ['Ты','(он не знает всего. Или знает? Он что-то чувствует)','!igor_knows_g'],
+          ['Ты','(он знает. С того вечера, с монтировкой, он больше не спит спокойно)','igor_knows_g']],
+   l:{mood:'love', t:'Сесть рядом', fx:{p:5,n:-5}, res:'Вы сидели в темноте. Вы почти не говорили. В три часа он сказал: «Кто бы это ни был — сюда он не войдёт. Пока я живой». Ты положила голову ему на плечо.'},
    r:{mood:'relief', t:'Пойти спать', fx:{n:5}, res:'Ты легла. Но знала: он сидит там. До утра. И от этого было спокойнее, чем от всех замков.'}},
 
   {id:'nastya_c9g_name', hero:'nastya', if:'shram_knows', w:28, who:'Имя', av:'📛', bg:'#ffe6f2',
@@ -5153,7 +5202,8 @@ const STORY = [
    r:{mood:'thoughtful', t:'Отложить', fx:{n:5}, res:'Ты закрыла блокнот. Рано. Пусть сначала родится. Пусть сначала будет понятно, кто она и чья. Хотя ты уже знала: она — твоя.'}},
 
   {id:'nastya_c9g_alena_bruise', hero:'nastya', if:'shram_knows', w:28, who:'Алёна', av:'🦊', bg:'#e6e0ff',
-   lines:[['','Алёна в школе — в солнечных очках. В апреле. В классе.'],
+   lines:[['','Ты на домашнем, но раз в неделю приходишь в школу — сдавать задания.','home_school'],
+          ['','Алёна в школе — в солнечных очках. В апреле. В классе.'],
           ['','На перемене она снимает очки в туалете. Под глазом — синяк.'],
           ['Алёна','(не глядя на тебя) Он узнал, что я с тобой разговаривала. Не важно.']],
    l:{mood:'determined', t:'«Пойдём к врачу. Снимем побои»', fx:{n:5}, set:['alena_testify'], res:'Алёна смотрела на тебя долго. Потом кивнула. В травмпункте ей выдали справку. Следователь Морозова потом сказала: «Это очень важно. Это — документ».'},
@@ -5220,10 +5270,10 @@ const STORY = [
 
   // ---- линия А ----
   {id:'nastya_c9a_tokha_warn', hero:'nastya', none:['den_out','run','shram_knows','den_still'], w:27, who:'Тоха', av:'🤳', bg:'#e6e6ee',
-   lines:[['Тоха','Дэн. Слушай. Он не поговорить хочет. Он хочет при всех. Чтоб все видели, что бывает с теми, кто «соскочил».'],
+   lines:[['Тоха','Дэн. Слушай. В четверг, у гаражей. Только он не поговорить хочет. Он хочет при всех. Чтоб все видели, что бывает с теми, кто «соскочил».'],
           ['Тоха','Я не пойду. Прости. Я под подпиской. Если меня там увидят — сяду.'],
           ['{g}','Я понимаю, Тох. Не ходи.']],
-   l:{mood:'worried', t:'«Дэн, не ходи. Пожалуйста»', fx:{g:-5,n:10}, res:'«Не пойду — придёт к тебе. Он так и написал». Ты знала. Ты читала. Ты просто хотела, чтобы он сказал «не пойду». Он не сказал.'},
+   l:{mood:'worried', t:'«Дэн, не ходи. Пожалуйста»', fx:{g:-5,n:10}, res:'«Не пойду — придёт к тебе. Он так и написал». Ты знала. Ты просто хотела, чтобы он сказал «не пойду». Он не сказал.'},
    r:{mood:'worried', t:'Взять Дэна за руку', fx:{g:5,n:10}, res:'Тоха ушёл, опустив голову. Вы сидели на лавке, и Дэн сказал: «Если что — ты знаешь, где письмо». Ты не знала ни про какое письмо.'}},
 
   {id:'nastya_c9a_letter', hero:'nastya', none:['den_out','run','shram_knows','den_still'], w:27, who:'Письмо', av:'✉️', bg:'#fff0f6',
@@ -5249,14 +5299,14 @@ const STORY = [
 
   // ---- линия Б ----
   {id:'nastya_c9b_tokha_news', hero:'nastya', all:['den_out','route_alone'], none:['shram_knows'], w:27, who:'Тоха', av:'🤳', bg:'#e6e6ee',
-   lines:[['Тоха','Насть. Дэн вернулся. Насовсем. Работает у Ашота. Не пьёт. Вообще.'],
+   lines:[['Тоха','Насть. Ты ж слышала, Дэн вернулся. Так вот — насовсем. Работает у Ашота. Не пьёт. Вообще.'],
           ['Тоха','Он не придёт. Сказал: «Не имею права». Но если ты… ну. Если позовёшь.'],
           ['Ты','(он в одном городе с тобой. В пятнадцати минутах)']],
    l:{mood:'thoughtful', t:'«Не позову»', fx:{g:-5,n:5}, res:'Тоха кивнул. «Я так и передам». Ты смотрела ему вслед и думала: а если бы позвала?'},
    r:{mood:'happy', t:'«Пусть пока работает. Посмотрим»', fx:{g:5,n:5}, set:['den_maybe'], res:'«Посмотрим», — повторил Тоха с надеждой. И чуть не побежал передавать. Ты крикнула вслед: «Это не «да»!» Он помахал: «Понял, понял!»'}},
 
   {id:'nastya_c9b_overwork', hero:'nastya', all:['den_out','route_alone'], none:['shram_knows'], w:27, who:'Касса, вечер', av:'💸', bg:'#fff3d6',
-   lines:[['','Пятая смена за неделю. Займ, Игорь, мама на кухне у Гули. Деньги нужны все и сразу.'],
+   lines:[['','Пятая смена за неделю. Лекарства Игорю, коммуналка, мама на кухне у Гули. Деньги нужны все и сразу.'],
           ['','Живот каменеет. Раз. Через десять минут — опять. Тянет поясницу.'],
           ['Гуля','Девочка. Ты белая. Иди домой. Сейчас же.']],
    l:{mood:'tired', t:'«Досижу смену»', fx:{m:5,b:-10,n:5}, res:'Ты досидела. Дома легла и не могла встать до утра. Живот каменел всю ночь. Ты никому не сказала.'},
@@ -5273,7 +5323,7 @@ const STORY = [
    lines:[['','Первый тёплый вечер. Вы с мамой идёте по набережной. Медленно — ты уже ходишь вперевалку.'],
           ['{P1}','Знаешь, я здесь гуляла, когда тобой ходила. Одна. Каждый вечер. Разговаривала с тобой.'],
           ['{P1}','Говорила: «Мы справимся, слышишь?» И вот. Справились.']],
-   l:{mood:'thoughtful', t:'«Мам, мы тоже справимся»', fx:{p:5,n:-10}, res:'Мама взяла тебя под руку. Вы дошли до конца набережной и обратно. Волга текла, как двадцать лет назад. Ничего не изменилось. И всё изменилось.'},
+   l:{mood:'thoughtful', t:'«Мам, мы тоже справимся»', fx:{p:5,n:-10}, res:'Мама взяла тебя под руку. Вы дошли до конца набережной и обратно. Волга текла, как семнадцать лет назад. Ничего не изменилось. И всё изменилось.'},
    r:{mood:'relief', t:'Молча идти рядом', fx:{n:-10}, res:'Вы шли молча, и это было лучше любых слов. На скамейке у моста мама купила тебе мороженое. Как в детстве.'}},
 
   // ---- линия В ----
@@ -5478,8 +5528,8 @@ const STORY = [
   {id:'nastya_c10_may9', hero:'nastya', w:29, who:'9 Мая', av:'🎖️', bg:'#fff3d6',
    lines:[['','По телевизору — парад. В коридоре больницы — тоже: санитарка повесила на стену гвоздику.','in_hosp'],
           ['','Мама принесла фото прадеда. Он дошёл до Кёнигсберга. Ему было восемнадцать — на два года старше тебя.','!run&!in_hosp'],
-          ['','Баба Нина надела ордена. Блокадные. Медаль «За оборону Ленинграда» и значок «Жителю блокадного Ленинграда».','run&spb_own'],
-          ['','По Невскому идёт «Бессмертный полк». Дэн держит тебя под руку, чтобы не толкнули.','run&!spb_own'],
+          ['','Баба Нина позвала в гости и надела ордена. Блокадные. Медаль «За оборону Ленинграда» и значок «Жителю блокадного Ленинграда».','run&spb_own'],
+          ['','По Невскому идёт «Бессмертный полк». Ты стоишь у края тротуара по дороге к Дэну в больницу, прикрыв живот рукой.','run&!spb_own'],
           ['Ты','(восемнадцать лет. Война. А ты думала, что тебе тяжело)']],
    l:{mood:'thoughtful', t:'Помолчать минуту', fx:{n:-10}, res:'Минута молчания. Она внутри тоже затихла — как будто поняла. Потом пнулась. Жизнь продолжалась.'},
    r:{mood:'love', t:'Рассказать ей про прадеда', fx:{n:-5,b:5}, res:'Ты рассказывала животу, как прадед шёл пешком через всю Европу. Она слушала. Ну, или спала. Но тебе казалось — слушала.'}},
@@ -5488,8 +5538,8 @@ const STORY = [
    lines:[['Врач','Головное предлежание. Головой вниз. Отлично. Вес — полтора килограмма.'],
           ['Врач','Видите — зевает. Сейчас глаза открывает уже. Различает свет и темноту.'],
           ['Ты','(она зевает. Внутри тебя кто-то зевает)']],
-   l:{mood:'happy', t:'«А она меня слышит?»', fx:{n:-5}, res:'«Слышит. Ваш голос — лучше всех. Он для неё как радио». Ты потом говорила с животом всю дорогу домой. Люди оглядывались. Пусть.'},
-   r:{mood:'happy', t:'Сфотографировать экран', fx:{n:-5}, res:'Зевок на чёрно-белом экране. Ты поставила его на заставку. Лиза сказала: «Она уже устала от тебя». Вы смеялись полчаса.'}},
+   l:{mood:'happy', t:'«А она меня слышит?»', fx:{n:-5}, res:'«Слышит. Ваш голос — лучше всех. Он для неё как радио». Ты потом говорила с животом весь вечер. Люди оглядывались. Пусть.'},
+   r:{mood:'happy', t:'Сфотографировать экран', fx:{n:-5}, res:'Зевок на чёрно-белом экране. Ты поставила его на заставку. {?lisa_lost:Мама|Лиза} сказала: «Она уже устала от тебя». Вы смеялись полчаса.'}},
 
   {id:'nastya_c10_fears', hero:'nastya', w:30, who:'Список страхов', av:'📝', bg:'#2a2340',
    lines:[['','Ночь. Ты пишешь в заметках: «Чего я боюсь».'],
@@ -5508,10 +5558,11 @@ const STORY = [
   // ---- больница: А и Б на сохранении ----
   {id:'nastya_c10h_ward', hero:'nastya', if:'in_hosp', w:29, who:'Палата №6', av:'🛏️', bg:'#e6e6ee',
    lines:[['','Палата на шестерых. Пять кроватей заняты. Окно на парковку. Запах хлорки и чьих-то котлет.'],
-          ['','На соседней кровати — девушка постарше, с вязанием. «Я Вера. Ты к нам надолго?»','!vera'],
+          ['','На соседней кровати — девушка постарше, с вязанием. «Я Вера. Ты к нам надолго?»','!vera&!den_out'],
+          ['','Вера с соседней кровати откладывает вязание: «Проснулась? Давай знакомиться по-человечески».','!vera&den_out'],
           ['Вера','Привет, соседка. Спала? Я — нет. Ты во сне разговаривала. С ней.','vera'],
           ['Ты','(строгий постельный. Тебе можно только лежать. Две недели. Или три)']],
-   l:{mood:'relief', t:'Разговориться с Верой', fx:{n:-10}, set:['vera'], res:'Вера оказалась учительницей из Октябрьска. Вторая беременность, первая не удержалась. Она научила тебя вязать — лёжа, на животе. Петли шли криво. Вера сказала: «Пинетки любят кривые петли».'},
+   l:{mood:'relief', t:'{?vera:Попросить научить вязать|Разговориться с Верой}', fx:{n:-10}, set:['vera'], res:'За вязанием Вера рассказывала: она учительница из Октябрьска, вторая беременность, первая не удержалась. Она научила тебя вязать — лёжа, на животе. Петли шли криво. Вера сказала: «Пинетки любят кривые петли».'},
    r:{mood:'lost', t:'Уткнуться в телефон', fx:{n:5}, res:'Ты листала ленту до ночи. Вера не навязывалась. Но ночью, когда ты всхлипнула, она молча протянула тебе руку через проход между кроватями.'}},
 
   {id:'nastya_c10h_ktg', hero:'nastya', if:'in_hosp', w:29, who:'КТГ', av:'💓', bg:'#e0f0ff',
@@ -5594,7 +5645,7 @@ const STORY = [
    r:{mood:'relief', t:'«Спасибо, Палыч»', fx:{n:-5}, res:'Палыч хмыкнул: «Не за что, девочка. Я тут двадцать лет. Таких, как он, видел. Они не вечные». Ты хотела верить.'}},
 
   {id:'nastya_c10a_den_home', hero:'nastya', none:['den_out','run','shram_knows','den_still'], w:31, who:'Дэн дома', av:'🩹', bg:'#dfe9ff',
-   lines:[['','Дэна выписали. Нос сломан — теперь он кривой, как у боксёра. Шрам над бровью. Трёх рёбер не узнать.'],
+   lines:[['','Дома, при нормальном свете, ты наконец разглядываешь его. Нос теперь кривой, как у боксёра. Шрам над бровью. Трёх рёбер не узнать.'],
           ['{g}','Красивый, да? Мелкая испугается.'],
           ['Ты','(он смеётся. Но в зеркало не смотрит)']],
    l:{mood:'love', t:'«Она тебя полюбит любого»', fx:{g:10,n:-5}, res:'Он посмотрел на тебя долго. Потом всё-таки подошёл к зеркалу. Потрогал нос. «Ну… боевой батя». И улыбнулся по-настоящему.'},
@@ -5602,7 +5653,7 @@ const STORY = [
 
   {id:'nastya_c10a_ashot_job', hero:'nastya', none:['den_out','run','shram_knows','den_still'], w:31, who:'Ашот', av:'🔧', bg:'#e6eef5',
    lines:[['Ашот','Место твоё — держу. Как обещал. Рёбра заживут — приходи. Колёса подождут.'],
-          ['Ашот','И ещё. С июня — двадцать пять. Не ученик. Мастер. Почти.'],
+          ['Ашот','И ещё. С июня — тридцать. Не ученик. Мастер. Почти.'],
           ['{g}','Дядь Ашот… за что?']],
    l:{mood:'love', t:'Смотреть, как Дэн обнимает Ашота', fx:{g:5,m:5,n:-5}, res:'Дэн обнял Ашота неловко, одной рукой. Ашот похлопал его по спине: «Ну-ну. Рёбра». И ушёл в бокс, громко сморкаясь.'},
    r:{mood:'relief', t:'«Спасибо, дядя Ашот»', fx:{m:5,n:-5}, res:'Ашот махнул рукой: «Не мне спасибо. Отцу его. Я тогда не помог. Теперь — помогаю». И ушёл, не оглядываясь.'}},
@@ -5688,9 +5739,9 @@ const STORY = [
    r:{mood:'lost', t:'«Мам, я сама разберусь»', fx:{p:-10,n:5}, res:'«Сама», — повторила мама. Встала и ушла в свою комнату. Дверь закрыла тихо. Это было хуже, чем если бы хлопнула.'}},
 
   {id:'nastya_c10j_luba', hero:'nastya', if:'den_still', none:['den_out'], w:30, who:'Тётя Люба', av:'👵', bg:'#ffe6d6',
-   lines:[['','Тётя Люба продала своё кольцо — мамино. Единственное золото в семье. На адвоката.'],
+   lines:[['','Тётя Люба продала серьги — мамины. Последнее золото в семье. На адвоката.'],
           ['Свекровь','Не смотри так. Это железо. А он — сын.'],
-          ['Свекровь','Я его отцу когда-то так же. Кольцо, потом шубу, потом всё. Не помогло. Может, сыну поможет.']],
+          ['Свекровь','Я его отцу когда-то так же. Цепочку, потом шубу, потом всё. Не помогло. Может, сыну поможет.']],
    l:{mood:'crying', t:'Обнять её', fx:{g:5,n:-5}, res:'Тётя Люба сидела у тебя на кухне и плакала — впервые при тебе. Мама поставила перед ней чай. Две матери. Одна беда.'},
    r:{mood:'determined', t:'Отдать ей свои отложенные', fx:{m:-10,g:5}, res:'Ты отдала всё из банки из-под кофе. Тётя Люба не хотела брать. Ты сунула деньги ей в карман фартука. «Это от внучки», — сказала ты. Она не смогла спорить.'}},
 
@@ -5717,10 +5768,11 @@ const STORY = [
 
   {id:'nastya_c10j_school', hero:'nastya', if:'den_still', none:['den_out'], w:32, who:'Годовые', av:'📝', bg:'#eaf2ff',
    lines:[['','Годовые контрольные. Ты сидишь в классе с животом на тридцать второй неделе. Все смотрят.'],
-          ['Катя','(шёпотом соседке) Это у которой парень сидит…'],
+          ['Катя','(шёпотом соседке) Это у которой парень сидит…','!katya_friend'],
+          ['','За спиной шепчут: «Это у которой парень сидит…» Катя оборачивается к ним: «Рты закрыли. Обе».','katya_friend'],
           ['Ты','(сосредоточься. Логарифмы. Только логарифмы)']],
    l:{mood:'relief', t:'Решать, не поднимая головы', fx:{n:10}, res:'Тройка. Твёрдая. Классуха кивнула: «Переводим». Ты вышла из класса и только в коридоре позволила себе выдохнуть.'},
-   r:{mood:'determined', t:'Повернуться к Кате: «Да. Сидит. Дальше что?»', fx:{n:5}, res:'Катя покраснела и уткнулась в тетрадь. Класс затих. Ты решила контрольную на четвёрку. Злость — лучшее топливо.'}},
+   r:{mood:'determined', t:'Обернуться: «Да. Сидит. Дальше что?»', fx:{n:5}, res:'Сзади покраснели и уткнулись в тетради. Класс затих. Ты решила контрольную на четвёрку. Злость — лучшее топливо.'}},
 
   {id:'nastya_c10j_night', hero:'nastya', if:'den_still', none:['den_out'], w:32, who:'Ночь', av:'🌙', bg:'#2a2340',
    lines:[['','Ты лежишь и разговариваешь с животом.'],
@@ -5740,7 +5792,7 @@ const STORY = [
   {id:'nastya_c10c_shift', hero:'nastya', all:['den_out','route_kostya'], none:['shram_knows'], w:29, who:'После смены', av:'🚑', bg:'#e0f5f0',
    lines:[['Костя','Сегодня было… тяжело. ДТП на трассе. Мотоциклист. Мы не успели.'],
           ['','Он сидит на твоей кухне и смотрит в чашку. Руки трясутся.'],
-          ['Костя','Ему было девятнадцать. Как мне.']],
+          ['Костя','Ему было двадцать. Как мне.']],
    l:{mood:'love', t:'Взять его за руки', fx:{n:-5}, res:'Ты держала его руки, пока не перестали дрожать. Он ничего не говорил. Потом сказал: «Спасибо. Мне некому это рассказывать. Мама боится. А ты — нет». Ты боялась. Но не показала.'},
    r:{mood:'thoughtful', t:'Молча сделать чай', fx:{n:-5}, res:'Ты поставила перед ним чай. Сладкий. Он выпил залпом. Потом сказал: «Иногда хочется, чтобы кто-то просто молчал рядом». Вы молчали.'}},
 
@@ -5795,7 +5847,7 @@ const STORY = [
    r:{mood:'love', t:'«Мы её вырастим. Вместе. Если хочешь»', fx:{g:10,n:5}, set:['den_choose_g'], res:'Он закрыл лицо руками. Долго. Потом сказал: «Хочу». И больше в тот день ничего не говорил. Но вечером собирал кроватку и насвистывал.'}},
 
   {id:'nastya_c10g_den_out_stay', hero:'nastya', all:['shram_knows','den_out'], w:29, who:'Дэн в Сызрани', av:'🧢', bg:'#dfe9ff',
-   lines:[['','Дэн не уехал в Самару. Устроился грузчиком на рынок — рядом с тётей Любой.'],
+   lines:[['','Без вас Дэн в Самаре не усидел. Через три дня он снова в Сызрани: устроился грузчиком на рынок — рядом с тётей Любой.'],
           ['{g}','Я тут побуду. До родов. Пока он ходит вокруг. Просто чтобы был кто-то.'],
           ['Ты','(он ничего не просит. Просто — рядом)']],
    l:{mood:'thoughtful', t:'«Спасибо, Дэн»', fx:{g:10,n:-5}, set:['den_g_support'], res:'Он кивнул и ушёл. Но каждый вечер ты видела его у подъезда — сидит на лавке, курит, смотрит на «девятку», если она есть. Шрам стал приезжать реже.'},
@@ -5859,7 +5911,7 @@ const STORY = [
    l:{mood:'love', t:'Сесть рядом и держать за руку', fx:{g:10,n:-5}, res:'Ты сидела, пока не выгнали. Он уснул с твоей рукой в своей. Мужики в палате говорили шёпотом.'},
    r:{mood:'happy', t:'«Ты обещал не влезать»', fx:{g:-5,n:5}, res:'«Я не влезал. Меня влезли». Он хотел засмеяться — заболели рёбра. Ты не смогла злиться дольше минуты.'}},
 
-  {id:'nastya_c10r_mom', hero:'nastya', all:['run','mom_contact'], w:29, who:'Мама в Питере', av:'👩', bg:'#fff0f6',
+  {id:'nastya_c10r_mom', hero:'nastya', both:{set:['mom_here']}, all:['run','mom_contact'], w:29, who:'Мама в Питере', av:'👩', bg:'#fff0f6',
    lines:[['','Мама приехала. Сняла комнату рядом. Каждое утро приходит с кастрюлей.'],
           ['{P1}','(осматривает комнату без окон) Господи. Насть. Ты здесь жила? С животом?'],
           ['{P1}','Всё. Я тут до родов. Взяла отпуск за свой счёт. Не спорь.']],
@@ -5899,7 +5951,7 @@ const STORY = [
           ['{g}','Ну чё. Опять гипс. Я скоро в нём жить буду.'],
           ['','Он протягивает тебе одуванчик. Сорванный у входа в больницу.']],
    l:{mood:'love', t:'Поставить одуванчик в стакан', fx:{g:5,n:-10}, res:'Одуванчик простоял три дня. Потом стал пушистым. Ты не выбросила — сдула вместе с Дэном, на набережной. Загадали одно на двоих.'},
-   r:{mood:'happy', t:'Обнять, не боясь рёбер', fx:{g:10,n:-5}, res:'Он охнул. Потом засмеялся. Потом снова охнул. «Насть, рёбра!» — «Терпи. Я тебя месяц не обнимала»'}},
+   r:{mood:'happy', t:'Обнять, не боясь рёбер', fx:{g:10,n:-5}, res:'Он охнул. Потом засмеялся. Потом снова охнул. «Насть, рёбра!» — «Терпи. Я тебя две недели не обнимала»'}},
 
   {id:'nastya_c10r_white', hero:'nastya', if:'run', w:32, who:'Белые ночи', av:'🌅', bg:'#e0e6ff',
    lines:[['','Конец мая. Белые ночи начались. В полночь светло, как вечером.'],
@@ -5940,7 +5992,7 @@ const STORY = [
 
   {id:'nastya_c10_name_poll', hero:'nastya', w:32, who:'Голосование', av:'🗳️', bg:'#fff3d6',
    lines:[['','Ты устроила голосование в чате. Варианты имён. Двадцать человек, сорок мнений.'],
-          ['','Мама — за Анну. Лиза — за что угодно, кроме Анны. Игорь написал: «Мне без разницы. Лишь бы здоровая». Это был самый умный ответ.'],
+          ['','Мама — за Анну. {?lisa_lost:Катя|Лиза} — за что угодно, кроме Анны. Игорь написал: «Мне без разницы. Лишь бы здоровая». Это был самый умный ответ.'],
           ['Ты','(в итоге всё равно решать тебе. Глядя на неё)']],
    l:{mood:'thoughtful', t:'Закрыть голосование', fx:{n:-5}, res:'Ты закрыла чат. Имена — потом. Когда увидишь её лицо. Ты будешь знать сразу. Так говорят все мамы.'},
    r:{mood:'thoughtful', t:'Записать топ-3 в заметки', fx:{n:-5}, res:'Алиса. Ева. Вера. Три имени в заметках. Одно из них — её. Ты пока не знаешь какое. Но она знает.'}},
@@ -6064,7 +6116,7 @@ const STORY = [
 
   {id:'nastya_c10r_den_dad', hero:'nastya', if:'run', w:30, who:'Письмо из колонии', av:'✉️', bg:'#e6e6ee',
    lines:[['','Дэну пришло письмо. Тётя Люба переслала из Сызрани. От отца.'],
-          ['{g}','(читает вслух, медленно) «Сынок. Мать написала. Про Питер, про пекарню, про то, что ты дал показания. Я горжусь. Первый раз за двадцать лет — горжусь»'],
+          ['{g}','(читает вслух, медленно) «Сынок. Мать написала. Про Питер, про пекарню, про то, что ты дал показания. Я горжусь. Первый раз в жизни — горжусь»'],
           ['{g}','(опускает письмо) Он гордится. Батя. Мной.']],
    l:{mood:'love', t:'Обнять его', fx:{g:10,n:-5}, res:'Он плакал впервые при тебе. Беззвучно, уткнувшись тебе в плечо. Письмо лежало на кровати. «Горжусь». Одно слово, которого он ждал всю жизнь.'},
    r:{mood:'thoughtful', t:'«Напиши ему ответ»', fx:{g:5,n:-5}, res:'Он писал весь вечер. С ошибками, с зачёркиваниями. Последняя строчка: «Батя. У меня будет дочка. Я не буду как ты. Я буду лучше. Ты сам сказал». Он отправил.'}},
@@ -6091,13 +6143,7 @@ const STORY = [
    r:{mood:'thoughtful', t:'Переждать под аркой', fx:{n:-5}, res:'Ты стояла под аркой и слушала дождь. Рядом стоял уличный музыкант и играл на скрипке. Что-то грустное и красивое. Ты положила ему в шляпу сто рублей. Последние. Не жалко.'}},
 
   // ---- Б: ещё ----
-  {id:'nastya_c10b_vera_birth', hero:'nastya', all:['den_out','route_alone','in_hosp','vera'], none:['shram_knows'], w:32, who:'Вера уходит рожать', av:'🌙', bg:'#2a2340',
-   lines:[['','Ночь. Вера тихо зовёт: «Насть. Насть. У меня, кажется, воды». Тридцать четыре недели.'],
-          ['','Ты жмёшь кнопку вызова. Медсёстры. Каталка. Вера держит тебя за руку до самой двери.'],
-          ['Вера','Обещала же: обе родим. Я первая. Жди.']],
-   l:{mood:'relief', t:'«Я жду»', fx:{n:5}, res:'Утром — сообщение: «Мальчик. Два девятьсот. Дышит сам. Саша». Ты плакала в подушку от счастья. Вся палата плакала.'},
-   r:{mood:'relief', t:'Не спать до утра', fx:{n:10}, res:'Ты не спала. В шесть утра медсестра сказала: «Мальчик. Здоровый». Ты отвернулась к стене и заплакала. От облегчения. От страха. От всего сразу.'}},
-
+  
   {id:'nastya_c10b_mom_night', hero:'nastya', all:['den_out','route_alone','in_hosp'], none:['shram_knows'], w:32, who:'Мама ночью', av:'👩', bg:'#fff0f6',
    lines:[['','Мама договорилась с медсестрой. Ночует в палате на стуле. Раз в неделю. Сегодня.'],
           ['{P1}','(шёпотом) Не спишь? Я тоже. Помнишь, ты в детстве боялась темноты? Я так же сидела. До утра.'],
@@ -6117,17 +6163,7 @@ const STORY = [
    r:{mood:'worried', t:'«Иди. Он заслужил»', fx:{g:5,n:5}, set:['spb_fight'], res:'Дэн вернулся с деньгами и разбитой губой: «Всё отдал. Как миленький». Через неделю к вам пришёл участковый.'}},
 
   // ПУТЬ 4 · СВАДЬБА: быт молодожёнов
-  {id:'nastya_wed_fight', hero:'nastya', if:'wedding', w:30, who:'Вечер, вы дома', av:'🍲', bg:'#fff0f6',
-   lines:[['','Вы живёте у тёти Любы. Дэн днём у Ашота, по выходным на маршрутке. Приходит в десять, ест молча и засыпает.','at_svek'],
-          ['','Вы живёте в твоей комнате у мамы. Дэн днём у Ашота, по выходным на маршрутке. Приходит в десять, ест молча и засыпает.','!at_svek'],
-          ['Ты','Ты со мной вообще разговаривать будешь?'],
-          ['{g}','Насть, я устал. Я весь день колёса ворочал. Для вас.'],
-          ['{g}','Шрам после свадьбы всем рассказывает, что я подкаблучник. Пацаны ржут.','shram_enemy'],
-          ['{g}','Шрам зовёт на одно дело. Сто тысяч — и мамкин кредит закроем.','shram_guest&wed_big'],
-          ['{g}','Шрам зовёт на одно дело. Сто тысяч — и на своё жильё хватит.','shram_guest&!wed_big']],
-   l:{mood:'lost', t:'Обидеться и уйти ночевать к маме', fx:{g:-5,n:5}, set:['wed_cracks'], res:'Мама ничего не спросила. Только поставила чайник. Это было первое «мы разъехались».'},
-   r:{mood:'love', t:'Обнять и молча посидеть рядом', fx:{g:5,n:5}, set:['marriage_work'], res:'Он уснул у тебя на плече. Ты впервые увидела, какой он ещё ребёнок. Про Шрама он больше не заговаривал.'}},
-
+  
   {id:'collect', hero:'nastya', w:30, if:'loan', none:['collector_met'], who:'Звонок с незнакомого номера', av:'📞', bg:'#ffd6d6',
    lines:[['Коллектор','{n}? Добрый день. Альберт, отдел взыскания.'],
           ['Коллектор','Займ оформлен на Татьяну Сергеевну — вашу маму, верно? Задолженность — 64 300 рублей.'],
@@ -6154,16 +6190,17 @@ const STORY = [
    r:{t:'Позвонить тёте Любе', fx:{n:10,g:5}}},
 
   {id:'nastya_c10b_cliff', hero:'nastya', all:['den_out','route_alone'], none:['shram_knows'], w:32, who:'Окно палаты', av:'💐', bg:'#ffe6f2',
-   lines:[['','Вторая неделя на сохранении. Ты лежишь и смотришь в потолок.'],
+   lines:[['','Четвёртая неделя на сохранении. Ты лежишь и смотришь в потолок.'],
           ['Вера','(у окна) Насть. Иди сюда. Быстро. Медленно, но быстро.'],
           ['','Под окном — парень. Бритый, похудевший. В руках — огромный букет белых хризантем. И картонка.'],
           ['','На картонке, кривыми буквами: «ПРОСТИ. МОЖНО Я БУДУ ПАПОЙ?»'],
-          ['','Это Дэн.']],
+          ['','Это Дэн. Он приходил под это окно и раньше. Но с картонкой — впервые.','den_come_hosp'],
+          ['','Это Дэн.','!den_come_hosp']],
    l:{t:'Подойти к окну', fx:{n:15,g:10}},
    r:{t:'Задёрнуть штору', fx:{n:15,g:-5}}},
 
   {id:'nastya_c10c_cliff', hero:'nastya', all:['den_out','route_kostya'], none:['shram_knows'], w:32, who:'02:10, одна', av:'🚑', bg:'#2a2340',
-   lines:[['','Мама на ночной у Гули. Игорь в рейсе. Ты одна.'],
+   lines:[['','Мама на ночной смене. Игорь в рейсе. Ты одна.'],
           ['','Боль внизу живота — резкая, тянущая. Потом ещё. Ты включаешь свет. На простыне — кровь.'],
           ['','Ты набираешь «103». Голос диспетчера. Адрес. «Бригада выехала».'],
           ['','Через двенадцать минут — звонок в дверь. На пороге — бригада. Впереди, в синей форме, с чемоданом — Костя.'],
@@ -6183,7 +6220,7 @@ const STORY = [
    lines:[['','Звонок. Нурик. Голос сорванный.'],
           ['Друг','Сестра! Пекарня! Горит! Подожгли! Фархад-ака внутри был — его вытащили, живой! Но всё горит!'],
           ['','Дэн уже натягивает штаны одной рукой. Гипс, корсет.'],
-          ['{g}','Это Гена. Это за показания. Насть, сиди тут. Не выходи никуда. Слышишь? НИКУДА.']],
+          ['{g}','Это Генины. Сам сидит, а люди остались. Это за показания. Насть, сиди тут. Не выходи никуда. Слышишь? НИКУДА.']],
    l:{t:'Удержать Дэна', fx:{n:20,g:5}},
    r:{t:'Ехать с ним', fx:{n:20,b:-10}}},
 
@@ -6210,6 +6247,13 @@ const STORY = [
    l:{mood:'love', t:'Кивнуть', fx:{g:15,n:-5}, set:['den_back_b','den_heard'], res:'Он выронил картонку. Поднял. Уронил снова. Охранник наконец взял у него хризантемы и принёс в палату. В букете — записка: «я буду рядом. не вместо. рядом». Вера плакала больше тебя.'},
    r:{mood:'thoughtful', t:'Покачать головой: «Не сейчас»', fx:{g:-5,n:5}, set:['den_heard'], res:'Он опустил картонку. Постоял ещё минуту. Потом аккуратно положил хризантемы на скамейку под окном и ушёл. Цветы до вечера лежали там. Потом их принесла санитарка: «Пропадут же».'}},
 
+{id:'nastya_c10b_vera_birth', hero:'nastya', all:['den_out','route_alone','in_hosp','vera'], none:['shram_knows'], w:33, who:'Вера уходит рожать', av:'🌙', bg:'#2a2340',
+   lines:[['','Ночь. Вера тихо зовёт: «Насть. Насть. У меня, кажется, воды». Тридцать четыре недели.'],
+          ['','Ты жмёшь кнопку вызова. Медсёстры. Каталка. Вера держит тебя за руку до самой двери.'],
+          ['Вера','Обещала же: обе родим. Я первая. Жди.']],
+   l:{mood:'relief', t:'«Я жду»', fx:{n:5}, res:'Утром — сообщение: «Мальчик. Два девятьсот. Дышит сам. Саша». Ты плакала в подушку от счастья. Вся палата плакала.'},
+   r:{mood:'relief', t:'Не спать до утра', fx:{n:10}, res:'Ты не спала. В шесть утра медсестра сказала: «Мальчик. Здоровый». Ты отвернулась к стене и заплакала. От облегчения. От страха. От всего сразу.'}},
+
   {id:'nastya_c11c_open', hero:'nastya', all:['den_out','route_kostya'], none:['shram_knows'], chap:'Глава 11 · Вызов', tag:'ГЛАВА 11', w:33, who:'Скорая, мигалка', av:'🚑', bg:'#e0f5f0',
    lines:[['','Носилки. Лестница. Машина. Мигалка.'],
           ['Костя','Давление сто сорок. Пульс сто десять. Кровотечение умеренное. Сердцебиение плода — есть. Слышишь? Есть.'],
@@ -6235,7 +6279,7 @@ const STORY = [
 
   /* ---- ГЛАВА 11 · прежние сцены июня ---- */
   {id:'h_court', hero:'nastya', if:'prison', w:33, who:'Май, районный суд', av:'⚖️', bg:'#efe6d6',
-   lines:[['','Дэн сидит за стеклом в «аквариуме». Похудел, обрит. Тётя Люба в третьем ряду. Ты — на восьмом месяце.'],
+   lines:[['','Дэн сидит за стеклом в «аквариуме». Похудел, обрит. Тётя Люба в первом ряду. Ты — на восьмом месяце.'],
           ['Ты','(тётя Люба не плачет. Она уже была в этом зале — шесть лет назад, на суде его отца)','know_father'],
           ['Ты','(коляска, купленная на эти деньги, стоит у тебя в коридоре)','dirty'],
           ['Адвокат','Есть вариант. Скажешь, что часть денег брала ты — на ребёнка.'],
@@ -6247,7 +6291,7 @@ const STORY = [
 
   /* ================= ГЛАВА 11 · ИЮНЬ (33–39 недель) ================= */
   // ---- общие сцены ----
-  {id:'nastya_c11_nesting', hero:'nastya', w:34, who:'02:00, уборка', av:'🧽', bg:'#e6f5e6',
+  {id:'nastya_c11_nesting', hero:'nastya', none:['route_kostya'], w:34, who:'02:00, уборка', av:'🧽', bg:'#e6f5e6',
    lines:[['','Два часа ночи. Ты моешь окна. Потом плиту. Потом перебираешь детские вещи — в третий раз.'],
           ['','Остановиться невозможно. Внутри что-то требует: «Чисто! Готово! Всё на местах!»'],
           ['Ты','(в интернете это называют «синдром гнездования». Ты — птица. Беременная птица со шваброй)']],
@@ -6261,7 +6305,7 @@ const STORY = [
    l:{mood:'relief', t:'«Собрана. И проверена дважды»', fx:{b:5,n:-5}, res:'Врач кивнула: «Умница. Документы — сверху. Обменную карту — всегда с собой». Ты положила карту в сумку. Потом достала. Потом положила обратно.'},
    r:{mood:'worried', t:'«А как понять, что началось?»', fx:{n:5}, res:'Врач объяснила: схватки, воды, часы. Ты записала. Потом спросила ещё раз. Врач улыбнулась: «Поверьте — поймёте. Все понимают»'}},
 
-  {id:'nastya_c11_false_alarm', hero:'nastya', w:35, who:'Ложная тревога', av:'🚕', bg:'#ffe6f2',
+  {id:'nastya_c11_false_alarm', hero:'nastya', none:['route_kostya'], w:35, who:'Ложная тревога', av:'🚕', bg:'#ffe6f2',
    lines:[['','Ночью — схватки. Каждые десять минут. Вы едете в роддом на такси: ты, сумка и паника.'],
           ['Акушерка','(после осмотра) Тренировочные. Раскрытия нет. Езжайте домой, мамочка. Ещё рано.'],
           ['Ты','(домой. С сумкой. В три часа ночи)']],
@@ -6275,12 +6319,20 @@ const STORY = [
    l:{mood:'love', t:'Сохранить оба фото рядом', fx:{n:-10}, res:'Два фото рядом. Ты назвала альбом «Мы». Через годы ты покажешь его ей. И скажешь: «Вот откуда ты».'},
    r:{mood:'thoughtful', t:'Удалить «до»', fx:{n:-5}, res:'Ты удалила январское фото. Ту девочку ты больше не узнаёшь. Ну и пусть. Ей там было очень страшно.'}},
 
-  {id:'nastya_c11_mom_birth', hero:'nastya', w:36, who:'Как рожала мама', av:'👩', bg:'#fff0f6',
+  
+{id:'nastya_c11_mom_call', hero:'nastya', if:'run', none:['mom_contact'], both:{set:['mom_called36']}, w:36, who:'Мамин номер', av:'📞', bg:'#fff0f6',
+   lines:[['','Ты набираешь мамин номер. Сама. Она молчит секунду — и начинает рассказывать, будто вы и не прекращали говорить.'],
+          ['{P1}','Я тебя рожала восемнадцать часов. Одна. Медсестра ругалась, что громко ору.'],
+          ['{P1}','А потом тебя положили мне на грудь. Мокрую, сморщенную, злую. И я забыла всё. Вообще всё.']],
+   l:{mood:'worried', t:'«А было очень больно?»', fx:{n:5}, res:'«Очень. А потом — нет». Пауза. «Ори громко. Пусть ругаются. Это твой день». Она хотела спросить что-то ещё. Не спросила. Ты тоже.'},
+   r:{mood:'crying', t:'«Приезжай, мам»', fx:{p:10,n:-10}, set:['mom_contact','mom_here'], res:'«Уже ищу билет», — сказала мама. И заплакала. И засмеялась. Ты — тоже. Через два дня она стояла на пороге с банкой варенья и сняла комнату в двух остановках. «До родов. И не спорь».'}},
+
+{id:'nastya_c11_mom_birth', hero:'nastya', ifnot:'mom_called36', w:36, who:'Как рожала мама', av:'👩', bg:'#fff0f6',
    lines:[['{P1}','Я тебя рожала восемнадцать часов. Одна. Медсестра всё время ругалась, что я громко ору.','!run'],
-          ['{P1}','(по видео) Я тебя рожала восемнадцать часов. Одна. Медсестра ругалась, что громко ору.','run'],
+          ['{P1}','Я тебя рожала восемнадцать часов. Одна. Медсестра ругалась, что громко ору.','run'],
           ['{P1}','А потом тебя положили мне на грудь. Мокрую, сморщенную, злую. И я забыла всё. Вообще всё.']],
    l:{mood:'worried', t:'«Мам, а было очень больно?»', fx:{n:5}, res:'«Очень. А потом — нет. Это странно, но так». Мама замолчала. Потом добавила: «Ори громко. Пусть ругаются. Это твой день»'},
-   r:{mood:'happy', t:'Обнять её', fx:{p:5,n:-10}, res:'Мама обняла тебя через живот. «Ты меня тогда так же пнула. Изнутри. Прямо перед». Она засмеялась. Ты — тоже.'}},
+   r:{mood:'happy', t:'Обнять её', fx:{p:5,n:-10}, res:'{?run&!mom_here:«Обними себя за меня», — сказала мама. Ты обняла живот двумя руками. «Ты меня тогда так же пнула. Изнутри. Прямо перед». Она засмеялась. Ты — тоже.|Мама обняла тебя через живот. «Ты меня тогда так же пнула. Изнутри. Прямо перед». Она засмеялась. Ты — тоже.}'}},
 
   {id:'nastya_c11_night_walk', hero:'nastya', w:37, who:'Белая ночь', av:'🌅', bg:'#e0e6ff',
    lines:[['','Ты не спишь. Час ночи, а на улице светло. Ты выходишь во двор и садишься на лавку.','!run'],
@@ -6358,7 +6410,7 @@ const STORY = [
 
   // ---- Б: после окна ----
   {id:'nastya_c11b_discharge', hero:'nastya', all:['den_out','route_alone'], none:['shram_knows'], w:33, who:'Выписка', av:'🌷', bg:'#e6f5e6',
-   lines:[['','Тебя выписывают. Три недели на сохранении. Вера уже дома, с Сашей. Пишет каждый день.'],
+   lines:[['','Тебя выписывают. Четыре недели на сохранении. Вера с Сашей пока в соседнем корпусе. Пишет каждый день.'],
           ['','У выхода — мама, Игорь с маршруткой. И — чуть поодаль — Дэн. С хризантемами. Не подходит.','den_back_b'],
           ['','У выхода — мама и Игорь с маршруткой. Больше никого.','!den_back_b']],
    l:{mood:'thoughtful', t:'Позвать Дэна', fx:{g:5,n:-5}, set:['den_back_b'], unset:['in_hosp'], res:'Он подошёл медленно, как к дикому зверю. Протянул цветы. Мама взяла их — за тебя. Игорь посмотрел на него долго. Потом сказал: «Садись. Довезу». Дэн сел в маршрутку. На заднее сиденье.'},
@@ -6367,7 +6419,7 @@ const STORY = [
   {id:'nastya_c11b_den_father', hero:'nastya', all:['den_out','route_alone','den_back_b'], none:['shram_knows'], w:34, who:'Дэн на кухне', av:'☕', bg:'#dfe9ff',
    lines:[['','Дэн сидит на твоей кухне. Мама — напротив. Игорь — у окна. Допрос.'],
           ['{P2}','Работаешь где?'],
-          ['{g}','У Ашота. Мастером. Двадцать пять тысяч. Не пью. Восемь месяцев.'],
+          ['{g}','У Ашота. Мастером. Тридцать тысяч. Не пью. Четвёртый месяц.'],
           ['{P1}','А в ноябре где был? Когда она одна ревела?']],
    l:{mood:'determined', t:'Вступиться за него', fx:{g:5,p:-5}, res:'«Мам. Он был дураком. Он знает. Хватит». Мама посмотрела на тебя долго. Потом налила Дэну чаю. «Пей. Остынет». Это было начало.'},
    r:{mood:'thoughtful', t:'Дать ему ответить самому', fx:{g:5,p:5}, res:'Дэн встал. «Я испугался. Я трус. Я был трусом. Больше не буду». Игорь хмыкнул: «Посмотрим». Но руку пожал. На прощание.'}},
@@ -6423,6 +6475,16 @@ const STORY = [
    l:{mood:'happy', t:'«Ты красивый»', fx:{n:-10}, res:'Он покраснел до корней волос. Лиза закатила глаза: «Ну всё. Женитесь уже». Игорь хмыкнул. Мама промолчала. Но улыбнулась.'},
    r:{mood:'love', t:'Взять его под руку', fx:{n:-5}, res:'Ты взяла его под руку и пошла к маршрутке. Он шёл, как на параде. Медленно, торжественно, глядя под ноги, чтобы ты не споткнулась.'}},
 
+{id:'nastya_new_guy', hero:'nastya', any:['den_out','prison'], w:36, who:'У маминого подъезда', av:'🍊', bg:'#fff0e0',
+   lines:[['','Ты уронила пакет. Апельсины покатились по лужам.'],
+          ['Костя','Давай помогу. Ой, тебе ж тяжести нельзя.'],
+          ['Костя','Я Костя, с пятого этажа. Учусь на фельдшера. Если что — стучи, я всегда дома.','!kostya_met'],
+          ['Костя','Помнишь, я тебе летом картошку на девятый таскал? С тех пор я так и есть — с пятого и на подхвате. Если что — стучи.','kostya_met&!route_kostya'],
+          ['Костя','Опять тяжести таскаешь? Я тебе что в больнице говорил? Давай сюда. И не спорь.','route_kostya'],
+          ['Ты','(смешные очки. Добрые глаза. Ничего не просит)']],
+   l:{mood:'determined', t:'«Спасибо, я справлюсь»', fx:{n:5}, res:'Ты сама дотащила пакеты. Костя ещё долго стоял у подъезда, будто хотел что-то сказать.'},
+   r:{mood:'thoughtful', t:'Взять его номер', fx:{n:5}, set:['kostya'], res:'Костя дотащил пакеты до двери и ушёл, не напрашиваясь на чай. Это было… непривычно.'}},
+
   {id:'nastya_c11c_proposal_hint', hero:'nastya', all:['den_out','route_kostya'], none:['shram_knows'], w:37, who:'Балкон, вечер', av:'🌇', bg:'#ffe6f2',
    lines:[['Костя','Насть. Я не прошу ничего сейчас. Но хочу, чтобы ты знала.'],
           ['Костя','Я буду рядом. В роддоме. После. Через год. Через десять. Если ты разрешишь.'],
@@ -6477,13 +6539,13 @@ const STORY = [
 
   {id:'nastya_c11r_gena_trial', hero:'nastya', if:'run', w:34, who:'Суд над Геной', av:'⚖️', bg:'#efe6d6',
    lines:[['','Суд. Гена в клетке. Дэн даёт показания. Ты — в зале, с животом.'],
-          ['{g}','(в микрофон, твёрдо) Я брал аванс. Я вёз посылки. Я виноват. Но поджог — это он. И бил — он.'],
+          ['{g}','(в микрофон, твёрдо) Я брал аванс. Я вёз посылки. Я виноват. Но поджог — это по его приказу. И били — по его.'],
           ['','Судья смотрит на Дэна. Потом на тебя. Потом на живот.']],
    l:{mood:'worried', t:'Смотреть Дэну в глаза', fx:{g:5,n:-5}, res:'Гене дали восемь лет. Дэну — штраф и условно за посылки. Судья сказала: «С учётом сотрудничества и семейных обстоятельств». Ты не дышала, пока она не дочитала.'},
-   r:{mood:'relief', t:'Держаться за маму', fx:{p:5,n:-5}, res:'Мама держала тебя за руку весь процесс. Гене — восемь лет. Дэну — условно. Мама выдохнула: «Господи». Ты — тоже.'}},
+   r:{mood:'relief', t:'Держаться за {?mom_contact:маму|Нурика}', fx:{p:5,n:-5}, res:'{?mom_contact:Мама держала|Нурик держал} тебя за руку весь процесс. Гене — восемь лет. Дэну — условно. {?mom_contact:Мама выдохнула: «Господи»|Нурик выдохнул что-то по-узбекски}. Ты выдохнула тоже.'}},
 
   {id:'nastya_c11r_mom', hero:'nastya', all:['run','mom_contact'], w:35, who:'Мама в Питере', av:'👩', bg:'#fff0f6',
-   lines:[['','Мама живёт в Питере третью неделю. Сняла койку в хостеле. Каждое утро — у тебя.'],
+   lines:[['','Мама живёт в Питере второй месяц. Каждое утро — у тебя. С кастрюлей.'],
           ['{P1}','Знаешь, Насть. Я тут подумала. Город красивый. Люди — хорошие. Нурик твой — золото.'],
           ['{P1}','Но рожать… может, всё-таки дома? Я не давлю. Просто спрашиваю.']],
    l:{mood:'determined', t:'«Мам, тут Снегирёвка. Тут Валентина Сергеевна»', fx:{n:-5}, res:'Мама кивнула. «Тут так тут. Я буду под окнами». Она сказала это так, будто речь про магазин. Но ты знала: она не уедет, пока не увидит внучку.'},
@@ -6504,23 +6566,14 @@ const STORY = [
    r:{mood:'love', t:'Поцеловать его', fx:{g:5,n:-5}, res:'Вы целовались на мосту, как в кино. Прохожие обходили. Где-то развели мост. Вы не заметили.'}},
 
   // ВЕТКА «одна» (Дэн исчез или сел): сосед Костя
-  {id:'nastya_new_guy', hero:'nastya', any:['den_out','prison'], w:34, who:'У маминого подъезда', av:'🍊', bg:'#fff0e0',
-   lines:[['','Ты уронила пакет. Апельсины покатились по лужам.'],
-          ['Костя','Давай помогу. Ой, тебе ж тяжести нельзя.'],
-          ['Костя','Я Костя, с пятого этажа. Учусь на фельдшера. Если что — стучи, я всегда дома.','!kostya_met'],
-          ['Костя','Помнишь, я тебе летом картошку на девятый таскал? С тех пор я так и есть — с пятого и на подхвате. Если что — стучи.','kostya_met&!route_kostya'],
-          ['Костя','Опять тяжести таскаешь? Я тебе что в больнице говорил? Давай сюда. И не спорь.','route_kostya'],
-          ['Ты','(смешные очки. Добрые глаза. Ничего не просит)']],
-   l:{mood:'determined', t:'«Спасибо, я справлюсь»', fx:{n:5}, res:'Ты сама дотащила пакеты. Костя ещё долго стоял у подъезда, будто хотел что-то сказать.'},
-   r:{mood:'thoughtful', t:'Взять его номер', fx:{n:5}, set:['kostya'], res:'Костя дотащил пакеты до двери и ушёл, не напрашиваясь на чай. Это было… непривычно.'}},
-
+  
   {id:'bag', hero:'nastya', none:['run','bag_ready'], w:37, who:'Твоя комната', av:'🧳', bg:'#e6fff2',
    lines:[['{P1}','Сумку в роддом собрала?'],['Ты','Ещё нет…'],['{P1}','(вздыхает) Одевайся. Пошли в «Детский мир». Я заплачу.']],
    l:{mood:'happy', t:'«Спасибо»', fx:{p:10,n:-10}, res:'Вы выбирали бодики два часа. {P1} держал[[|а]] в руках крошечные носочки и улыбал[[ся|ась]].'},
    r:{mood:'determined', t:'«Я сама»', fx:{p:-5,m:-10}, res:'Ты собрала сумку по списку из интернета. Мама потом молча доложила туда свой халат и тапочки.'}},
 
   /* ---- ГЛАВА 11 · ещё июнь ---- */
-  {id:'nastya_c11_doll', hero:'nastya', w:33, who:'Купание куклы', av:'🛁', bg:'#e0f0ff',
+  {id:'nastya_c11_doll', hero:'nastya', none:['route_kostya'], w:33, who:'Купание куклы', av:'🛁', bg:'#e0f0ff',
    lines:[['','Ты тренируешься на старой кукле. Ванночка, вода тридцать семь градусов, головку — на локоть.'],
           ['','Кукла выскальзывает. Ты ловишь её за ногу. Сердце в пятках.'],
           ['Ты','(это кукла. А если это будет она?)']],
@@ -6550,7 +6603,7 @@ const STORY = [
 
   {id:'nastya_c11_numbers', hero:'nastya', w:37, who:'Список номеров', av:'📱', bg:'#e6eef5',
    lines:[['','На холодильнике — список. Крупно. Маркером.'],
-          ['','«Скорая — 103. Роддом. Мама. Игорь. Лиза».','!run'],
+          ['','«Скорая — 103. Роддом. Мама. Игорь. {?lisa_lost:Баба Шура|Лиза}».','!run'],
           ['','«Скорая — 103. Снегирёвка. Валентина Сергеевна. Нурик. Мама».','run'],
           ['Ты','(ты смотришь на этот список и понимаешь: у тебя есть люди)']],
    l:{mood:'happy', t:'Дописать ещё имена', fx:{n:-10}, res:'Ты дописала всех. Список вышел на два листа. Кто-то даже был лишним — но пусть будет. Лишних людей не бывает.'},
@@ -6653,7 +6706,7 @@ const STORY = [
   {id:'nastya_c11b_mom_den', hero:'nastya', all:['den_out','route_alone','den_back_b'], none:['shram_knows'], w:36, who:'Мама и Дэн', av:'☕', bg:'#fff0f6',
    lines:[['{P1}','Денис. Я тебя не простила. Пока. Но на выписку — приходи.'],
           ['{g}','Спасибо, тёть Тань. Я… я не подведу.'],
-          ['{P1}','Посмотрим. Я своего «не подведу» уже наслушалась. Двадцать лет назад.']],
+          ['{P1}','Посмотрим. Я своего «не подведу» уже наслушалась. Семнадцать лет назад.']],
    l:{mood:'love', t:'Взять Дэна за руку при маме', fx:{g:5,p:-5}, res:'Мама посмотрела на ваши руки. Ничего не сказала. Но вечером ты слышала, как она говорит Игорю: «Может, и правда не подведёт»'},
    r:{mood:'thoughtful', t:'Промолчать', fx:{n:-5}, res:'Дэн ушёл. Мама долго мыла чашку, из которой он пил. Потом поставила её не в шкаф — на сушилку. «Пусть будет. Его».'}},
 
@@ -6813,7 +6866,7 @@ const STORY = [
    r:{t:'Схватиться за прилавок', fx:{n:15}}},
 
   {id:'nastya_c11c_cliff', hero:'nastya', all:['den_out','route_kostya'], none:['shram_knows'], w:39, who:'Июль, 23:30', av:'🌙', bg:'#2a2340',
-   lines:[['','Костя на ночной смене. Мама у Гули. Игорь в рейсе. Ты одна — и тебе вдруг хочется сока. До слёз.'],
+   lines:[['','Костя на ночной смене. Мама на смене. Игорь в рейсе. Ты одна — и тебе вдруг хочется сока. До слёз.'],
           ['','Круглосуточный на углу. Пять минут. Ты пишешь Косте: «иду за соком. не волнуйся». Он отвечает: «вернёшься — напиши».'],
           ['','Очередь. Пакет сока в руке.'],
           ['Ты','(что-то… лопнуло)']],
@@ -6829,7 +6882,7 @@ const STORY = [
    r:{t:'Засмеяться: «Кажется, прямо сейчас»', fx:{n:10}}},
 
   {id:'nastya_c11r_cliff', hero:'nastya', if:'run', w:39, who:'Июль, 23:30, Васильевский', av:'🌙', bg:'#2a2340',
-   lines:[['','Белая ночь. Дэн на первой смене в отстроенной пекарне — Фархад-ака открылся сегодня.'],
+   lines:[['','Белая ночь. Дэн на ночной смене в пекарне. Телефон у него в кармане фартука, на полной громкости.'],
           ['','Ты идёшь в «Пятёрочку» на углу за соком. Светло, как днём. Пусто.'],
           ['','Очередь из одного человека. Пакет сока в руке.'],
           ['Ты','(что-то… лопнуло)']],
@@ -6842,7 +6895,7 @@ const STORY = [
    lines:[['','Пакет сока падает на пол. Под ногами — лужа. Это не сок.'],
           ['Продавщица','Девушка?! Девушка, вам плохо?!'],['Продавщица','Скорую! Кто-нибудь, вызовите скорую!']],
    l:{mood:'labor', t:'Звонить маме', fx:{p:15}, res:'Мама приехала в роддом раньше скорой. В тапочках.'},
-   r:{mood:'labor', t:'Звонить Дэну', fx:{g:5,n:10}, res:'Абонент недоступен. Перезвонил через три часа: «Чё, началось?!» Примчался к роддому в одном тапке.'}},
+   r:{mood:'labor', t:'Звонить Дэну', fx:{g:5,n:10}, res:'Абонент недоступен. Перезвонил через двадцать минут: «Чё, началось?!» Примчался к роддому в одном тапке.'}},
 
   // Дэна нет (исчез или сидит)
   {id:'nastya_birth_alone', hero:'nastya', any:['den_out','prison'], chap:'Глава 12 · Роды', tag:'ГЛАВА 12', w:40, who:'Июль, круглосуточный магазин, 23:40', av:'🚑', bg:'#ffd6d6',
@@ -6860,17 +6913,18 @@ const STORY = [
    lines:[['','Пакет сока падает на пол. Под ногами — лужа. Дэн — в пекарне, на другом конце острова.'],
           ['Продавщица','Девушка?! Скорую! Кто-нибудь, вызовите скорую!'],
           ['Ты','(ты оставила маме записку. Она хотя бы знает, что ты жива)','!mom_contact'],
-          ['Ты','(до Сызрани тысяча восемьсот километров)']],
-   l:{mood:'labor', t:'Звонить Дэну', fx:{n:5}, res:'Дэн примчался из пекарни — весь в муке. Дальше приёмного его не пустили, и он до утра ходил под окнами.'},
-   r:{mood:'labor', t:'Позвонить маме в Сызрань', fx:{n:5}, set:['mom_contact'], res:'Мама не спала до утра и шептала в трубку: «Дыши, доченька, дыши». Утром она купила билет на самолёт.'}},
+          ['Ты','(до Сызрани полторы тысячи километров)','!mom_here'],
+          ['Ты','(мама в двух остановках отсюда. Впервые за год — совсем рядом)','mom_here']],
+   l:{mood:'labor', t:'Звонить Дэну', fx:{n:5}, res:'Дэн примчался из пекарни — весь в муке. В приёмном сказал: «Я отец» — и так, что никто не стал спорить. Пустили.'},
+   r:{mood:'labor', t:'{?mom_here:Позвонить маме|Позвонить маме в Сызрань}', fx:{n:5}, set:['mom_contact'], res:'{?mom_here:Мама примчалась на такси и ехала с тобой в скорой. Держала за руку и шептала: «Дыши, доченька, дыши». Дэну позвонила она.|Мама не спала до утра и шептала в трубку: «Дыши, доченька, дыши». Утром она купила билет. А Дэн успел в приёмное раньше, чем тебе выдали рубашку.}'}},
 
   // ПУТЬ 5 · ПИТЕР: ушла без записки — маме звонить страшно
   {id:'nastya_birth_spb2', hero:'nastya', if:'run', ifnot:'note_left', chap:'Глава 12 · Роды', tag:'ГЛАВА 12 · ПИТЕР', w:40, who:'Июль, «Пятёрочка» на Васильевском, 23:40', av:'🚑', bg:'#ffd6d6',
    lines:[['','Пакет сока падает на пол. Под ногами — лужа. Дэн — в пекарне, на другом конце острова.'],
           ['Продавщица','Девушка?! Скорую! Кто-нибудь, вызовите скорую!'],
           ['Ты','(маме сейчас позвонить нельзя. Что ты ей скажешь после полугода тишины — «привет, я рожаю»?)','!mom_contact']],
-   l:{mood:'labor', t:'Звонить Дэну', fx:{n:5}, res:'Дэн примчался из пекарни — весь в муке. Дальше приёмного его не пустили, и он до утра ходил под окнами.'},
-   r:{mood:'labor', t:'Справиться самой', fx:{n:5}, res:'Ты сама продиктовала скорой адрес и полис. Дэну позвонили уже из родзала. Он плакал в трубку громче дочки.'}},
+   l:{mood:'labor', t:'Звонить Дэну', fx:{n:5}, res:'Дэн примчался из пекарни — весь в муке. В приёмном сказал: «Я отец» — и так, что никто не стал спорить. Пустили.'},
+   r:{mood:'labor', t:'Справиться самой', fx:{n:5}, res:'Ты сама продиктовала скорой адрес и полис. Дэну позвонили из приёмного. Через двадцать минут он стоял в дверях, весь в муке.'}},
 
   /* ---- ГЛАВА 12 · роды ---- */
   {id:'nastya_c12_admission', hero:'nastya', w:40, who:'Приёмный покой, 00:30', av:'🏥', bg:'#e6eef5',
@@ -6882,14 +6936,14 @@ const STORY = [
    r:{mood:'labor', t:'«Позвоните маме, пожалуйста»', fx:{p:5,n:5}, res:'Медсестра набрала номер сама. Мама ответила после первого гудка, как будто держала телефон в руке. Наверное, так и было.'}},
 
   {id:'nastya_c12_contractions', hero:'nastya', w:40, who:'Предродовая, 01:40', av:'⏱️', bg:'#ffe6f2',
-   lines:[['','Схватки каждые пять минут. Волна — сжимает, держит, отпускает. Ты дышишь, как учила Валентина Сергеевна… как учили на курсах.'],
+   lines:[['','Схватки каждые пять минут. Волна — сжимает, держит, отпускает. Ты дышишь, как {?spb_midwife:учила Валентина Сергеевна|учили на курсах}.'],
           ['{g}','(давит кулаком на поясницу) Так? Сильнее? Насть, говори!','!den_out&!prison&!run'],
           ['{g}','(в муке, прямо из пекарни) Я тут. Кулак. Поясница. Сильно. Я помню.','run'],
           ['{P1}','(держит за руку) Дыши. Дыши, дочка. Я тут. Я никуда.','den_out&!route_kostya'],
           ['{P1}','(держит за руку) Дыши. Он бы тоже был тут, если бы мог. Я за двоих.','prison'],
           ['Костя','(в халате, у изголовья) Вдох — на четыре. Выдох — на восемь. Смотри на меня. Вот так.','route_kostya']],
    l:{mood:'labor', t:'Дышать, как учили', fx:{b:5,n:-5}, res:'Вдох на четыре, выдох на восемь. Каждая волна — немного легче, если не держишь дыхание. Ты научилась за час.'},
-   r:{mood:'labor', t:'Кричать', fx:{n:-10}, res:'Ты кричала. Громко. Мама говорила: «Ори, пусть ругаются, это твой день». Никто не ругался. Акушерка только кивнула: «Правильно. Выпускай».'}},
+   r:{mood:'labor', t:'Кричать', fx:{n:-10}, res:'Ты кричала. Громко. В голове был мамин голос: «Ори, пусть ругаются, это твой день». Никто не ругался. Акушерка только кивнула: «Правильно. Выпускай».'}},
 
   {id:'nastya_c12_epidural', hero:'nastya', w:40, who:'03:00', av:'💉', bg:'#e0fff7',
    lines:[['Акушерка','Раскрытие шесть. Ещё долго, мамочка. Анестезиолог свободен. Будем обезболивать?'],
@@ -6916,7 +6970,7 @@ const STORY = [
    lines:[['Акушерка','Поздравляю, мамочка. Девочка. Три двести, пятьдесят один сантиметр.'],
           ['Ты','(она такая маленькая)'],['Акушерка','Как назовём?']],
    l:{t:'Мирослава', baby:'Мирослава', fx:{n:-10}},
-   r:{mood:'thoughtful', t:'Пусть Дэн решит', fx:{g:5}, baby:'Алиса', res:'{g} прислал: «Алиса. Как голосовой помощник, прикольно же».'},
+   r:{mood:'thoughtful', t:'Пусть Дэн решит', fx:{g:5}, baby:'Алиса', res:'{?prison:Дэн написал ещё в июньском письме|Дэн прислал}: «Алиса. Как голосовой помощник, прикольно же».'},
    both:{set:['born']}},
 
   {id:'nastya_born_alone', hero:'nastya', if:'den_out', w:41, who:'Роддом, 04:17', av:'👶', bg:'#ffe0f0',
@@ -6951,7 +7005,7 @@ const STORY = [
   {id:'nastya_c12_window', hero:'nastya', w:41, who:'Окно палаты', av:'🪟', bg:'#ffe6ea',
    lines:[['','Под окнами роддома — люди. Кричат имена, машут, держат плакаты.'],
           ['','Твои — тоже там. Мама, Игорь — с той самой картонкой «ДЕВЧОНКИ, ДЕРЖИТЕСЬ», только теперь дописано: «МЫ ДОЖДАЛИСЬ».','!run'],
-          ['','Твои — тоже там. Дэн с мукой на волосах, Нурик, Малика, Фархад-ака с огромной лепёшкой.','run'],
+          ['','Твои — тоже там. {?mom_here:Мама, |}Дэн с мукой на волосах, Нурик, Малика, Фархад-ака с огромной лепёшкой.','run'],
           ['','Ты поднимаешь её к стеклу. Внизу кто-то кричит. Кажется, все сразу.']],
    l:{mood:'with_baby', t:'Махать её ладошкой', fx:{p:5,n:-10}, res:'Ты помахала её крошечной ладошкой. Внизу закричали так, что медсестра прибежала проверить, не пожар ли. Женщины в палате смеялись.'},
    r:{mood:'with_baby', t:'Сфотографировать их всех', fx:{n:-5}, res:'Фото «вид из окна роддома»: люди внизу, плакат, цветы. Это фото ты будешь показывать ей всю жизнь. «Вот. Это все — твои»'}},
@@ -6981,12 +7035,12 @@ const STORY = [
    lines:[['','Сорок семь пропущенных. Двести сообщений. Все ждут фото.'],
           ['','Ты делаешь одно. Она спит, кулачок у щеки, шапочка набок.'],
           ['Ты','(кому первому?)']],
-   l:{mood:'happy', t:'В общий чат — всем сразу', fx:{n:-10}, res:'Через минуту — сто сердечек. Лиза написала капслоком: «Я КРЁСТНАЯ Я КРЁСТНАЯ Я КРЁСТНАЯ». Баба Шура прислала голосовое, где просто плакала.'},
+   l:{mood:'happy', t:'В общий чат — всем сразу', fx:{n:-10}, res:'Через минуту — сто сердечек. {?lisa_lost:Катя написала капслоком: «ОНА ИДЕАЛЬНАЯ».|Лиза написала капслоком: «Я КРЁСТНАЯ Я КРЁСТНАЯ Я КРЁСТНАЯ».} Баба Шура прислала голосовое, где просто плакала.'},
    r:{mood:'crying', t:'Сначала маме', fx:{p:5,n:-5}, res:'Мама ответила одним словом: «Моя». Потом — второе: «Наша». Потом — фото Игоря, который смотрит в телефон и вытирает глаза. Без подписи.'}},
 
   // ---- А: с Дэном ----
   {id:'nastya_c12a_den', hero:'nastya', none:['den_out','run','shram_knows','prison'], w:41, who:'Дэн в палате', av:'🧢', bg:'#dfe9ff',
-   lines:[['','Дэна пустили на десять минут. В халате и бахилах. Он смотрит на неё — и не может подойти.'],
+   lines:[['','На последних схватках Дэна выставили в коридор. Теперь пустили — на десять минут. В халате и бахилах. Он смотрит на неё — и не может подойти.'],
           ['{g}','Можно? Я… я не сломаю?'],
           ['','Он берёт её. Неловко, как вазу. Она открывает глаза и смотрит на него. Он перестаёт дышать.']],
    l:{mood:'with_baby', t:'«Это папа»', fx:{g:5,n:-10}, res:'«Привет. Я папа», — шепчет он. Она чихает. Он смеётся, плачет и смеётся. Медсестра выгоняет его через двадцать минут вместо десяти.'},
@@ -7095,7 +7149,7 @@ const STORY = [
    r:{mood:'thoughtful', t:'Задёрнуть штору', fx:{n:5}, res:'Ты задёрнула штору. Не со зла. Просто — пока рано. Алёна написала: «понимаю. мы просто хотели посмотреть»'}},
 
   // ---- Питер ----
-  {id:'nastya_c12r_valentina', hero:'nastya', if:'run', w:41, who:'Валентина Сергеевна', av:'👵', bg:'#fff0f6',
+  {id:'nastya_c12r_valentina', hero:'nastya', all:['run','spb_midwife'], w:41, who:'Валентина Сергеевна', av:'👵', bg:'#fff0f6',
    lines:[['','Валентина Сергеевна была на родах. Как обещала. Стояла рядом с акушеркой и командовала дыханием.'],
           ['Акушерка','Сорок лет я так делаю. И всё равно — каждый раз как первый. Ну-ка, дай подержать.'],
           ['','Она берёт малышку, смотрит в лицо и кивает. «Питерская. Глаза — как Нева. Серые»']],
@@ -7233,7 +7287,7 @@ const STORY = [
    r:{mood:'love', t:'Позвонить Кате', fx:{n:-10}, res:'Катя взяла трубку и сразу сказала: «Это не я. Это все». Потом помолчала. «Ну, я начала. Но это все». Вы помолчали вместе.'}},
 
   {id:'nastya_c12b_igor_night', hero:'nastya', all:['den_out','route_alone'], none:['shram_knows'], w:41, who:'Ночь, маршрутка', av:'🚐', bg:'#2a2340',
-   lines:[['','Ночь. Ты у окна. Внизу — белая маршрутка. Номер 47. Фары горят. Игорь внутри.'],
+   lines:[['','Ночь. Ты у окна. Внизу — белая маршрутка. Номер 12. Фары горят. Игорь внутри.'],
           ['{P2}','(смс) не сплю. постою тут. на всякий'],
           ['Ты','(Игорь. Который «не отец»)']],
    l:{mood:'happy', t:'Ответить «спасибо, деда»', fx:{p:5,n:-10}, res:'Пауза. Долгая. Потом: «деда. ну ладно. деда так деда». Фары мигнули. Два раза. Как будто подмигнули.'},
@@ -7277,7 +7331,7 @@ const STORY = [
    l:{mood:'love', t:'Ответить фото', fx:{n:-10}, res:'Ты отправила фото. Она ответила: «Красавица. Вся в маму. В смелую маму». Ты долго смотрела на слово «смелую».'},
    r:{mood:'relief', t:'«Спасибо. За всё»', fx:{n:-10}, res:'«Это наша работа», — ответила она. Через минуту: «Но эта — моя любимая». Ты положила телефон и уснула. Впервые — без страха.'}},
 
-  {id:'nastya_c12g_alena', hero:'nastya', if:'shram_knows', w:41, who:'Алёна в палате', av:'🦊', bg:'#e6e0ff',
+  {id:'nastya_c12g_alena2', hero:'nastya', if:'shram_knows', w:41, who:'Алёна в палате', av:'🦊', bg:'#e6e0ff',
    lines:[['','Алёна. В палате. С пакетом. Не подходит к кроватке — стоит у двери.'],
           ['Алёна','Можно? Я… я тётя. Ну, получается. Хоть и через…'],
           ['Ты','(через него. Да. Она — её тётя)']],
@@ -7287,9 +7341,9 @@ const STORY = [
   {id:'nastya_c12g_mom', hero:'nastya', if:'shram_knows', w:41, who:'Мама', av:'👩', bg:'#fff0f6',
    lines:[['{P1}','Насть. Я её держу — и ничего не чувствую, кроме того, что она моя. Наша. Понимаешь?'],
           ['{P1}','Всё, что было — было. А она — есть. И она не виновата ни в чём.'],
-          ['Ты','(мама. Которая знает всё. И держит её так, будто ничего не было)']],
+          ['Ты','(мама. Которая поняла всё сама. И держит её так, будто ничего не было)']],
    l:{mood:'with_baby', t:'Обнять маму с ней', fx:{p:5,n:-15}, res:'Вы сидели втроём. Мама гладила её по голове и шептала: «Наша. Наша. Наша». Как заклинание. Ты повторяла за ней. Шёпотом.'},
-   r:{mood:'love', t:'«Спасибо, мам»', fx:{p:5,n:-10}, res:'«За что?» — «За то, что не спрашиваешь». Мама кивнула. Больше вы об этом не говорили. Никогда. Не было нужно.'}},
+   r:{mood:'love', t:'«Спасибо, мам»', fx:{p:5,n:-10}, res:'«За что?» — «За то, что не спрашиваешь». Мама кивнула. Больше вы в тот день об этом не говорили. Не было нужно.'}},
 
   {id:'nastya_c12g_igor', hero:'nastya', if:'shram_knows', w:41, who:'Игорь', av:'🧔', bg:'#e6e6e6',
    lines:[['','Игорь держит её. На огромных ладонях. Смотрит долго, серьёзно.'],
@@ -7307,8 +7361,9 @@ const STORY = [
    r:{mood:'happy', t:'Сфотографировать', fx:{g:5,n:-5}, res:'Фото «первая булка» облетело всех: маму, Нурика, Валентину Сергеевну, даже отца Дэна. Отец ответил: «Сын. Хорошая булка». Дэн перечитал это три раза.'}},
 
   {id:'nastya_c12r_mom', hero:'nastya', all:['run','mom_contact'], w:41, who:'Мама в палате', av:'👩', bg:'#fff0f6',
-   lines:[['','Мама приехала. Первым поездом. Стоит у кроватки и не может говорить.'],
-          ['{P1}','Я полгода не знала, где ты. А теперь у тебя — она. И я её держу. Господи.'],
+   lines:[['','Мама приехала. Первым поездом. Стоит у кроватки и не может говорить.','!mom_here'],
+          ['','Мама прошла в палату первой. Стоит у кроватки и не может говорить.','mom_here'],
+          ['{P1}','Зимой я не знала, жива ли ты. А теперь у тебя — она. И я её держу. Господи.'],
           ['{P1}','Прости меня. За всё, что было до. Я тебя не слышала. А ты — уехала.']],
    l:{mood:'crying', t:'«Мам. Это ты меня прости»', fx:{p:5,n:-10}, res:'Вы обе плакали. Она проснулась и заплакала тоже. Втроём. Медсестра заглянула и тихо закрыла дверь.'},
    r:{mood:'with_baby', t:'Дать ей подержать', fx:{p:5,n:-5}, res:'Мама держала её, как держат что-то, что боялась потерять. «Вся в тебя. Сердитая». Ты засмеялась сквозь слёзы. Всё. Вы — снова вместе.'}},
@@ -7328,7 +7383,7 @@ const STORY = [
    r:{mood:'happy', t:'«Нурик, нас выгонят!»', fx:{n:-5}, res:'«Не выгонят. Я уже всем отнёс». Он показал на сестринскую. Оттуда пахло пловом. Ты засмеялась так, что швы напомнили о себе.'}},
 
   /* ================= ОБРЫВЫ ГЛАВЫ 12 ================= */
-  {id:'nastya_c12a_cliff', hero:'nastya', none:['den_out','run','shram_knows','prison'], w:41, who:'Утро, второй день', av:'🚨', bg:'#ffd6d6',
+  {id:'nastya_c12a_cliff', hero:'nastya', none:['den_out','run','shram_knows','prison'], w:41, who:'Утро перед выпиской', av:'🚨', bg:'#ffd6d6',
    lines:[['','Утро. Педиатр берёт её из кроватки, смотрит долго. Слишком долго.'],
           ['Педиатр','Дышит часто. Губы синеют, когда плачет. Билирубин растёт.'],
           ['Педиатр','Переводим в реанимацию новорождённых. Сейчас. Мамочка, не волнуйтесь — это перестраховка.'],
@@ -7347,7 +7402,8 @@ const STORY = [
   {id:'nastya_c12b_cliff', hero:'nastya', all:['den_out','route_alone'], none:['shram_knows'], w:41, who:'Сообщение', av:'📱', bg:'#2a2340',
    lines:[['','Ночь. Она спит. Ты почти спишь. Телефон вибрирует.'],
           ['','Незнакомый номер: «Поздравляю, дочка. Таня сказала. Я… я хочу её увидеть. Можно? Папа»'],
-          ['Ты','(папа. Твой папа. Который «не готов». Который «не пиши больше»)']],
+          ['Ты','(папа. Твой папа. Который «не готов». Который «не пиши больше»)','wrote_dad'],
+          ['Ты','(папа. Твой папа. Который ушёл ещё до того, как ты родилась. Ты даже голоса его не знаешь)','!wrote_dad']],
    l:{t:'Ответить «Можно»', fx:{n:20,p:-5}, set:['dad_comes']},
    r:{t:'Выключить телефон', fx:{n:15}}},
 
@@ -7363,7 +7419,7 @@ const STORY = [
    lines:[['','Мама приносит конверт. Официальный. Из адвокатской конторы.'],
           ['','«Мой подзащитный, находящийся под стражей, заявляет о своём отцовстве в отношении новорождённой и требует проведения генетической экспертизы…»','shram_jailed'],
           ['','«Мой доверитель заявляет о своём отцовстве в отношении новорождённой и требует проведения генетической экспертизы…»','!shram_jailed'],
-          ['{P1}','(белая) Он. Из тюрьмы. Требует. Её.']],
+          ['{P1}','(белая) Он. {?shram_jailed:Из тюрьмы. |}Требует. Её.']],
    l:{t:'Прижать её к себе', fx:{n:20}},
    r:{t:'Звонить следователю', fx:{n:15}}},
 
@@ -7395,7 +7451,7 @@ const STORY = [
    lines:[['','Он пришёл. Мужчина сорока лет, в хорошей куртке. Твои глаза. Неловкие руки.','dad_comes'],
           ['','Ты не ответила. Но утром мама сказала: «Он внизу. Стоит. Час уже». Ты посмотрела в окно. Он стоял.','!dad_comes'],
           ['','Мама — у окна. Губы сжаты. Она не выходит.']],
-   l:{mood:'with_baby', t:'Пустить его', fx:{n:10,p:-5}, set:['dad_met'], res:'Он смотрел на внучку и молчал. Потом сказал: «Я был трусом. Двадцать лет. Не прошу простить». Ушёл через пятнадцать минут. Оставил конверт и номер. «Если что-то надо — что угодно».'},
+   l:{mood:'with_baby', t:'Пустить его', fx:{n:10,p:-5}, set:['dad_met'], res:'Он смотрел на внучку и молчал. Потом сказал: «Я был трусом. Все эти годы. Не прошу простить». Ушёл через пятнадцать минут. Оставил конверт и номер. «Если что-то надо — что угодно».'},
    r:{mood:'thoughtful', t:'Попросить маму решить', fx:{p:5,n:-5}, res:'Мама долго смотрела в окно. Потом вышла к нему. Говорили десять минут. Вернулась с красными глазами: «Я сказала — пусть пишет. Пока. А там посмотрим». Ты никогда не видела маму такой.'}},
 
   {id:'nastya_c13c_open', hero:'nastya', all:['den_out','route_kostya'], none:['shram_knows'], chap:'Глава 13 · Двое', tag:'ГЛАВА 13', w:42, who:'Палата', av:'👨‍👩‍👧', bg:'#e0f5f0',
@@ -7425,9 +7481,11 @@ const STORY = [
   /* ---- ГЛАВА 13 · выписка (прежние сцены) ---- */
   {id:'discharge', hero:'nastya', none:['den_out','run'], w:42, ifnot:'prison', who:'Выписка из роддома', av:'🎀', bg:'#ffe0f0',
    lines:[['','У роддома — мама с тортом. И {g}. С одним розовым шариком.'],
-          ['','С ним его друг Тоха с Заречного — снимает всё на телефон.'],
+          ['','С ним Тоха — снимает всё на телефон.'],
           ['Тоха','Улыбнись, мамочка, я сторис снимаю!'],
-          ['{P1}','(тихо) Это всё? Один шарик?']],
+          ['{P1}','(тихо) Это всё? Один шарик?'],
+          ['{g}','Остальные Тоха упустил на парковке. Этот — последний. Я его к запястью привязал.','!shram_knows'],
+          ['{g}','Я на смеси потратился. Шарик один. Зато розовый.','shram_knows']],
    l:{mood:'angry', t:'Обидеться на него', fx:{g:-10,n:5}, res:'В такси вы молчали. {baby} плакала всю дорогу.'},
    r:{mood:'with_baby', t:'«Главное — пришёл»', fx:{g:5,p:-5}, res:'Дэн нёс конверт с дочкой так, будто в нём бомба. Мама шла рядом и поправляла уголок.'}},
 
@@ -7440,7 +7498,7 @@ const STORY = [
    r:{mood:'thoughtful', t:'Отправить фото', fx:{g:5,n:5}, res:'Через минуту: «красивая. вся в тебя». Ещё через минуту номер стал недоступен.'}},
 
   // ВЕТКА «без Дэна»: выписка
-  {id:'nastya_discharge_alone', hero:'nastya', all:['den_out','den_heard'], w:42, who:'Выписка из роддома', av:'🎀', bg:'#ffe0f0',
+  {id:'nastya_discharge_alone', hero:'nastya', all:['den_out','den_heard'], none:['den_back_b','den_g_support','c_said_den','c_said_both'], w:42, who:'Выписка из роддома', av:'🎀', bg:'#ffe0f0',
    lines:[['','У роддома — мама с тортом и Игорь с огромным плюшевым медведем.'],
           ['','Чуть в стороне стоит тётя Люба с букетом. Мама кивает ей, как старой знакомой.','luba_close'],
           ['','Приходит СМС с незнакомого номера: «Поздравляю». Одно слово. Ты знаешь, от кого.'],
@@ -7450,27 +7508,45 @@ const STORY = [
 
 
   // ВЕТКА «без Дэна»: он так и не узнал про сердцебиение — молчит
-  {id:'nastya_discharge_quiet', hero:'nastya', if:'den_out', ifnot:'den_heard', w:42, who:'Выписка из роддома', av:'🎀', bg:'#ffe0f0',
+  {id:'nastya_discharge_quiet', hero:'nastya', if:'den_out', ifnot:'den_heard', none:['den_back_b','den_g_support','c_said_den','c_said_both'], w:42, who:'Выписка из роддома', av:'🎀', bg:'#ffe0f0',
    lines:[['','У роддома — мама с тортом и Игорь с огромным плюшевым медведем.'],
           ['','Чуть в стороне стоит тётя Люба с букетом. Мама кивает ей, как старой знакомой.','luba_close'],
           ['Ты','(телефон молчит. Ты и не ждала. Почти)'],
           ['{P2}','Ну, давай сюда малую. Медведь, между прочим, больше неё.']],
    l:{mood:'happy', t:'Сфотографироваться всем вместе', fx:{p:5,n:5}, res:'На фото все щурятся от солнца. Это первая семейная фотография {baby:р}, и Дэна на ней нет.'},
    r:{mood:'with_baby', t:'Скорее домой, в тишину', fx:{p:-5,n:5}, res:'Дома ты впервые положила {baby:в} в кроватку и долго сидела рядом на полу.'}},
+
+// Дэн вернулся или помогал — на выписке он рядом
+  {id:'nastya_discharge_back', hero:'nastya', if:'den_out', any:['den_back_b','den_g_support'], none:['c_said_den','c_said_both'], w:42, who:'Выписка из роддома', av:'🎀', bg:'#ffe0f0',
+   lines:[['','У роддома — мама с тортом и Игорь с огромным плюшевым медведем.'],
+          ['','Рядом с ними, чуть в стороне, — Дэн. В чужом пиджаке. Рукава короткие.'],
+          ['{g}','Я не знал, можно мне или нет. Твоя мама сказала: «Стой тут и не сутулься». Стою.'],
+          ['Ты','(полгода назад его бы здесь не было)']],
+   l:{mood:'with_baby', t:'Отдать ему конверт на минуту', fx:{g:5,n:-5}, res:'Он взял {baby:в} и перестал дышать. Мама сфотографировала. На фото он смотрит не в камеру, а вниз, и рот у него открыт. Самое глупое и самое честное фото за весь день.'},
+   r:{mood:'thoughtful', t:'«Неси сумки. С этого начинаются папы»', fx:{n:5,p:5}, res:'Он понёс всё сразу: две сумки, торт и медведя. Медведя уронил, торт — нет. Игорь посмотрел и сказал: «Ну, приоритеты верные».'}},
+
+  {id:'nastya_discharge_two', hero:'nastya', if:'den_out', any:['c_said_den','c_said_both'], w:42, who:'Выписка, ступеньки', av:'🎀', bg:'#ffe0f0',
+   lines:[['','Всё по их договору. Дэн — на ступеньках, с белыми розами. Костя — сзади, с сумкой. Мама — с тортом.'],
+          ['{g}','(держит конверт, как бомбу) Не толкайтесь. Никто не дышите. Я несу.'],
+          ['Костя','Локоть выше. Вот. Нормально несёшь.'],
+          ['','Медсестра на выходе смотрит на одного, на второго. «Девочки, а папа-то который?»']],
+   l:{mood:'happy', t:'«Оба пригодятся»', fx:{n:-10,g:5}, res:'Медсестра засмеялась. Мама закатила глаза. На фото со ступенек — все: ты, Дэн с конвертом, Костя с сумкой и половина Игоря. {baby} единственная смотрит прямо в камеру.'},
+   r:{mood:'with_baby', t:'«Вот он. А это — Костя»', fx:{g:10,n:-5}, res:'Дэн выпрямился на полголовы. Костя кивнул и поправил ремень сумки. «А это Костя» — ты сказала так, будто этого достаточно. И этого правда было достаточно. Пока.'}},
   // ПУТЬ 5 · ПИТЕР: выписка
   {id:'nastya_spb_discharge', hero:'nastya', if:'run', w:42, who:'Роддом на Васильевском', av:'🎀', bg:'#ffe0f0',
    lines:[['','У выхода — Дэн. С одним розовым шариком и букетом из «Перекрёстка».'],
-          ['','А рядом с ним — мама. Прилетела утренним рейсом. Плачет и смеётся одновременно.','mom_contact'],
+          ['','А рядом с ним — мама. {?mom_here:|Приехала ночным поездом. }Плачет и смеётся одновременно.','mom_contact'],
           ['{g}','Девчонки мои. Поехали домой. Ну, в комнату. Но это пока.']],
    l:{mood:'worried', t:'«Хочу домой. В Сызрань»', fx:{p:5,n:5,g:-5}, set:['homesick'], res:'Дэн промолчал. Ночью ты слышала, как он вздыхает в темноте.'},
    r:{mood:'with_baby', t:'«Мы справимся здесь»', fx:{g:5,n:5}, res:'В метро незнакомая бабушка уступила тебе место и перекрестила дочку. Это было похоже на «добро пожаловать».'}},
 
   /* ================= ГЛАВА 13 · ПЕРВЫЕ НОЧИ ДОМА ================= */
   {id:'nastya_c13_home', hero:'nastya', w:42, who:'Первый вечер дома', av:'🏠', bg:'#fff0f6',
-   lines:[['','Ты кладёшь её в кроватку. Кроватку Игоря с вырезанным «ДОЧА». Она такая маленькая в ней — как пуговица.','!run&!prison&!den_out'],
+   lines:[['','Ты кладёшь её в кроватку. Кроватку Игоря{?shram_knows:|, с вырезанным «ДОЧА»}. Она такая маленькая в ней — как пуговица.','!run&!prison&!den_out'],
           ['','Ты кладёшь её в кроватку. Она такая маленькая в ней — как пуговица. Над ней мобиль, рядом медведь.','!run&prison'],
           ['','Ты кладёшь её в кроватку. Она такая маленькая в ней — как пуговица.','!run&den_out'],
-          ['','Ты кладёшь её в дубовую кроватку бабы Нины. Или в коробку из-под коляски, обитую пледом, — в комнате за складом.','run'],
+          ['','Ты кладёшь её в дубовую кроватку бабы Нины. Она в ней — как пуговица.','run&spb_own'],
+          ['','Кроватки пока нет. Дэн обил пледом большую коробку из-под коляски, и ты кладёшь её туда. Она в ней — как пуговица.','run&!spb_own'],
           ['Ты','(и что теперь? Что делают дальше? Тебе никто не сказал, что делать ДАЛЬШЕ)']],
    l:{mood:'with_baby', t:'Сесть рядом и смотреть', fx:{b:5,n:-10}, res:'Ты сидела на полу у кроватки и смотрела, как она дышит. Час. Два. Кто-то накрыл тебя пледом. Ты не заметила, кто.'},
    r:{mood:'worried', t:'Лечь спать, пока спит она', fx:{n:-5}, res:'Ты легла. Сердце колотилось. Каждые десять минут вставала проверить: дышит? Дышит. Уснула под утро — на сорок минут.'}},
@@ -7482,7 +7558,7 @@ const STORY = [
           ['{P1}','(рядом) Головку — на локоть. Как куклу. Ну, только не как куклу.','den_out&!route_kostya'],
           ['{P1}','(рядом) Головку — на локоть. Я тебя так купала. В тазике.','prison']],
    l:{mood:'with_baby', t:'Купать самой', fx:{b:5,n:5}, res:'Она перестала орать, как только коснулась воды. Распахнула глаза. Удивилась. Ты засмеялась. Она — нет, но смотрела очень серьёзно.'},
-   r:{mood:'happy', t:'Попросить помочь', fx:{b:-5,n:-5}, res:'Вчетвером руки купали одного человека. Она орала. Потом замолчала. Потом — уснула прямо в полотенце. Купание засчитано.'}},
+   r:{mood:'happy', t:'Попросить помочь', fx:{b:-5,n:-5}, res:'В четыре руки вы купали одного человека. Она орала. Потом замолчала. Потом — уснула прямо в полотенце. Купание засчитано.'}},
 
   {id:'nastya_c13_navel', hero:'nastya', w:42, who:'Пупок', av:'🩹', bg:'#e6f5e6',
    lines:[['','Пупок. Зелёнка. Ватная палочка. Тебе страшно трогать — вдруг больно.'],
@@ -7585,7 +7661,7 @@ const STORY = [
    r:{mood:'love', t:'«Мам, ты справлялась»', fx:{p:5,n:-5}, res:'Мама засмеялась сквозь слёзы. «Нет. Но спасибо, что веришь». Вы сидели на кухне и пили чай. Она спала. Вы — нет.'}},
 
   // ---- Б ----
-  {id:'nastya_c13b_den', hero:'nastya', all:['den_out','route_alone','den_back_b'], none:['shram_knows'], w:43, who:'Дэн по вечерам', av:'🧢', bg:'#dfe9ff',
+  {id:'nastya_c13b_den', hero:'nastya', both:{set:['den_visits']}, all:['den_out','route_alone','den_back_b'], none:['shram_knows'], w:43, who:'Дэн по вечерам', av:'🧢', bg:'#dfe9ff',
    lines:[['','Дэн приходит каждый вечер после Ашота. В восемь. Купает. Качает. Уходит в одиннадцать.'],
           ['{g}','Я не прошу остаться. Я просто — хочу быть. Каждый день. Можно?'],
           ['{P2}','(с дивана) Можно. Если раковину починишь. Капает.']],
@@ -7669,7 +7745,7 @@ const STORY = [
    lines:[['','Баба Нина сшила ей одеяло из лоскутков. «Блокадная традиция — из всего, что было»','spb_own'],
           ['','Зинаида Петровна принесла детскую ванночку. «Моя. Сорок лет храню. Пусть послужит»','!spb_own'],
           ['','Малика — пелёнки. Фархад-ака — лепёшки. Нурик — пачку подгузников и «это от дяди, не спорь».']],
-   l:{mood:'with_baby', t:'Поблагодарить каждого', fx:{n:-10}, res:'Ты обошла всех. С дочкой на руках. Каждому — спасибо. Каждый — подержал. Через неделю она знала больше людей, чем ты за первый год в Питере.'},
+   l:{mood:'with_baby', t:'Поблагодарить каждого', fx:{n:-10}, res:'Ты обошла всех. С дочкой на руках. Каждому — спасибо. Каждый — подержал. Через неделю она знала больше людей, чем ты за все месяцы в Питере.'},
    r:{mood:'with_baby', t:'Записать имена в альбом', fx:{n:-10}, res:'«Кто встречал тебя в Питере» — страница в альбоме. Двенадцать имён. Ты вклеила фото каждого. Она вырастет — и узнает, сколько людей её ждало.'}},
 
   /* ---- ГЛАВА 13 · ещё первые недели ---- */
@@ -7692,7 +7768,7 @@ const STORY = [
           ['','Ты листаешь — с ней на руках, в три часа ночи, в растянутой футболке.'],
           ['Ты','(ты была бы там. Если бы не…)']],
    l:{mood:'with_baby', t:'Отложить телефон и смотреть на неё', fx:{n:-10,b:5}, res:'Она спала, открыв рот. Ты смотрела на неё и думала: там — костёр. А тут — она. Ты бы не поменялась. Наверное. Точно.'},
-   r:{mood:'happy', t:'Поставить лайк всем', fx:{n:5}, res:'Ты лайкнула все сторис. Кто-то ответил сердечком. Лиза написала: «мы без тебя скучные». Ты улыбнулась. Стало чуть легче.'}},
+   r:{mood:'happy', t:'Поставить лайк всем', fx:{n:5}, res:'Ты лайкнула все сторис. Кто-то ответил сердечком. {?lisa_lost:Катя|Лиза} написала: «мы без тебя скучные». Ты улыбнулась. Стало чуть легче.'}},
 
   {id:'nastya_c13_sleep', hero:'nastya', w:44, who:'Режим', av:'⏰', bg:'#e6e6ee',
    lines:[['','Кормление каждые три часа. Днём и ночью. Ты спишь кусками — по сорок минут, по часу.'],
@@ -7782,12 +7858,12 @@ const STORY = [
    l:{mood:'worried', t:'«Иди»', fx:{g:5,n:10}, res:'Два часа ты сидела у телефона. Он присылал фото каждые десять минут. Вернул её ровно в срок. Спящую. Сытую. «Мать сказала — я молодец». Он светился.'},
    r:{mood:'thoughtful', t:'«Пусть пока здесь»', fx:{g:-5,n:-5}, res:'Он кивнул. «Понял. Тогда здесь». Два часа он сидел с ней в соседней комнате. Пел ей что-то из рэпа. Тихо. Она не возражала.'}},
 
-  {id:'nastya_c13c_kostya_mom', hero:'nastya', all:['den_out','route_kostya'], none:['shram_knows'], w:44, who:'Мама Кости на лестнице', av:'👩‍💼', bg:'#e6e6ee',
+  {id:'nastya_c13c_kostya_soup', hero:'nastya', all:['den_out','route_kostya'], none:['shram_knows'], w:44, who:'Мама Кости на лестнице', av:'👩‍💼', bg:'#e6e6ee',
    lines:[['','Мама Кости на лестнице. С пакетом. Не звонит. Стоит.'],
           ['','Ты открываешь — она протягивает пакет. Супы в контейнерах. Подписанные: «понедельник», «вторник»…'],
           ['Мама Кости','Он не ест. Совсем. Только ваша… она. Пусть хоть это ест. При вас.']],
-   l:{mood:'thoughtful', t:'«Зайдите. Вместе поедим»', fx:{n:-10}, set:['kostya_mom_soft'], res:'Она помолчала. Потом зашла. Вы ели её суп втроём — ты, она и Костя, пришедший со смены. Малышка спала. Это был странный, тихий, хороший обед.'},
-   r:{mood:'relief', t:'«Спасибо. Я прослежу»', fx:{n:-5}, res:'Ты проследила. Он съел всё — понедельник, вторник, среду. На четверг мама Кости принесла ещё. И осталась на чай. Сама.'}},
+   l:{mood:'thoughtful', t:'«Зайдите. Вместе поедим»', fx:{n:-10}, set:['kostya_mom_soft'], res:'Она помолчала. Потом зашла. Вы ели её суп втроём — ты, она и Костя, пришедший со смены. Малышка спала. Это был странный, тихий обед. Уходя, она сказала: «Он спит по три часа, Настя. Так долго нельзя».'},
+   r:{mood:'relief', t:'«Спасибо. Я прослежу»', fx:{n:-5}, res:'Ты проследила. Он съел всё — понедельник, вторник, среду. На четверг мама Кости принесла ещё. Постояла у двери. «Он на ногах не стоит. Вы же видите». Ты видела.'}},
 
   // ---- Г ----
   {id:'nastya_c13g_den_bath', hero:'nastya', if:'shram_knows', none:['den_out','prison'], w:43, who:'Дэн и купание', av:'🛁', bg:'#dfe9ff',
@@ -7840,7 +7916,7 @@ const STORY = [
           ['','Звонок. Женщина в строгом пальто, с папкой. Баба Нина за спиной у неё шепчет: «Деточка, я не пускала, она сама»','run&spb_own'],
           ['Инспектор','Отдел опеки и попечительства. Поступил сигнал. Несовершеннолетняя мать, ребёнок плачет ночами, отец…','!prison&!run'],
           ['Инспектор','Отдел опеки и попечительства. Поступил сигнал. Несовершеннолетняя мать, отец ребёнка отбывает наказание…','prison'],
-          ['Инспектор','Отдел опеки и попечительства. Поступил сигнал. Несовершеннолетняя мать без регистрации, отец ребёнка проходит по уголовному делу…','run'],
+          ['Инспектор','Отдел опеки и попечительства. Поступил сигнал. Несовершеннолетняя мать с временной регистрацией, отец ребёнка проходит по уголовному делу…','run'],
           ['Инспектор','Разрешите войти. Нам нужно осмотреть условия.']],
    l:{t:'Открыть шире', fx:{n:20}},
    r:{t:'«Подождите — я позвоню маме»', fx:{n:15,p:5}}},
@@ -7901,7 +7977,7 @@ const STORY = [
    lines:[['','Тетрадка в клетку. Слева — что есть. Справа — что надо. Правая колонка длиннее.'],
           ['','Подгузники — 1900 за пачку, пачки хватает на неделю. Смесь — 1100 за банку. Аптека, коммуналка, крем от опрелостей.'],
           ['Ты','(детские пришли. Посчитала. Хватит на половину месяца)','!run'],
-          ['Ты','(детских нет — без прописки не дают. Есть зарплата Дэна. И всё)','run']],
+          ['Ты','(детские ещё не пришли — бумаги ходят между Сызранью и Питером. Есть зарплата Дэна. И всё)','run']],
    l:{mood:'tired', t:'Урезать всё, кроме неё', fx:{m:5,n:5}, res:'Ты вычеркнула кофе, новые джинсы и проезд — теперь пешком. Осталось только её. Месяц сошёлся. Впритык.'},
    r:{mood:'crying', t:'Перейти на дешёвые подгузники', fx:{m:5,b:-5}, res:'Дешёвые натёрли ей ножки за два дня. Ты плакала над красными пятнами и мазала кремом за триста. Сэкономила ноль. Вернулась к старым.'}},
 
@@ -7943,8 +8019,8 @@ const STORY = [
    l:{mood:'crying', t:'Впустить, дать ей малышку', fx:{n:-5}, res:'Лиза держала её и рыдала. Малышка перестала кричать и смотрела на Лизу с интересом. Лиза засмеялась сквозь слёзы: «Она меня жалеет». Ночевала у вас. Утром ушла живая.'},
    r:{mood:'tired', t:'«Лиз, я не могу сегодня»', fx:{n:5}, res:'Лиза кивнула. «Понимаю. Правда». Ушла. Ты потом всю ночь думала, что подруга — это когда «могу» даже когда не можешь. Утром написала ей первая.'}},
 
-  {id:'nastya_c14_stairs', hero:'nastya', none:['run'], w:47, who:'Подъезд, пятый этаж', av:'🦽', bg:'#efe6d6',
-   lines:[['','Пятый этаж. Без лифта. Коляска — двенадцать килограммов. Плюс она. Плюс сумка.'],
+  {id:'nastya_c14_stairs', hero:'nastya', none:['run'], w:47, who:'Подъезд, четвёртый этаж', av:'🦽', bg:'#efe6d6',
+   lines:[['','Четвёртый этаж. Лифт опять не работает. Коляска — двенадцать килограммов. Плюс она. Плюс сумка.'],
           ['{P2}','(догоняет на втором) Дай сюда. Ты что, надорваться хочешь? Иди вперёд, я понесу.','!igor_gone'],
           ['','Сосед с третьего проходит мимо. Не помогает. Говорит: «Раньше думать надо было».','igor_gone']],
    l:{mood:'relief', t:'Принять помощь', fx:{p:5,n:-5}, res:'Каждый день в два — коляска внизу. Кто-то помогает. Ты перестала стесняться просить. Это оказалось сложнее, чем таскать.'},
@@ -7996,16 +8072,15 @@ const STORY = [
 
   {id:'nastya_c14a_salary', hero:'nastya', none:['den_out','run','shram_knows','prison'], w:45, who:'Вечер, зарплата', av:'💵', bg:'#fff3d6',
    lines:[['','Дэн кладёт на стол конверт. Медленно, как будто там что-то хрупкое.'],
-          ['{g}','Двадцать две. Ашот накинул за сверхурочные. Насть, это всё. Больше — только если не спать.','den_legit'],
-          ['{g}','Двадцать две. У Игоря в гараже. Он нормально платит. Ну, как может.','den_igor_job&!den_legit'],
-          ['{g}','Двадцать две. Разгружал фуры. Спина отваливается. Насть, это всё.','!den_legit&!den_igor_job'],
+          ['{g}','Тридцать две. Ашот накинул за сверхурочные. Насть, это всё. Больше — только если не спать.','!den_igor_job'],
+          ['{g}','Тридцать две. Ашот плюс выходные на маршрутке. Спина отваливается. Насть, это всё.','den_igor_job'],
           ['Ты','(подгузники, смесь, аптека, коммуналка. Тетрадка в клетку знает ответ)']],
    l:{mood:'love', t:'«Справимся. Ты молодец»', fx:{g:5,m:5}, res:'Он выдохнул. Как будто ждал удара. «Правда?» — «Правда». Ночью он сам встал к ней. Без будильника.'},
    r:{mood:'angry', t:'«Этого мало, Дэн»', fx:{g:-5,n:5}, set:['money_fight'], res:'Он сжал челюсть. «Я знаю, что мало. Думаешь, я не знаю?» Ушёл курить на балкон. Долго. Вернулся молча и лёг лицом к стене.'}},
 
   {id:'nastya_c14a_vahta', hero:'nastya', none:['den_out','run','shram_knows','prison'], w:46, who:'Кухня, ночь', av:'🛢️', bg:'#e6eef5',
    lines:[['{g}','Тохин дядька зовёт на вахту. Ямал. Шестьдесят через шестьдесят. Сто двадцать в месяц, Насть. Сто двадцать.'],
-          ['{g}','Два месяца там — и мы закрываем всё. Займ, долги, коляску нормальную. Снимем своё.'],
+          ['{g}','Два месяца там — и мы закрываем всё. {?loan&!loan_paid:Займ, долги|Долги}, коляску нормальную. Снимем своё.'],
           ['Ты','(два месяца. Она за два месяца научится сидеть. А он не увидит)']],
    l:{mood:'thoughtful', t:'«Давай подумаем»', fx:{g:5,m:5}, set:['vahta_talk'], res:'Вы считали до трёх ночи. На бумажке. Получалось красиво. Слишком красиво. Он уснул с бумажкой в руке.'},
    r:{mood:'worried', t:'«Нет. Ты нужен здесь»', fx:{g:-5,n:-5}, res:'«Деньгами я тоже нужен», — сказал он тихо. Но не спорил. Утром ты видела: он удалил чат с Тохиным дядькой. А потом восстановил.'}},
@@ -8019,7 +8094,7 @@ const STORY = [
 
   {id:'nastya_c14a_sleepthrough', hero:'nastya', none:['den_out','run','shram_knows','prison'], w:47, who:'04:20', av:'😤', bg:'#e6e6ff',
    lines:[['','Она плачет уже десять минут. Ты встаёшь в третий раз. Дэн спит. Не шевелится.'],
-          ['Ты','(«я сам буду вставать, Насть». Это было в роддоме. Три недели назад)'],
+          ['Ты','(«я сам буду вставать, Насть». Это было в роддоме. Два месяца назад)'],
           ['','Ты толкаешь его локтем. Он мычит. Переворачивается. Спит.']],
    l:{mood:'angry', t:'Сдёрнуть одеяло', fx:{g:-5,n:-5}, set:['night_fight'], res:'Он вскочил: «Что?! Что случилось?!» — «Твоя дочь. Твоя очередь». Он взял её и ходил до утра. Злой. Молчаливый. Но ходил. Утром извинился первым.'},
    r:{mood:'lost', t:'Встать самой и молчать', fx:{n:10,g:-5}, res:'Ты встала. Ты всегда встаёшь. Утром он сказал: «Чего не разбудила?» Ты не ответила. Обида легла в копилку. Копилка тяжелела.'}},
@@ -8033,7 +8108,7 @@ const STORY = [
 
   {id:'nastya_c14a_ashot', hero:'nastya', none:['den_out','run','shram_knows','prison'], w:48, who:'Ашот в гостях', av:'🔧', bg:'#efe6d6',
    lines:[['Ашот','Я на минутку. Вот — от моей жены. Одежда, от внуков осталась. Чистое всё, глаженое.'],
-          ['Ашот','(тихо, тебе) Он у меня лучший. Честно. Приходит первым, уходит последним. Не пьёт. Только устаёт сильно.','den_legit'],
+          ['Ашот','(тихо, тебе) Он у меня лучший. Честно. Приходит первым, уходит последним. Не пьёт. Только устаёт сильно.'],
           ['Ашот','(тихо, тебе) Я его зову к себе. Шиномонтаж. Честная работа. Он гордый, не идёт. Ты скажи.','!den_legit']],
    l:{mood:'relief', t:'«Спасибо, Ашот»', fx:{g:5,n:-5}, res:'Ашот махнул рукой. «Какое спасибо. Я в двадцать лет такой же был. Мне тоже кто-то помог». Ушёл. Пакеты остались. В одном — конверт. Ты нашла его через неделю.'},
    r:{mood:'happy', t:'«Поговорите с ним сами»', fx:{g:5}, set:['ashot_talk2'], res:'Ашот поговорил. Ты не знаешь, о чём. Дэн вернулся задумчивый. Сказал: «Ашот зовёт меня мастером учиться. На разряд». И улыбнулся.'}},
@@ -8113,13 +8188,13 @@ const STORY = [
   {id:'nastya_c14j_mom', hero:'nastya', if:'prison', none:['den_out','shram_knows'], w:48, who:'Мама после смены', av:'👩', bg:'#efe6d6',
    lines:[['{P1}','(садится на табуретку, не снимая куртки) Насть. Я взяла вторую смену. Ночные. По вторникам и четвергам.'],
           ['{P1}','Не спорь. Нам надо. Передачи — это деньги. Её — деньги. Ты — деньги. Я — справлюсь.'],
-          ['Ты','(ей сорок один. Она выглядит на пятьдесят)']],
+          ['Ты','(ей тридцать девять. Она выглядит на пятьдесят)']],
    l:{mood:'relief', t:'Обнять маму', fx:{p:5,n:-5}, res:'Мама сидела, не шевелясь. Потом погладила тебя по голове, как в детстве. «Всё будет. Не сразу. Но будет». Ты ей поверила. Как в детстве.'},
    r:{mood:'determined', t:'«Мам, я найду работу»', fx:{p:5,m:5}, res:'Мама посмотрела на тебя устало и тепло. «Найдёшь. Обязательно. А пока — я». Ушла спать. Ты взяла телефон и до утра искала, что можно делать из дома.'}},
 
   /* ---- ГЛАВА 14 · Б · одна: деньги, детские, колледж ---- */
   {id:'nastya_c14b_mom_jobs', hero:'nastya', all:['den_out','route_alone'], none:['shram_knows'], w:45, who:'Мама, 23:30', av:'👩', bg:'#efe6d6',
-   lines:[['','Мама приходит в половине двенадцатого. Днём — смена в больнице. Вечером — уборка в офисах. Она засыпает, пока снимает сапог.'],
+   lines:[['','Мама приходит в половине двенадцатого. Днём — кухня у Гули. Вечером — уборка в офисах. Она засыпает, пока снимает сапог.'],
           ['{P1}','(с закрытыми глазами) Ела? Она ела? Температуры нет? Хорошо. Хорошо…'],
           ['Ты','(она спит сидя. С сапогом в руке)']],
    l:{mood:'tired', t:'Снять с неё сапог, укрыть', fx:{p:5,n:-5}, res:'Ты сняла сапог. Второй. Укрыла пледом прямо на табуретке, подложила подушку под голову к стене. Мама спала до шести. Не проснулась ни разу. Ты — ни разу не уснула.'},
@@ -8127,15 +8202,15 @@ const STORY = [
 
   {id:'nastya_c14b_igor', hero:'nastya', all:['den_out','route_alone'], none:['shram_knows','igor_gone'], w:46, who:'Игорь и малышка', av:'🧔', bg:'#efe6d6',
    lines:[['','Тебе надо в поликлинику. Одной. Мамы нет. Остаётся Игорь.'],
-          ['{P2}','Я? С ней? Один? …Ну давай. Только скажи, что делать. По пунктам. Я запишу.'],
+          ['{P2}','Я? С ней? Один? Ночью-то она спит. А днём она… живая. …Ну давай. Только скажи, что делать. По пунктам. Я запишу.'],
           ['','Он правда записывает. На обороте квитанции. «1. Бутылочка — 90 мл. 2. Не трясти. 3. Если орёт — звонить».']],
    l:{mood:'relief', t:'Оставить и уйти', fx:{p:5,n:-5}, set:['igor_peace'], res:'Ты вернулась через два часа. Тишина. Игорь спал на диване. Она — у него на груди. Тоже спала. Квитанция с пунктами валялась на полу. Пункт «3» был зачёркнут.'},
    r:{mood:'tired', t:'Взять её с собой', fx:{n:10}, res:'Ты потащила её с собой. Очередь, кашель, духота. Она орала два часа. Вернулась — Игорь стоял в дверях. «Чего не оставила? Я ж записал всё». Он правда обиделся.'}},
 
   {id:'nastya_c14b_dad', hero:'nastya', all:['den_out','route_alone','dad_met'], none:['shram_knows'], w:46, who:'Перевод', av:'💳', bg:'#e0f0ff',
-   lines:[['','Перевод на карту. 15 000. Отправитель: «А. П.». Сообщение: «На внучку. Без условий».'],
+   lines:[['','Перевод на карту. 15 000. Отправитель: «Александр Н.». Сообщение: «На внучку. Без условий».'],
           ['','Второй месяц подряд. Ровно пятнадцатого числа.'],
-          ['{P1}','(видит экран) Пусть платит. Двадцать лет не платил. Пусть хоть сейчас.']],
+          ['{P1}','(видит экран) Пусть платит. Шестнадцать лет не платил. Пусть хоть сейчас.']],
    l:{mood:'thoughtful', t:'Принять и написать «спасибо»', fx:{m:10,n:-5}, set:['dad_visits'], res:'«Спасибо». Одно слово. Он ответил через минуту: «Можно мне её увидеть? Когда-нибудь». Ты не ответила. Пока. Но номер сохранила.'},
    r:{mood:'determined', t:'Вернуть деньги', fx:{m:-5,n:5}, res:'Ты вернула. Он прислал снова. Ты снова вернула. На третий раз он написал: «Положу на счёт на её имя. Будет восемнадцать — решит сама». Ты не нашла, что возразить.'}},
 
@@ -8161,16 +8236,19 @@ const STORY = [
    r:{mood:'tired', t:'Укачать и вернуться', fx:{m:5,n:5}, res:'Двадцать минут укачивания. Клиентка ждала. Ногти ты доделала дрожащими руками. Получилось криво. Клиентка сказала «нормально» и больше не пришла.'}},
 
   {id:'nastya_c14b_den_sat', hero:'nastya', all:['den_out','route_alone','den_visits'], none:['shram_knows'], w:48, who:'Суббота, два часа', av:'🧢', bg:'#dfe9ff',
-   lines:[['','Суббота. Дэн. Два часа, как договорились. Стоит в коридоре с огромным пакетом из «Детского мира».'],
+   lines:[['','Суббота. Дэн. Два часа, как договорились. Стоит в коридоре с огромным пакетом из «Детского мира».','!den_back_b'],
+          ['','Суббота. Дэн. Сегодня — с самого утра, с огромным пакетом из «Детского мира».','den_back_b'],
           ['{g}','Тут… короче, я не знал, что брать. Взял всё. Продавщица помогла.'],
           ['','В пакете: погремушки, пустышки разных размеров, ползунки на двухлетку и почему-то бутылочка для кормления котят.']],
-   l:{mood:'happy', t:'Засмеяться', fx:{n:-10}, res:'Ты смеялась до слёз над бутылочкой для котят. Он покраснел, потом засмеялся тоже. Впервые за год вы смеялись вместе. Она смотрела на вас и не понимала, что смешного.'},
-   r:{mood:'thoughtful', t:'«Спасибо. Мой руки»', fx:{n:5}, res:'Он мыл руки долго. Потом держал её на диване два часа. Не двигаясь. В конце сказал: «Можно в следующую субботу — три часа?» Ты сказала «посмотрим».'}},
+   l:{mood:'happy', t:'Засмеяться', fx:{n:-10}, res:'Ты смеялась до слёз над бутылочкой для котят. Он покраснел, потом засмеялся тоже. {?den_back_b:Давно вы так не смеялись вместе|Впервые за год вы смеялись вместе}. Она смотрела на вас и не понимала, что смешного.'},
+   r:{mood:'thoughtful', t:'«Спасибо. Мой руки»', fx:{n:5}, res:'Он мыл руки долго. Потом держал её на диване два часа. Не двигаясь. В конце сказал: «{?den_back_b:Можно я её завтра в парк свожу? Сам?|Можно в следующую субботу — три часа?}» Ты сказала «посмотрим».'}},
 
   {id:'nastya_c14b_alimony', hero:'nastya', all:['den_out','route_alone'], none:['shram_knows'], w:48, who:'МФЦ', av:'🏛️', bg:'#e6eef5',
    lines:[['Сотрудница МФЦ','Пособие на ребёнка — оформили. Единое. Ещё вопросы? Алименты — это в суд. Отец записан?'],
-          ['Ты','(отец не записан. Прочерк. Или записан — со слов. Ты уже не помнишь, что ты тогда решила)'],
-          ['Сотрудница МФЦ','Если не записан — сначала установление отцовства. Через суд. С экспертизой. Долго, но можно.']],
+          ['Ты','(в свидетельстве — прочерк. Ты сама так решила)','!father_registered'],
+          ['Ты','(в свидетельстве — «Ковалёв Денис». Ты сама его вписала)','father_registered'],
+          ['Сотрудница МФЦ','Если не записан — сначала установление отцовства. Через суд. С экспертизой. Долго, но можно.','!father_registered'],
+          ['Сотрудница МФЦ','Записан — тогда проще. Заявление, судебный приказ, пять дней. И пусть платит.','father_registered']],
    l:{mood:'determined', t:'«Я подам»', fx:{n:10,m:5}, set:['alimony'], res:'Ты взяла бланк. Принесла домой. Положила на стол. Мама посмотрела: «Правильно. Пусть отвечает». Бланк пролежал неделю. Потом ты заполнила его. Ночью.'},
    r:{mood:'determined', t:'«Не надо. Справимся»', fx:{n:-5}, res:'Сотрудница пожала плечами: «Ваше право». Ты вышла на улицу и долго стояла у крыльца. Гордость — это дорого. Ты пока могла себе позволить. Пока.'}},
 
@@ -8200,14 +8278,14 @@ const STORY = [
    lines:[['','Костя спит днём. После суток. Ты ходишь на цыпочках. Она — нет. Она кричит.'],
           ['','Ты уносишь её на кухню, закрываешь дверь, качаешь. Она кричит громче. Назло.'],
           ['Костя','(в дверях, мятый) Дай. Я всё равно уже не сплю.']],
-   l:{mood:'tired', t:'«Иди спи, я справлюсь»', fx:{n:10}, res:'Ты гуляла с ней три часа по морозу, чтобы он поспал. Вернулась с красными щеками. Он ждал с горячим чаем. «Спасибо», — сказал он. За что — ты поняла не сразу.'},
+   l:{mood:'tired', t:'«Иди спи, я справлюсь»', fx:{n:10}, res:'Ты гуляла с ней три часа на ветру, чтобы он поспал. Вернулась с красными щеками. Он ждал с горячим чаем. «Спасибо», — сказал он. За что — ты поняла не сразу.'},
    r:{mood:'love', t:'Отдать ему', fx:{n:-10}, res:'Он взял её, лёг на раскладушку, положил её себе на грудь. Через пять минут спали оба. Ты стояла в дверях и боялась дышать.'}},
 
   {id:'nastya_c14c_kostya_mom', hero:'nastya', all:['den_out','route_kostya'], none:['shram_knows'], w:47, who:'Мама Кости', av:'👩‍💼', bg:'#e6e6ee',
    lines:[['','Мама Кости. На пороге. Без пакета на этот раз.','kostya_mom_soft'],
           ['','Мама Кости. На пороге. Губы сжаты. Сумка — как щит.','!kostya_mom_soft'],
           ['Мама Кости','Я хочу поговорить. С тобой. Без него. Он на смене, я знаю.']],
-   l:{mood:'thoughtful', t:'«Проходите»', fx:{n:5}, set:['kostya_mom_talk'], res:'Она сидела на кухне прямо, как на собрании. Сказала: «Он отчислился из колледжа из-за тебя. Я ему двадцать лет… Ладно». Потом посмотрела на малышку. И сказала тише: «Я тоже одна его растила. Знаю, каково». Ушла молча. Но не хлопнула дверью.'},
+   l:{mood:'thoughtful', t:'«Проходите»', fx:{n:5}, set:['kostya_mom_talk'], res:'Она сидела на кухне прямо, как на собрании. Сказала: «Он из-за тебя год потерял. Теперь ещё и дом. Я ему двадцать лет… Ладно». Потом посмотрела на малышку. И сказала тише: «Я тоже одна его растила. Знаю, каково». Ушла молча. Но не хлопнула дверью.'},
    r:{mood:'thoughtful', t:'«При нём поговорим»', fx:{n:10}, res:'«Как хочешь». Она ушла. Вечером Костя вернулся хмурый: «Мама звонила». — «И?» — «И ничего. Сказала, ты гордая». Помолчал. «Это она так хвалит».'}},
 
   {id:'nastya_c14c_den_kostya', hero:'nastya', all:['den_out','route_kostya'], none:['shram_knows'], w:47, who:'Суббота с Дэном', av:'🍼', bg:'#dfe9ff',
@@ -8218,7 +8296,7 @@ const STORY = [
    r:{mood:'angry', t:'«Дэн, хватит»', fx:{g:-5,n:5}, res:'Дэн замолчал. Но челюсть ходила. Ушёл раньше — через час вместо двух. В дверях бросил Косте: «Ты тут не хозяин». Костя ответил: «Я знаю». И закрыл за ним.'}},
 
   {id:'nastya_c14c_anatomy', hero:'nastya', all:['den_out','route_kostya'], none:['shram_knows'], w:48, who:'Вечер, карточки', av:'📚', bg:'#e0f5f0',
-   lines:[['','Костя восстанавливается в колледж. Заочно. Экзамен по анатомии через месяц. Карточки — по всему столу.'],
+   lines:[['','Костя снова учится. Заочно. Экзамен по анатомии через месяц. Карточки — по всему столу.'],
           ['Костя','Плечевая кость. Лучевая. Локтевая. Эту я всегда путаю. Спроси меня. Пожалуйста.'],
           ['','Ты держишь её на руках и карточки в другой руке. Она тянется к ним. Хочет съесть «бедренную».']],
    l:{mood:'happy', t:'Гонять его до полуночи', fx:{n:-5}, set:['kostya_study'], res:'До полуночи. Он запомнил всё. Даже «ключицу» — с третьего раза. На экзамене получил «пять». Пришёл домой и положил зачётку тебе на колени. «Это — твоя пятёрка. Наполовину».'},
@@ -8229,7 +8307,7 @@ const STORY = [
           ['Костя','Вызов был. Девочка. Пятнадцать. Тоже с ребёнком. Одна, совсем. Никого. Я ехал и думал про тебя.'],
           ['Костя','Что тебе повезло. Что у тебя мама. Лиза. Что у тебя… ну.']],
    l:{mood:'love', t:'«Что у меня ты»', fx:{n:-10}, set:['kostya_close'], res:'Он не ответил. Затушил сигарету. Повернулся к тебе. Вы стояли близко. Очень. Ты слышала, как он дышит. Потом в комнате заплакала она. Вы оба выдохнули. И засмеялись.'},
-   r:{mood:'happy', t:'Взять у него сигарету и выкинуть', fx:{n:-5}, res:'Ты выкинула сигарету с балкона. Он посмотрел на тебя удивлённо. «Ты же бросил. Вот и бросил». Он улыбнулся. «Ты — как моя мама». — «Твоя мама меня ненавидит». — «Поэтому и как».'}},
+   r:{mood:'happy', t:'Взять у него сигарету и выкинуть', fx:{n:-5}, res:'Ты выкинула сигарету с балкона. Он посмотрел на тебя удивлённо. «Ты же бросил. Вот и бросил». Он улыбнулся. «Ты — как моя мама». — «Твоя мама на меня сердится». — «Поэтому и как».'}},
 
   {id:'nastya_c14c_lisa', hero:'nastya', all:['den_out','route_kostya'], none:['shram_knows','lisa_lost'], w:48, who:'Лиза', av:'💅', bg:'#ffe6f2',
    lines:[['{F}','Так. Сядь. Он живёт у вас. Он отдаёт вам деньги. Он купает её каждый вечер и поёт.'],
@@ -8239,30 +8317,30 @@ const STORY = [
    r:{mood:'happy', t:'Покраснеть и молчать', fx:{n:-5}, res:'Лиза завизжала так, что малышка проснулась. «Я ЗНАЛА!» — «Ничего ты не знала, ничего не было!» — «Будет!» Ты не стала спорить.'}},
 
   /* ---- ГЛАВА 14 · Г · правда для всех ---- */
-  {id:'nastya_c14g_mom', hero:'nastya', if:'shram_knows', w:45, who:'Кухня, вечер', av:'👩', bg:'#efe6d6',
+  {id:'nastya_c14g_mom', hero:'nastya', if:'shram_knows', none:['mom_knows_g'], w:45, who:'Кухня, вечер', av:'👩', bg:'#efe6d6',
    lines:[['{P1}','(держит бумагу из шкатулки, или просто смотрит на тебя) Я всё знаю. Давно. Я хочу, чтобы ты сказала сама. Вслух. Один раз.','mom_knows_g'],
-          ['{P1}','Насть. Что за суд? Что за экспертиза? Мне Лиза… мне соседка сказала. Скажи мне сама.','!mom_knows_g'],
+          ['{P1}','Насть. Письма, суд, экспертиза. Я ни о чём не спрашивала. Ждала. Теперь скажи мне сама. Про то лето.','!mom_knows_g'],
           ['Ты','(вслух. Один раз. Самое страшное слово — «озеро»)']],
    l:{mood:'crying', t:'Рассказать всё', fx:{p:5,n:-10}, set:['mom_knows_g'], res:'Ты рассказала. Всё. Про озеро, про машину, про утро. Мама слушала, не перебивая. Потом встала, подошла и прижала тебя к себе. Сильно. «Это не ты. Слышишь? Это не ты виновата». Ты впервые за год заплакала так, как плачут дети.'},
    r:{mood:'lost', t:'«Мам, не сейчас»', fx:{p:-5,n:10}, res:'«Хорошо. Не сейчас. Но я тут». Она ушла. Ты слышала, как она плачет на балконе. Тихо. Через неделю ты рассказала. Ночью, шёпотом, в темноте. Так было легче.', set:['mom_knows_g']}},
 
-  {id:'nastya_c14g_luba', hero:'nastya', if:'shram_knows', none:['den_out'], w:46, who:'Тётя Люба', av:'👩‍🦳', bg:'#efe6d6',
+  {id:'nastya_c14g_luba', hero:'nastya', if:'shram_knows', all:['den_still'], none:['den_out'], w:46, who:'Тётя Люба', av:'👩‍🦳', bg:'#efe6d6',
    lines:[['','Тётя Люба. Мама Дэна. Она знает. Город маленький — все знают.'],
-          ['Свекровь','(стоит на пороге, не проходит) Денис сказал — его. Сказал — неважно чья. Он мне сын. Я его слушаю.'],
+          ['Свекровь','(стоит на пороге, не проходит) Денис написал из колонии: «Моя. И неважно, чья». Он мне сын. Я его слушаю.'],
           ['Свекровь','Но ты мне скажи. Глаза в глаза. Ты его любишь? Или тебе просто нужен был отец для неё?']],
    l:{mood:'determined', t:'«Люблю. Без него бы не выжила»', fx:{g:5,p:5}, res:'Тётя Люба смотрела долго. Потом кивнула. «Ладно». Прошла. Взяла малышку. Долго разглядывала. «Не наша. А глаза — как у Дениса. Смотрит так же. Исподлобья». И больше никогда не возвращалась к этому разговору.'},
-   r:{mood:'thoughtful', t:'«Я не знаю»', fx:{g:-5,n:5}, res:'«Честно, — сказала тётя Люба. — Хоть честно». Ушла. Через неделю прислала через Дениса банку малинового варенья. Без записки. Ты решила, что это — перемирие.'}},
+   r:{mood:'thoughtful', t:'«Я не знаю»', fx:{g:-5,n:5}, res:'«Честно, — сказала тётя Люба. — Хоть честно». Ушла. Через неделю прислала банку малинового варенья. Без записки. Ты решила, что это — перемирие.'}},
 
   {id:'nastya_c14g_shram_mom', hero:'nastya', if:'shram_knows', w:46, who:'Женщина у подъезда', av:'👵', bg:'#e6e6ee',
-   lines:[['','У подъезда — пожилая женщина. Платок, старое пальто. Ты узнаёшь её не сразу. Мать Шрама.'],
-          ['Мать Шрама','Я не от него. Я сама. Он не знает, что я здесь. Я… можно посмотреть? Одну минуту. Издалека.'],
+   lines:[['','У подъезда — мать Шрама. Платок, старое пальто. Она пришла не звонить в дверь — ждать.'],
+          ['Мать Шрама','Я не от него. Он просил, чтоб я тебя уговорила. Я не буду. Я… можно посмотреть? Одну минуту. Издалека.'],
           ['Мать Шрама','Я его упустила. Он в двенадцать уже… Я не хочу, чтобы она тоже. Чтоб он её… Ты только её береги. От него. И от меня тоже, если надо.']],
    l:{mood:'thoughtful', t:'Открыть конверт коляски', fx:{n:5}, set:['shram_mom_ally'], res:'Она смотрела минуту. Ровно. Как обещала. Потом перекрестила коляску и пошла. Обернулась у угла: «Если надо будет — свидетелем. В суде. Против него. Я скажу». И ушла.'},
    r:{mood:'worried', t:'«Простите. Нет»', fx:{n:10}, res:'Она кивнула. Сразу. Как будто ждала. «Правильно. Я бы тоже не дала». Ушла, не оборачиваясь. Ты стояла у подъезда и тряслась. Не от страха. От жалости.'}},
 
   {id:'nastya_c14g_lawyer', hero:'nastya', if:'shram_knows', w:47, who:'Юридическая консультация', av:'⚖️', bg:'#e6eef5',
    lines:[['Адвокат','Бесплатная консультация — тридцать минут. Слушаю.'],
-          ['Адвокат','Так. Биологический отец — он. Записан — нет. Или записан другой.','!den_out'],
+          ['Адвокат','Так. Биологический отец — он. {?father_registered:Записан — другой. Это в вашу пользу.|Записан — никто. Прочерк.}','!den_out'],
           ['Адвокат','Он может подать иск об установлении отцовства. Даже из СИЗО. Но суд смотрит на интересы ребёнка. А не на его кровь.','shram_jailed'],
           ['Адвокат','Он может подать иск. Но у вас есть козырь — ваше заявление о той ночи. Если оно есть.','!shram_jailed']],
    l:{mood:'determined', t:'«Что мне нужно собрать?»', fx:{n:-5,b:5}, set:['g_lawyer'], res:'Список на две страницы. Характеристики, справки, свидетели. Она дала его бесплатно — хотя тридцать минут давно кончились. В конце сказала: «Вы не первая. Вы не последняя. Но вы — справитесь».'},
@@ -8275,7 +8353,7 @@ const STORY = [
    l:{mood:'relief', t:'Сменить номер', fx:{n:-5,m:-5}, res:'Новая симка — 300 рублей. Новый номер знают пятеро. Ты спала первую ночь за неделю. Целых четыре часа.'},
    r:{mood:'determined', t:'Записать время и номер', fx:{n:5,b:5}, set:['g_calls_log'], res:'Тетрадка. «03:04 — скрытый номер, молчание, 40 сек». Через неделю — шесть строчек. Адвокат сказала: «Отлично. Это — в дело». Тетрадка перестала быть страхом. Стала оружием.'}},
 
-  {id:'nastya_c14g_den_papers', hero:'nastya', if:'shram_knows', none:['den_out','prison'], w:48, who:'ЗАГС', av:'📝', bg:'#e6eef5',
+  {id:'nastya_c14g_den_papers', hero:'nastya', if:'shram_knows', none:['den_out','prison','father_registered'], w:48, who:'ЗАГС', av:'📝', bg:'#e6eef5',
    lines:[['{g}','(держит ручку) Если я сейчас подпишу — я отец. По бумагам. Он может хоть сто экспертиз сделать — тут написано «Ковалёв».'],
           ['{g}','Насть. Я не из-за него. Я из-за неё. Ну и из-за него немного. Чтоб знал.'],
           ['Секретарь','Совместное заявление. Подписи обоих родителей. Здесь и здесь.']],
@@ -8284,7 +8362,7 @@ const STORY = [
 
   {id:'nastya_c14g_alena', hero:'nastya', if:'shram_knows', w:48, who:'Алёна', av:'🦊', bg:'#e6e0ff',
    lines:[['Алёна','Я буду свидетелем. Я видела, как он тебя в машину сажал. Я видела, какая ты была. Я скажу.'],
-          ['Алёна','Он мне брат. Двоюродный, но брат. Мне всё равно. Я видела.','!alena_testify'],
+          ['Алёна','Он мне брат. Родной. Мне всё равно. Я видела.','!alena_testify'],
           ['Ты','(Алёна. Которая шантажировала. Которая теперь — на твоей стороне)']],
    l:{mood:'thoughtful', t:'«Спасибо. Мне страшно за тебя»', fx:{n:-5}, set:['alena_testify'], res:'«Мне тоже страшно, — сказала Алёна. — Но мне надоело бояться его. Всю жизнь — боимся». Она ушла. Ты впервые подумала, что она — тоже жертва. Только раньше.'},
    r:{mood:'worried', t:'«Не надо. Он тебя убьёт»', fx:{n:5}, res:'«Не убьёт, — сказала Алёна. — Он трус. Он только с теми, кто слабее». Она всё равно пошла к адвокату. Сама. На следующий день.', set:['alena_testify']}},
@@ -8305,7 +8383,7 @@ const STORY = [
    r:{mood:'tired', t:'«Бери. Я справлюсь днём»', fx:{g:5,m:10,n:10}, set:['den_nights'], res:'Он брал. Пять ночей в неделю. Приходил в семь утра — серый, в муке. Целовал вас обеих. Падал. Ты видела его спящим чаще, чем бодрым.'}},
 
   {id:'nastya_c14r_polis', hero:'nastya', if:'run', w:46, who:'Поликлиника', av:'🏥', bg:'#e0f0ff',
-   lines:[['Врач','Прописка? Нет? Полис — Самарская область? Девушка, я её не возьму. По закону — можете прикрепиться. Но участка нет.'],
+   lines:[['Врач','Прописка? Временная? Полис — Самарская область? Девушка, я её не возьму. По закону — можете прикрепиться. Но участка нет.'],
           ['','Она кашляет третий день. Ты стоишь с ней в коридоре чужой поликлиники в чужом городе.'],
           ['Ты','(в Сызрани мама бы позвонила кому надо. Здесь — некому)']],
    l:{mood:'relief', t:'Позвонить Валентине Сергеевне', fx:{n:-5}, res:'Валентина Сергеевна приехала через час. Посмотрела, послушала. «Не страшно. Сопли. Промывать». А потом позвонила кому-то. Через неделю вас прикрепили. «У меня тут ученица — завотделением», — сказала она скромно.'},
@@ -8313,9 +8391,9 @@ const STORY = [
 
   {id:'nastya_c14r_nina', hero:'nastya', all:['run','spb_own'], w:46, who:'Баба Нина', av:'👵', bg:'#efe6d6',
    lines:[['Баба Нина','Иди, деточка, поспи. Я с ней посижу. Я ж своих троих вырастила. Правда, в шестидесятых. Но дети — они и в Питере дети.'],
-          ['','Баба Нина. Восемьдесят два года. Блокаду помнит. Тебя знает два месяца. Любит как родную.'],
+          ['','Баба Нина. Восемьдесят два года. Блокаду помнит. Тебя знает меньше года. Любит как родную.'],
           ['Ты','(ей восемьдесят два. А если что-то случится?)']],
-   l:{mood:'relief', t:'Оставить и поспать', fx:{n:-15}, res:'Ты проснулась через три часа. Баба Нина сидела в кресле с малышкой на руках и пела «В лесу родилась ёлочка». В октябре. Обе выглядели довольными.'},
+   l:{mood:'relief', t:'Оставить и поспать', fx:{n:-15}, res:'Ты проснулась через три часа. Баба Нина сидела в кресле с малышкой на руках и пела «В лесу родилась ёлочка». В сентябре. Обе выглядели довольными.'},
    r:{mood:'thoughtful', t:'Посидеть вместе', fx:{n:-10}, res:'Вы сидели втроём. Баба Нина рассказывала про свою маму, про хлеб по карточкам, про то, как в сорок втором её мама родила брата. «И выжили. Все выжили. И вы выживете». Ты держала дочку и слушала.'}},
 
   {id:'nastya_c14r_marina', hero:'nastya', if:'run', w:47, who:'Пекарня, утро', av:'🥐', bg:'#fff3d6',
@@ -8326,14 +8404,14 @@ const STORY = [
    r:{mood:'worried', t:'«Спасибо. Он любит с сыром»', fx:{g:-5,n:5}, set:['marina_met'], res:'Марина засмеялась: «С сыром? Он мне говорил — с шоколадом». Дэн вышел из подсобки, весь в муке, увидел вас двоих и почему-то замер.'}},
 
   {id:'nastya_c14r_neva', hero:'nastya', if:'run', w:47, who:'Набережная', av:'🌊', bg:'#e0e6ff',
-   lines:[['','Набережная. Октябрь. Ветер с Невы — до костей. Коляска, плед, шапка с ушками.'],
+   lines:[['','Набережная. Сентябрь. Ветер с Невы — до костей. Коляска, плед, шапка с ушками.'],
           ['','Мимо идут туристы, студенты, парочки. Никто на тебя не смотрит. Никто не знает. В Сызрани знали все.'],
           ['Ты','(здесь я — просто мама с коляской. Не «залетевшая». Не «та самая». Просто мама)']],
    l:{mood:'calm', t:'Сесть на гранит и смотреть на воду', fx:{n:-10}, res:'Ты сидела, пока не замёрзли пальцы. Она спала. Чайки кричали. Ты впервые подумала, что Питер — это может быть не побег. А место. Твоё.'},
    r:{mood:'with_baby', t:'Сфотографировать её на фоне Невы', fx:{n:-5}, res:'Фото вышло смешное: шапка с ушками, сердитое лицо, за спиной — Петропавловка. Ты подписала: «Наш первый Питер». Отправила маме. Мама поставила сердечко через секунду. Как будто ждала.'}},
 
   {id:'nastya_c14r_mom_call', hero:'nastya', all:['run','mom_contact'], w:48, who:'Видеозвонок', av:'📱', bg:'#e6e6ee',
-   lines:[['{P1}','(на экране, в больничной форме) Покажи. Покажи её. Ой. Ой, выросла. Щёки! У неё щёки!'],
+   lines:[['{P1}','(на экране, ещё в рабочем фартуке) Покажи. Покажи её. Ой. Ой, выросла. Щёки! У неё щёки!'],
           ['{P1}','Насть. Возвращайтесь. Я серьёзно. Комната твоя пустая. Игорь… Игорь даже кроватку собрал. Сам.'],
           ['Ты','(вернуться. Туда, где все знают)']],
    l:{mood:'thoughtful', t:'«Мам, мы подумаем»', fx:{p:5,n:-5}, set:['homesick'], res:'«Подумайте». Мама улыбнулась. Но ты видела — у неё дрожат губы. Ночью ты рассказала Дэну. Он долго молчал. Потом сказал: «Я подумаю». Он не хотел. Ты знала.'},
@@ -8371,7 +8449,7 @@ const STORY = [
 
   {id:'nastya_c14b_cliff', hero:'nastya', all:['den_out','route_alone'], none:['shram_knows'], w:49, who:'Звонок, 14:20', av:'🚑', bg:'#ffd6d6',
    lines:[['','Звонок. Незнакомый номер. Женский голос, торопливо.'],
-          ['','«Вы дочь Ирины? Я с её работы. Она упала. Прямо в коридоре. Скорая забрала. Говорят — сердце»'],
+          ['','«Вы дочь Татьяны? Я с её работы. Она упала. Прямо в коридоре. Скорая забрала. Говорят — сердце»'],
           ['','Малышка спит. Игоря нет. Ты одна. С телефоном в руке и тишиной в квартире.']],
    l:{t:'Схватить её и ехать', fx:{n:20,p:5}},
    r:{t:'Звонить Игорю', fx:{n:20}}},
@@ -8438,7 +8516,7 @@ const STORY = [
 
   {id:'nastya_c15r_open', hero:'nastya', if:'run', chap:'Глава 15 · Где ты был', tag:'ГЛАВА 15 · ПИТЕР', w:50, who:'12:10', av:'🚪', bg:'#2a2340',
    lines:[['','Полдень. Дверь. Он. Серый, небритый, без шапки.'],
-          ['{g}','Менты в метро. Проверка документов. Прописки нет — в отдел. Четыре часа на лавке. Телефон отобрали. Насть, я не мог позвонить.'],
+          ['{g}','Менты в метро. Проверка документов. Временная прописка неделю как кончилась — в отдел. Четыре часа на лавке. Телефон отобрали. Насть, я не мог позвонить.'],
           ['','Он кладёт на стол протокол. Настоящий. С печатью. Ты читаешь — время, отделение. Всё сходится.'],
           ['','А от шарфа — помада. Красная. Чуть-чуть. На краю.','marina_met']],
    l:{mood:'love', t:'Обнять его', fx:{g:5,n:-5}, res:'Ты обняла. Он выдохнул так, будто держал воздух четыре часа. «Я думал, ты решишь, что я ушёл». — «Я так и решила». — «Я не уйду. Слышишь?» Ты слышала.'},
@@ -8502,11 +8580,11 @@ const STORY = [
    r:{mood:'happy', t:'Оставить его одного', fx:{p:5}, res:'Ты ушла на кухню. Слышала, как он с ней разговаривает. «Ну и кто тут главный? Ты? Ну ладно, ты». Кроватка больше не скрипела. Никогда.'}},
 
   {id:'nastya_c15_mom_talk', hero:'nastya', none:['run'], w:55, who:'Мама, кухня', av:'👩', bg:'#efe6d6',
-   lines:[['{P1}','Я в твоём возрасте… Нет. Не так. Я в двадцать три тебя родила. И мне было так же страшно. Только я не говорила.'],
-          ['{P1}','Твой отец ушёл, когда тебе был год. Я тоже ночами сидела на кухне. И тоже думала, что не справлюсь.'],
-          ['Ты','(мама никогда об этом не говорила. Никогда)']],
+   lines:[['{P1}','Я в твоём возрасте… Нет. Не так. Я в двадцать два тебя родила. И мне было так же страшно. Только я не говорила.'],
+          ['{P1}','Твой отец ушёл, когда ты ещё в животе пиналась. Я тоже ночами сидела на кухне. И тоже думала, что не справлюсь.'],
+          ['Ты','(она говорила об этом раз или два. И никогда — так)']],
    l:{mood:'thoughtful', t:'«Как ты справилась?»', fx:{p:5,n:-10}, res:'«Не знаю, — сказала мама. — Просто каждое утро вставала. И ты вставала тоже. Маленькая. Тянула ко мне руки. И я вставала». Вы сидели до полуночи. Ты узнала про маму больше, чем за шестнадцать лет.'},
-   r:{mood:'love', t:'Просто обнять её', fx:{p:5,n:-5}, res:'Вы обнимались на маленькой кухне. Мама пахла больницей и твоим детством. Ты подумала, что когда-нибудь твоя дочь будет так же обнимать тебя. И, может, поймёт.'}},
+   r:{mood:'love', t:'Просто обнять её', fx:{p:5,n:-5}, res:'Вы обнимались на маленькой кухне. Мама пахла мылом, хлебом и твоим детством. Ты подумала, что когда-нибудь твоя дочь будет так же обнимать тебя. И, может, поймёт.'}},
 
   /* ---- ГЛАВА 15 · А · ссоры ---- */
   {id:'nastya_c15_hands', hero:'nastya', w:51, who:'Утро', av:'✋', bg:'#fff0f6',
@@ -8554,9 +8632,9 @@ const STORY = [
 
   {id:'nastya_c15a_nika_story', hero:'nastya', none:['den_out','run','shram_knows','prison'], w:52, who:'Сторис', av:'💋', bg:'#2a2340',
    lines:[['','Сторис Ники. Ночное кафе. Кальян. Подпись: «Некоторые возвращаются туда, где их ждут 💋».'],
-          ['','На заднем плане — рука на столе. Мужская. С татуировкой на запястье. Буква «Д».'],
-          ['Ты','(у Дэна — такая же. Он сделал её в пятнадцать. «Денис». Глупо, сказал он тогда)']],
-   l:{mood:'angry', t:'Показать ему', fx:{g:-10,n:10}, set:['nika_confront'], res:'Он посмотрел. Побелел. «Это… это не та ночь. Это старое. Это год назад!» Сторис была вчерашняя. Ты молча ткнула в дату. Он ушёл на балкон.'},
+          ['','На заднем плане — рука на столе. Мужская. С татуировкой на запястье. Дата и буква.'],
+          ['Ты','(дата её рождения. Он набил её в июле, под роддомом. «Чтоб всегда помнил»)']],
+   l:{mood:'angry', t:'Показать ему', fx:{g:-10,n:10}, set:['nika_confront'], res:'Он посмотрел. Побелел. «Это… это не та ночь. Это старое. Это год назад!» Ты молча ткнула в татуировку. Ей не было и полугода. Он ушёл на балкон.'},
    r:{mood:'lost', t:'Сделать скриншот и молчать', fx:{n:10}, set:['nika_evidence'], res:'Скриншот. В папку. Туда же — запах ванили, пароль, ночь в травме. Папка росла. Ты не знала, зачем собираешь. Знала только, что однажды откроешь.'}},
 
   {id:'nastya_c15a_luba', hero:'nastya', none:['den_out','run','shram_knows','prison'], w:53, who:'Тётя Люба', av:'👩‍🦳', bg:'#efe6d6',
@@ -8570,7 +8648,7 @@ const STORY = [
    lines:[['','Ты приходишь с прогулки. На столе — свечка. Пельмени, слегка разваренные. Салат из огурцов, порезанных толсто.'],
           ['{g}','Я сам. Ну, пельмени — магазинные. Но варил сам. Насть. Я… давай как раньше. Помнишь крышу?'],
           ['','Она спит в коляске. Свечка капает воском на клеёнку.']],
-   l:{mood:'thoughtful', t:'Сесть и есть', fx:{g:10,n:-10}, res:'Пельмени были ужасные. Ты съела всё. Он смотрел на тебя, как на крыше, — тогда, весной. На минуту стало как раньше. Только на минуту.'},
+   l:{mood:'thoughtful', t:'Сесть и есть', fx:{g:10,n:-10}, res:'Пельмени были ужасные. Ты съела всё. Он смотрел на тебя, как на крыше, — тогда, летом. На минуту стало как раньше. Только на минуту.'},
    r:{mood:'angry', t:'«Пельмени не отменят Нику»', fx:{g:-5,n:5}, res:'Он задул свечку. «Понял». Пельмени остыли. Вы ели их молча, холодными. Это было честнее, чем свечка.'}},
 
   {id:'nastya_c15a_tokha', hero:'nastya', none:['den_out','run','shram_knows','prison'], w:55, who:'Тоха у подъезда', av:'🧢', bg:'#e6e6ee',
@@ -8603,7 +8681,7 @@ const STORY = [
    r:{mood:'determined', t:'«Надо было сказать — дождётся»', fx:{g:5,n:-5}, res:'«Сама скажи, — ответила тётя Люба. — Мне он не поверит. Тебе — поверит». Ты написала. Одно слово: «Дождусь». Он ответил: «Знаю». Наглый. Твой.'}},
 
   {id:'nastya_c15j_vera', hero:'nastya', if:'prison', none:['den_out','shram_knows'], w:53, who:'Вера в гостях', av:'🧶', bg:'#fff0f6',
-   lines:[['','Вера. Соседка по палате на сохранении. С сыном на руках. Ему — три месяца.'],
+   lines:[['','Вера. Вы познакомились в очереди к педиатру: две коляски, один стул. У неё сын. Ему — три месяца.'],
           ['Вера','Мой тоже… ну, не сидит. Но как будто сидит. В Сургуте, на вахте. Звонит раз в неделю. Я его забыла, как выглядит.'],
           ['Вера','Мы с тобой — соломенные вдовы. Давай хоть друг у друга будем.']],
    l:{mood:'happy', t:'«Давай»', fx:{n:-10}, set:['vera_friend'], res:'Вы стали гулять вдвоём. Две коляски, два термоса, двое детей, ноль мужей рядом. Вера смешила тебя до слёз. Ты её — тоже. Время до УДО, до вахты, до чего угодно — шло быстрее.'},
@@ -8618,7 +8696,7 @@ const STORY = [
    r:{mood:'relief', t:'Написать: «Не звони неделю»', fx:{g:-10,n:5}, set:['jail_fight'], res:'Он не звонил. Неделю. Две. Ты начала бояться, что он больше не позвонит. На третьей неделе позвонил. «Ты сказала неделю. Я дал тебе три. Хватит?» Хватило.'}},
 
   {id:'nastya_c15j_udo', hero:'nastya', if:'prison', none:['den_out','shram_knows'], w:55, who:'Адвокат', av:'⚖️', bg:'#e6eef5',
-   lines:[['Адвокат','УДО — весной. Если без нарушений. Драка в санчасти — его спровоцировали, это зафиксировано. Нужна характеристика с места жительства. И от семьи.','took_blame'],
+   lines:[['Адвокат','УДО — весной. Если без нарушений. Драка — его спровоцировали, это зафиксировано. Нужна характеристика с места жительства. И от семьи.','took_blame'],
           ['Адвокат','Срок — есть срок. Но поведение хорошее — можно просить перевод в колонию-поселение. Ближе. И с правом на длительные свидания.','!took_blame'],
           ['Адвокат','От вас нужно письмо. Что вы его ждёте. Что ребёнку нужен отец.']],
    l:{mood:'determined', t:'Написать письмо', fx:{g:10,n:-5}, set:['udo_letter'], res:'Ты писала три вечера. Переписывала пять раз. В конце — фото: она в шапке-медведе. Адвокат прочитала и сказала: «Если это не поможет — ничего не поможет».'},
@@ -8633,7 +8711,7 @@ const STORY = [
 
   /* ---- ГЛАВА 15 · Б · одна с дочкой и домом ---- */
   {id:'nastya_c15b_first_night', hero:'nastya', all:['den_out','route_alone'], none:['shram_knows'], w:50, who:'Первая ночь одна', av:'🌙', bg:'#2a2340',
-   lines:[['','Первая ночь, когда никого. Мама в больнице. Игоря нет — уехал к брату в Тольятти.','!igor_peace'],
+   lines:[['','Первая ночь, когда никого. Мама в больнице. Игорь в рейсе на Самару — вернётся утром.','!igor_peace'],
           ['','Первая ночь, когда никого. Мама в больнице. Игорь на ночной — пообещал прийти утром.','igor_peace'],
           ['','Квартира скрипит. Холодильник гудит. Она спит. Ты — нет. Ты слушаешь каждый звук.'],
           ['Ты','(а если я усну и не услышу? А если что-то случится? А если я упаду?)']],
@@ -8656,13 +8734,13 @@ const STORY = [
 
   {id:'nastya_c15b_igor', hero:'nastya', all:['den_out','route_alone'], none:['shram_knows'], w:52, who:'Игорь', av:'🧔', bg:'#efe6d6',
    lines:[['{P2}','(с пакетами) Тут курица, гречка, молоко. Я не знаю, что ты ешь. Взял всё.','igor_peace'],
-          ['{P2}','(в дверях, с сумкой) Я от брата. Мать твоя позвонила. Сказала — ты одна. Ну я и… Можно войти? Это вроде как и мой дом.','!igor_peace'],
-          ['Ты','(Игорь. С которым была холодная война. С пакетами)']],
+          ['{P2}','(в дверях, с пакетами) Я с рейсов снялся. До конца недели. Мать велела тебя кормить. Я не знаю, что ты ешь. Взял всё.','!igor_peace'],
+          ['Ты','(Игорь. Который три года назад не знал, о чём с тобой говорить. С пакетами)']],
    l:{mood:'relief', t:'«Проходи. Чай будешь?»', fx:{p:5,n:-10}, set:['igor_peace'], res:'Он пил чай. Неловко. Потом сказал: «Давай я с ней посижу, ты поспи». Ты поспала. Четыре часа. Проснулась — он варил гречку и рассказывал ей про двигатели.'},
-   r:{mood:'thoughtful', t:'Взять пакеты и закрыть дверь', fx:{n:5}, res:'«Спасибо». Ты закрыла. Он постоял за дверью. Потом ушёл. Но пакеты появлялись у двери каждый день. До маминой выписки. Без звонка.'}},
+   r:{mood:'thoughtful', t:'«Я сама, Игорь. Отдохни»', fx:{n:5}, res:'Он кивнул и ушёл к себе. Но каждое утро на плите стояла кастрюля гречки. До маминой выписки. Немного подгоревшей. Без единого слова.'}},
 
   {id:'nastya_c15b_luba', hero:'nastya', all:['den_out','route_alone','luba_close'], none:['shram_knows'], w:52, who:'Тётя Люба', av:'👩‍🦳', bg:'#efe6d6',
-   lines:[['Свекровь','Ирина в больнице? Почему не позвонила? Собирайся. То есть нет. Я сама приду. Ночевать буду.'],
+   lines:[['Свекровь','Таня в больнице? Почему не позвонила? Собирайся. То есть нет. Я сама приду. Ночевать буду.'],
           ['','Тётя Люба приходит с ночнушкой и кастрюлей. Спит на диване. Встаёт к малышке раньше тебя.'],
           ['Свекровь','(утром, шёпотом) Он спрашивал про неё. Денис. Я ему сказала: «Сам иди и смотри. Не через меня»']],
    l:{mood:'thoughtful', t:'«Пусть приходит»', fx:{n:5}, set:['den_maybe'], res:'Тётя Люба кивнула. «Передам». Ты пожалела через минуту. Потом — нет. Потом снова да. Тётя Люба смотрела на тебя и улыбалась. Она знала, что так и будет.'},
@@ -8685,13 +8763,13 @@ const STORY = [
   {id:'nastya_c15b_pipe', hero:'nastya', all:['den_out','route_alone'], none:['shram_knows'], w:54, who:'Ванная, 23:00', av:'💧', bg:'#e0f0ff',
    lines:[['','Шум в ванной. Ты открываешь — вода. Хлещет из-под раковины. Пол уже мокрый.'],
           ['','Она в кроватке. Вода течёт в коридор. Снизу уже стучат.'],
-          ['Ты','(кран. Где кран? Мама знает. Мамы нет)']],
+          ['Ты','(кран. Где кран? Мама знает. Игорь знает. Мама в больнице, Игорь в рейсе)']],
    l:{mood:'happy', t:'Найти кран самой', fx:{b:5,n:10}, set:['fixed_faucet'], res:'Ты нашла. Под ванной, за тазами. Ржавый. Крутила двумя руками, со слезами. Перекрыла. Сидела на мокром полу и смеялась. Сантехник пришёл утром и сказал: «Молодец, хозяйка». Хозяйка. Ты.'},
    r:{mood:'relief', t:'Бежать к соседям', fx:{n:5}, res:'Сосед снизу — злой, в трусах — пришёл, перекрыл, поругался. Потом посмотрел на тебя, на кроватку и сказал: «Мать в больнице? Ну ладно. Завтра трубу поменяю». Поменял. Денег не взял.'}},
 
   /* ---- ГЛАВА 15 · В · суд ---- */
   {id:'nastya_c15c_lawyer', hero:'nastya', all:['den_out','route_kostya'], none:['shram_knows'], w:51, who:'Адвокат', av:'⚖️', bg:'#e6eef5',
-   lines:[['Адвокат','Порядок общения суд определит в любом случае. Он отец, он записан. Это его право. Вопрос — какой порядок.'],
+   lines:[['Адвокат','Порядок общения суд определит в любом случае. Он отец{?father_registered:, он записан|, и это легко доказать}. Это его право. Вопрос — какой порядок.'],
           ['Адвокат','«Посторонний мужчина» — это давление. Суду важно: кто он, работает ли, судим ли. Фельдшер? Не судим? Это вам плюс, а не минус.'],
           ['Костя','(тихо) Я принесу характеристику. С подстанции. И справку о несудимости. Сегодня.']],
    l:{mood:'relief', t:'«Спасибо, Костя»', fx:{n:-5,b:5}, res:'Он принёс всё к вечеру. И ещё — письмо от главврача подстанции. «Ответственный, надёжный, спокойный». Адвокат прочитала и сказала: «С таким “посторонним” я бы и сама жила».'},
@@ -8701,7 +8779,7 @@ const STORY = [
    lines:[['Мама Кости','Я слышала про суд. Костя рассказал. У меня одноклассница — судья в отставке. Я ей позвонила.'],
           ['Мама Кости','Она сказала — главное, чтобы ребёнку было хорошо. И чтобы опека видела. Опека у вас была? Хорошо отозвались?'],
           ['Ты','(мама Кости. Которая ставила ему ультиматум. Помогает)']],
-   l:{mood:'thoughtful', t:'«Почему вы помогаете?»', fx:{n:-10}, set:['kostya_mom_soft'], res:'Она помолчала. «Потому что он счастлив. Я его таким не видела с двенадцати лет. С тех пор, как отец ушёл». Встала. «Не говори ему, что я сказала». Ушла. Ты рассказала Косте в тот же вечер. Он долго смотрел в окно.'},
+   l:{mood:'thoughtful', t:'«Почему вы помогаете?»', fx:{n:-10}, set:['kostya_mom_soft'], res:'Она помолчала. «Потому что он счастлив. Я его таким не видела с восьми лет. С тех пор, как отец ушёл». Встала. «Не говори ему, что я сказала». Ушла. Ты рассказала Косте в тот же вечер. Он долго смотрел в окно.'},
    r:{mood:'relief', t:'«Спасибо»', fx:{n:-5}, set:['kostya_mom_soft'], res:'Она кивнула сухо. Но у двери обернулась: «И суп я принесу. На суд. Чтобы вы поели перед». Принесла. В термосе. С запиской: «Не нервничай».'}},
 
   {id:'nastya_c15c_luba', hero:'nastya', all:['den_out','route_kostya'], none:['shram_knows'], w:52, who:'Тётя Люба', av:'👩‍🦳', bg:'#efe6d6',
@@ -8728,7 +8806,7 @@ const STORY = [
   {id:'nastya_c15c_kostya_testify', hero:'nastya', all:['den_out','route_kostya'], none:['shram_knows'], w:55, who:'Свидетель', av:'🚑', bg:'#e0f5f0',
    lines:[['Судья','Свидетель, вы проживаете с ответчицей? В каком качестве?'],
           ['Костя','(встаёт. Спокойно) Я сосед. Друг. Фельдшер. Я помогаю. Отца я не заменяю. И не собираюсь.'],
-          ['Костя','(смотрит на Дэна) У неё есть отец. Он хороший. Он просто испугался. Я бы тоже испугался в девятнадцать.']],
+          ['Костя','(смотрит на Дэна) У неё есть отец. Он хороший. Он просто испугался. Я бы тоже испугался в восемнадцать.']],
    l:{mood:'thoughtful', t:'Смотреть на Дэна', fx:{g:5,n:-5}, res:'Дэн смотрел на Костю. Долго. Потом опустил глаза. В перерыве, в коридоре, он подошёл к Косте и протянул руку. Костя пожал. Ни слова. Тётя Люба плакала у окна.'},
    r:{mood:'love', t:'Смотреть на Костю', fx:{n:-10}, set:['kostya_close'], res:'Ты смотрела на него, пока он говорил. Он не волновался. Совсем. Только в конце, когда сел, ты заметила — у него дрожали руки. Ты взяла одну. Под скамейкой. Он не отпустил.'}},
 
@@ -8795,7 +8873,7 @@ const STORY = [
    lines:[['','Звонок в дверь. Марина. С пакетом булок. Улыбка, помада.'],
           ['Марина','Денчик вчера забыл. Ну, булки. Я подумала — занесу. Мне по пути. Ой, это малышка? Можно подержать?'],
           ['Ты','(ей по пути. До вашего двора-колодца на Васильевском. Через весь город)']],
-   l:{mood:'worried', t:'«Спасибо. До свидания»', fx:{n:10}, res:'Ты закрыла дверь. Марина постояла. Ушла. Булки ты отдала бабе Нине. Вечером Дэн спросил: «Марина заходила?» Ты спросила: «А откуда ты знаешь?» Он не ответил.'},
+   l:{mood:'worried', t:'«Спасибо. До свидания»', fx:{n:10}, res:'Ты закрыла дверь. Марина постояла. Ушла. Булки ты отдала {?spb_own:бабе Нине|соседке}. Вечером Дэн спросил: «Марина заходила?» Ты спросила: «А откуда ты знаешь?» Он не ответил.'},
    r:{mood:'worried', t:'Пустить и дать подержать', fx:{n:5}, set:['marina_met'], res:'Марина держала её уверенно — у неё младшие братья. Болтала, смеялась, рассказывала про пекарню. Про Дениса. «Он у нас лучший. Все девчонки…» — и осеклась. Ты запомнила, где она осеклась.'}},
 
   {id:'nastya_c15r_homesick', hero:'nastya', if:'run', w:52, who:'Кухня, ночь', av:'🧳', bg:'#2a2340',
@@ -8809,12 +8887,12 @@ const STORY = [
    lines:[['','Московский вокзал. Перрон. Поезд из Самары. Мама выходит с двумя огромными сумками.'],
           ['{P1}','На три дня. Отпуск взяла. Где она? Давай сюда. Ты — спать. Я серьёзно. Три дня — спать.'],
           ['','В сумках — банки, пелёнки, тёплые вещи, Игорева посылка: «От деда». Внутри — погремушка, которую он сам выточил.']],
-   l:{mood:'tired', t:'Спать три дня', fx:{p:5,n:-20}, res:'Ты спала. Три дня. Почти. Мама варила, стирала, гуляла с ней по Неве. Дэн и мама впервые сидели на кухне вдвоём. Говорили два часа. Ты не знаешь о чём. Дэн потом сказал: «Твоя мама — страшная женщина». С уважением.'},
+   l:{mood:'tired', t:'Спать три дня', fx:{p:5,n:-20}, res:'Ты спала. Три дня. Почти. Мама варила, стирала, гуляла с ней по Неве. Дэн и мама сидели на кухне вдвоём и говорили два часа. Ты не знаешь о чём. Дэн потом сказал: «Твоя мама — страшная женщина». С уважением.'},
    r:{mood:'with_baby', t:'Гулять с мамой по Питеру', fx:{p:5,n:-10}, res:'Вы гуляли втроём. Эрмитаж — снаружи, Дворцовая, Невский. Мама шла медленно, держала коляску и говорила: «Красиво. Но холодно. Как ты тут?» — «Справляюсь». — «Вижу». Обе знали, что это не совсем правда.'}},
 
   {id:'nastya_c15r_grandpa', hero:'nastya', all:['run','grandpa_den'], w:54, who:'Дед и Денис', av:'👨', bg:'#e0e6ff',
    lines:[['','Ты в комнате с ней. Через стенку — кухня. Отец Дэна и Дэн. Голоса.'],
-          ['','Отец Дэна: «Я твою мать бросил, когда тебе два было. Из-за бабы. Думал — любовь. Через год она ушла. А я — один. Двадцать лет. Не повторяй»'],
+          ['','Отец Дэна: «Я между сроками от матери твоей ушёл. К другой. Думал — любовь. Через год остался один. А мать твоя всё равно передачи носила. Я ей до сих пор в глаза не смотрю. Не повторяй»'],
           ['{g}','(тихо) Я не ты. Я ничего не делал.']],
    l:{mood:'thoughtful', t:'Выйти на кухню', fx:{g:-5,n:5}, res:'Ты вышла. Они замолчали. Отец Дэна встал: «Я пойду». Ушёл. Дэн сидел, глядя в чашку. «Ты слышала?» — «Слышала». — «Я правда ничего не делал». Ты хотела верить. Почти верила.'},
    r:{mood:'lost', t:'Остаться в комнате', fx:{n:5}, res:'Ты осталась. Слышала, как ушёл отец Дэна. Как Дэн сидел на кухне до двух ночи. Потом пришёл, лёг рядом. Обнял со спины. Сказал в затылок: «Я не он». Ты не ответила. Не знала, что ответить.'}},
@@ -8824,7 +8902,7 @@ const STORY = [
           ['Ты','Пятнадцать дней тебя не будет. Совсем. И Марина там будет?','marina_met'],
           ['Ты','Пятнадцать дней тебя не будет. Совсем.','!marina_met']],
    l:{mood:'tired', t:'«Бери. Мы дождёмся»', fx:{g:5,m:10,n:10}, set:['den_nights'], res:'Он брал. Пятнадцать дней — по шестнадцать часов. Ты видела его спящим. Иногда — едящим. Один раз — плачущим, в ванной, от усталости. Ты не сказала, что видела.'},
-   r:{mood:'relief', t:'«Нет. Новый год — вместе»', fx:{g:-5,n:-5}, res:'Он взял половину. Новый год — дома. Вы втроём, мандарины, баба Нина с оливье. Денег не было. Было — вместе. Тебе этого хватило. Ему — ты не была уверена.'}},
+   r:{mood:'relief', t:'«Нет. Новый год — вместе»', fx:{g:-5,n:-5}, res:'Он взял половину. Новый год — дома. Вы втроём, мандарины, {?spb_own:баба Нина с оливье|Нурик с казаном плова}. Денег не было. Было — вместе. Тебе этого хватило. Ему — ты не была уверена.'}},
 
   {id:'nastya_c15r_valentina', hero:'nastya', all:['run','spb_midwife'], w:55, who:'Валентина Сергеевна', av:'👵', bg:'#fff0f6',
    lines:[['Акушерка','Взвесим. Шесть восемьсот! Богатырша. А ты? Ты сколько весишь? Сорок пять? Ты ешь вообще?'],
@@ -8834,11 +8912,11 @@ const STORY = [
    r:{mood:'thoughtful', t:'«Всё нормально»', fx:{n:5}, res:'«Врёшь, — сказала она, как всегда. — Но твоё дело». Оставила банку супа и записку: «Ешь. Это приказ».'}},
 
   {id:'nastya_c15r_walk', hero:'nastya', if:'run', w:56, who:'Ночь, набережная', av:'🌉', bg:'#2a2340',
-   lines:[['','Ты выходишь одна. Баба Нина с ней. Или соседка. Неважно. Тебе нужно выйти. Хоть на час.'],
-          ['','Мосты разводят. Огни на воде. Туристы фотографируют. Ты стоишь у гранита и плачешь. Никто не замечает. Питер.'],
+   lines:[['','Ты выходишь одна. С ней осталась {?spb_own:баба Нина|соседка}. Тебе нужно выйти. Хоть на час.'],
+          ['','Мосты светятся. Огни на чёрной воде. Туристы фотографируют. Ты стоишь у гранита и плачешь. Никто не замечает. Питер.'],
           ['Ты','(мне шестнадцать. Я в чужом городе. Я не знаю, любит ли он меня. И я не могу вернуться)']],
    l:{mood:'crying', t:'Позвонить маме', fx:{p:5,n:-10}, res:'Мама ответила в два ночи. Сонная. «Насть? Что? Что случилось?» — «Ничего. Просто хотела услышать». Мама молчала. Потом сказала: «Я тут. Всегда». Ты стояла у Невы и слушала, как мама дышит в трубку.'},
-   r:{mood:'lost', t:'Простоять до утра', fx:{n:5}, res:'Ты стояла, пока мосты не свели. В пять утра вернулась. Дэн спал. Ты легла рядом, не раздеваясь. Он нащупал твою руку во сне. Не проснулся. Ты не отняла.'}},
+   r:{mood:'lost', t:'Простоять до утра', fx:{n:5}, res:'Ты стояла, пока не погасли фонари. В пять утра вернулась. Дэн спал. Ты легла рядом, не раздеваясь. Он нащупал твою руку во сне. Не проснулся. Ты не отняла.'}},
 
   /* ================= ОБРЫВЫ ГЛАВЫ 15 ================= */
   {id:'nastya_c15a_cliff', hero:'nastya', none:['den_out','run','shram_knows','prison'], w:57, who:'Сообщение, 23:50', av:'📸', bg:'#2a2340',
@@ -8851,14 +8929,15 @@ const STORY = [
 
   {id:'nastya_c15j_cliff', hero:'nastya', if:'prison', none:['den_out','shram_knows'], w:57, who:'Сообщение', av:'📸', bg:'#2a2340',
    lines:[['','Сообщение от Ники. Фото.'],
-          ['','Комната краткосрочных свиданий. Стол. Он и она — по разные стороны. Её рука — на его руке.'],
+          ['','Комната свиданий. Стекло. Он и она — по разные стороны. Её ладонь на стекле. Напротив — его.'],
           ['Ника','Он меня сам вписал в список. Не тебя. Подумай, почему 😘']],
    l:{t:'Написать ему письмо', fx:{n:25,g:-10}},
    r:{t:'Удалить и заблокировать', fx:{n:20,g:-5}}},
 
   {id:'nastya_c15b_cliff', hero:'nastya', all:['den_out','route_alone'], none:['shram_knows'], w:57, who:'Детская площадка', av:'🛝', bg:'#e6eef5',
    lines:[['','Детская площадка. Мороз. Она в коляске, ты на лавке. Кто-то садится рядом. Близко.'],
-          ['{g}','(смотрит на коляску, не на тебя) Можно… можно я её сам покачаю? Одну минуту. Я не знаю, как. Научи.'],
+          ['{g}','(смотрит на коляску, не на тебя) Можно… можно я её сам покачаю? Одну минуту. Я не знаю, как. Научи.','!den_visits'],
+          ['{g}','(смотрит на коляску, не на тебя) Сегодня не суббота. Я знаю. Насть, мне субботы мало. Она за неделю меня забывает. Можно… чаще?','den_visits'],
           ['','Он без шапки. Уши красные. Руки — в карманах. Он ждал тут давно.']],
    l:{t:'Подвинуться', fx:{n:15}, set:['b_playground']},
    r:{t:'Встать и уйти', fx:{n:15}, set:['b_playground']}},
@@ -8885,11 +8964,11 @@ const STORY = [
           ['','Внизу — дата. Ночь, когда его «задержали в метро». 04:15.'],
           ['Марина','Протокол был до двух. А потом он был у меня. Ты же хотела знать, где он был? 💋']],
    l:{t:'Разбудить его', fx:{n:25,g:-10}},
-   r:{t:'Взять дочку и уйти к бабе Нине', fx:{n:25,g:-15}}},
+   r:{t:'{?spb_own:Взять дочку и уйти к бабе Нине|Взять дочку и уйти к Малике}', fx:{n:25,g:-15}}},
 
   /* ================= ГЛАВА 16 · начало (развязка обрывов) ================= */
   {id:'nastya_c16a_open', hero:'nastya', none:['den_out','run','shram_knows','prison'], chap:'Глава 16 · Объяснение', tag:'ГЛАВА 16', w:58, who:'Ночь, кухня', av:'🗣️', bg:'#2a2340',
-   lines:[['{g}','(смотрит на фото, белый) Я был у неё. Да. Тоха ушёл, я напился. Она сказала — пошли, у меня рядом. Я лёг на диван и вырубился. Всё. Утром Бороду порезали — я узнал и поехал.'],
+   lines:[['{g}','(смотрит на фото, белый) Я был у неё. Да. Тоха ушёл, я напился. Она сказала — пошли, у меня рядом. Я лёг на диван и вырубился. Всё. Под утро набрали пацаны: Бороду порезали. Я сразу в травму.'],
           ['{g}','Насть. Я ничего не делал. Я проснулся — она фоткала. Я ушёл. Я соврал про травму, потому что испугался. Вот за это — да. Вот за враньё — бей.'],
           ['Ты','(он смотрит в глаза. Не отводит. Первый раз за месяц)']],
    l:{mood:'thoughtful', t:'«Я тебе верю. Последний раз»', fx:{g:5,n:-10}, set:['forgave_nika'], res:'Он кивнул. «Последний». Удалил Нику отовсюду при тебе. Отдал телефон: «Пароль — её день рождения. Проверяй когда хочешь». Ты не проверила ни разу. Но знала, что можешь.'},
@@ -8899,15 +8978,22 @@ const STORY = [
    lines:[['Письмо','«Насть. Ника приезжала, потому что я её вписал. Да. Потому что она привезла деньги от пацанов. Мне надо было закрыть долг. Тут. Иначе бы меня снова — как в санчасти»'],
           ['Письмо','«Тебя не вписал, потому что не хотел, чтобы ты видела меня тут. Вот так. За стеклом. Я её взял, потому что мне на неё плевать. А на тебя — нет»'],
           ['Письмо','«Можешь не верить. Я пойму. Я бы сам не поверил»']],
-   l:{mood:'love', t:'Написать: «Впиши меня»', fx:{g:10,n:-5}, set:['jail_visit'], res:'Через месяц ты сидела в той самой комнате. За тем же столом. Он вошёл — худой, стриженный, чужой. Увидел тебя — и стал своим. Двадцать минут вы держались за руки и молчали.'},
+   l:{mood:'love', t:'Написать: «Впиши меня»', fx:{g:10,n:-5}, set:['jail_visit'], res:'Ответ пришёл через две недели. Официальный бланк, твоя фамилия, её фамилия. «Внесены в список». А внизу, ручкой: «Приезжайте. Обе». Ты читала это слово — «обе» — всю дорогу до дома.'},
    r:{mood:'lost', t:'Не отвечать месяц', fx:{g:-10,n:5}, res:'Месяц ты не писала. Он писал каждую неделю. Коротко: «Как она?», «Как ты?», «Прости». На пятой неделе ты ответила. Одним фото: она сидит. Сама. Он ответил: «Сидит. А я сижу. Смешно». Ты засмеялась. Перемирие.'}},
 
-  {id:'nastya_c16b_open', hero:'nastya', all:['den_out','route_alone','b_playground'], none:['shram_knows'], chap:'Глава 16 · Папа на площадке', tag:'ГЛАВА 16', w:58, who:'Площадка', av:'🛝', bg:'#e6eef5',
+  {id:'nastya_c16b_open', hero:'nastya', all:['den_out','route_alone','b_playground'], none:['shram_knows','den_visits'], chap:'Глава 16 · Папа на площадке', tag:'ГЛАВА 16', w:58, who:'Площадка', av:'🛝', bg:'#e6eef5',
    lines:[['','Он качает коляску. Неумело — слишком резко. Она хмурится. Ты показываешь: «Плавно. Как волна». Он пробует. Она засыпает.'],
           ['{g}','(шёпотом) Она уснула. У меня. Насть. Можно я буду приходить? Сюда. По субботам. Ничего больше. Просто — качать.'],
           ['Ты','(он ушёл, когда было страшно. А теперь сидит на морозе без шапки)']],
    l:{mood:'thoughtful', t:'«По субботам. В двенадцать»', fx:{n:-5}, set:['den_visits'], res:'Он пришёл в субботу. В одиннадцать сорок. Ждал на лавке. С шапкой. Ты не сказала, что заметила шапку. Он качал коляску два часа. Плавно. Как волна.'},
    r:{mood:'determined', t:'«Нет. Ты не заслужил»', fx:{n:10}, res:'Он кивнул. «Понял». Встал. Ушёл. Но в следующую субботу ты увидела его — на дальней лавке, у забора. Просто сидел и смотрел. И в следующую. Ты не подходила. Он не подходил.'}},
+
+{id:'nastya_c16b_open2', hero:'nastya', all:['den_out','route_alone','b_playground','den_visits'], none:['shram_knows'], chap:'Глава 16 · Папа на площадке', tag:'ГЛАВА 16', w:58, who:'Площадка', av:'🛝', bg:'#e6eef5',
+   lines:[['','Он качает коляску. Уже умеет: плавно, как волна. Она засыпает за минуту.'],
+          ['{g}','(шёпотом) Уснула. У меня. Насть, добавь мне вторник. Я после смены. На час. Ничего больше. Просто — качать.'],
+          ['Ты','(он ушёл, когда было страшно. А теперь просит ещё один час на морозе)']],
+   l:{mood:'thoughtful', t:'«Вторник — твой»', fx:{g:5,n:-5}, res:'Во вторник он пришёл прямо со смены, в рабочих штанах. Руки мыл пять минут. Она узнала его и потянулась первая. Ты вышла в магазин. Одна. Просто за хлебом. Это был лучший поход за хлебом в твоей жизни.'},
+   r:{mood:'determined', t:'«Нет. Пока — только суббота»', fx:{n:5}, res:'Он кивнул. «Понял. Суббота». Не спорил. Но во вторник у двери стоял пакет: кефир, яблоки и записка: «Я не заходил. Просто мимо шёл». Мимо. Через весь город.'}},
 
   {id:'nastya_c16c_open', hero:'nastya', all:['den_out','route_kostya'], none:['shram_knows'], chap:'Глава 16 · Ответ', tag:'ГЛАВА 16', w:58, who:'Тот же коридор', av:'💍', bg:'#e0f5f0',
    lines:[['','Тишина. Все смотрят на тебя. Костя — на колене. Кольцо — простое, серебряное. Наверное, из ломбарда. Наверное, на последние.'],
@@ -8924,12 +9010,13 @@ const STORY = [
    l:{mood:'with_baby', t:'Сидеть с ней до утра', fx:{n:-5}, res:'Ты просидела до утра. Не от страха. Просто — хотелось смотреть, как она дышит. Утром мама нашла тебя спящей на полу у кроватки. Укрыла. Ушла на работу. Тихо.'},
    r:{mood:'thoughtful', t:'Позвонить Алёне', fx:{n:-10}, res:'Алёна ответила сразу. Не спала тоже. «Всё?» — «Почти». Вы молчали в трубку. Две девочки, которым досталось от одного человека. Потом Алёна сказала: «Спокойной ночи, сестра». Ты не поправила.'}},
 
-  {id:'nastya_c16r_open', hero:'nastya', if:'run', chap:'Глава 16 · Правда', tag:'ГЛАВА 16 · ПИТЕР', w:58, who:'Кухня бабы Нины', av:'🗣️', bg:'#2a2340',
+  {id:'nastya_c16r_open', hero:'nastya', if:'run', chap:'Глава 16 · Правда', tag:'ГЛАВА 16 · ПИТЕР', w:58, who:'{?spb_own:Кухня бабы Нины|Комната за складом}', av:'🗣️', bg:'#2a2340',
    lines:[['{g}','(смотрит на фото долго) Да. Я был у неё. После отдела. Она подвезла. У неё рядом. Я сел на диван — и вырубился. Восемнадцать часов на ногах. Утром ушёл.'],
           ['{g}','Я ничего не делал. Клянусь ею. Но я соврал. Сказал — до утра в отделе. Потому что знал, как это выглядит.'],
-          ['Баба Нина','(из-за двери) Деточка. Мой тоже так говорил. Иногда — правду. Иногда — нет. Смотри в глаза.']],
+          ['Баба Нина','(из-за двери) Деточка. Мой тоже так говорил. Иногда — правду. Иногда — нет. Смотри в глаза.','spb_own'],
+          ['','Малика молча забирает у тебя малышку: «Говорите. Я посижу». И закрывает дверь.','!spb_own']],
    l:{mood:'determined', t:'Посмотреть в глаза', fx:{g:5,n:-10}, set:['forgave_nika'], res:'Ты смотрела. Долго. Он не отвёл глаз. Ни на секунду. «Я тебе верю». На следующий день он уволился из пекарни. Нашёл другую — на Петроградке. Без Марины. Платили меньше. Он сказал: «Зато честно».'},
-   r:{mood:'thoughtful', t:'«Мне надо подумать. Одной»', fx:{g:-10,n:5}, set:['den_kicked'], res:'Ты ушла с ней к бабе Нине в комнату. Три дня. Он спал на кухне. На четвёртый — постучал. «Я уволился. Оттуда. Нашёл другое место». Ты открыла дверь. Не всё простила. Но открыла.'}},
+   r:{mood:'thoughtful', t:'«Мне надо подумать. Одной»', fx:{g:-10,n:5}, set:['den_kicked'], res:'Ты ушла с ней {?spb_own:к бабе Нине в комнату|к Малике}. Три дня. Он спал на кухне. На четвёртый — постучал. «Я уволился. Оттуда. Нашёл другое место». Ты открыла дверь. Не всё простила. Но открыла.'}},
 
   /* ---- ГЛАВА 16 · общий быт (5–6 месяцев) ---- */
   {id:'nastya_c16_newyear', hero:'nastya', w:59, who:'31 декабря, 23:55', av:'🎆', bg:'#2a2340',
@@ -8954,7 +9041,7 @@ const STORY = [
           ['','Потом — бух. Носом в подушку. Обиженный вопль.'],
           ['Ты','(четыре секунды! Она сидела четыре секунды!)']],
    l:{mood:'with_baby', t:'Обложить подушками и пробовать', fx:{n:-10}, res:'Через неделю — десять секунд. Через две — минута. Она сидела среди подушек, как маленький султан, и командовала погремушками. Ты была её армией.'},
-   r:{mood:'happy', t:'Снять видео для всех', fx:{n:-5}, res:'Видео: четыре секунды и «бух». Мама пересматривала его тридцать раз. Лиза поставила на рингтон её обиженный вопль. Это было жестоко. И смешно.'}},
+   r:{mood:'happy', t:'Снять видео для всех', fx:{n:-5}, res:'Видео: четыре секунды и «бух». {?run&!mom_contact:Дэн пересматривал|Мама пересматривала} его тридцать раз. {?lisa_lost:Ты поставила|Лиза поставила} на рингтон её обиженный вопль. Это было жестоко. И смешно.'}},
 
   {id:'nastya_c16_tooth', hero:'nastya', w:61, who:'Ночь, 02:30', av:'🦷', bg:'#e6e6ff',
    lines:[['','Она кричит третью ночь. Слюни ручьём, щёки красные, кулак во рту. Температура 37,8.'],
@@ -8964,7 +9051,7 @@ const STORY = [
    r:{mood:'with_baby', t:'Носить на руках до утра', fx:{n:15}, res:'До утра. По кругу. Она кусала тебя за плечо — дёснами, больно. Утром — зуб. И синяк у тебя на плече. Как медаль.'}},
 
   {id:'nastya_c16_half', hero:'nastya', w:62, who:'Ей — полгода', av:'🎂', bg:'#ffe6f2',
-   lines:[['','Полгода. Половина торта — это смешно, но Лиза настояла. Половинка «Наполеона» и свечка-«½».'],
+   lines:[['','Полгода. Половина торта — это смешно, но в интернете так делают. Половинка «Наполеона» и свечка-«½».'],
           ['','Она сидит в подушках, смотрит на свечку. Тянется к огню. Ты держишь её руку.'],
           ['Ты','(полгода назад я рожала. Кажется — вчера. Кажется — сто лет назад)']],
    l:{mood:'with_baby', t:'Задуть свечку вместе', fx:{n:-15}, res:'Вы задули вдвоём. Она — скорее плюнула. Все хлопали. Она испугалась аплодисментов и заплакала. Потом получила крем на палец — и простила всех.'},
@@ -8977,7 +9064,7 @@ const STORY = [
    l:{mood:'with_baby', t:'Подойти и познакомиться', fx:{n:5}, set:['moms_friends'], res:'Ты подошла. «Привет. Мне шестнадцать. Её зовут так-то. У вас есть совет от коликов? У нас третий месяц». Тишина. Потом одна засмеялась: «Садись. У нас тоже было». Через неделю ты была в их чате.'},
    r:{mood:'calm', t:'Уйти на другую площадку', fx:{n:10}, res:'Другая площадка. Пустая, дальше, с ржавыми качелями. Тихо. Тебе было хорошо. И немного одиноко. Но — тихо.'}},
 
-  {id:'nastya_c16_lisa_exams', hero:'nastya', none:['lisa_lost'], w:63, who:'Лиза', av:'💅', bg:'#ffe6f2',
+  {id:'nastya_c16_lisa_exams', hero:'nastya', none:['lisa_lost','run'], w:63, who:'Лиза', av:'💅', bg:'#ffe6f2',
    lines:[['{F}','У меня пробник по профильной. Сорок баллов. СОРОК. Мама сказала — я пойду в ПТУ на штукатура. Я не хочу штукатуром!'],
           ['{F}','Насть. Ты в математике всегда шарила. Объясни мне. Пожалуйста. Я заплачу. Ногтями. В смысле — сделаю тебе ногти.'],
           ['Ты','(ты не открывала учебник полгода. Но задачи — помнишь)']],
@@ -8999,7 +9086,7 @@ const STORY = [
    r:{mood:'determined', t:'Убрать с пола всё опасное', fx:{b:5,n:5}, res:'Розетки — заглушки. Провода — наверх. Мелочь — в коробки. Через неделю она ползла вперёд. И первым делом проверила заглушки. Ты была готова.'}},
 
   {id:'nastya_c16_mom_job', hero:'nastya', none:['run'], w:65, who:'Мама', av:'👩', bg:'#efe6d6',
-   lines:[['{P1}','Насть. Мне предлагают старшую медсестру. Больше денег. Но — больше смен. И ночные снова.'],
+   lines:[['{P1}','Насть. Мне предлагают старшей смены. Больше денег. Но — и смен больше. И ночные снова.'],
           ['{P1}','Я не хочу без тебя решать. Ты тут… ты теперь тоже хозяйка.'],
           ['Ты','(мама спрашивает моего мнения. Как у взрослой)']],
    l:{mood:'tired', t:'«Соглашайся. Мы справимся»', fx:{p:5,m:10}, res:'Мама согласилась. Денег стало больше. Мамы — меньше. Ты стала готовить ужин. Каждый день. Мама приходила, ела и говорила: «Пересолила». И доедала до конца.'},
@@ -9043,24 +9130,23 @@ const STORY = [
    r:{mood:'determined', t:'Молча отвернуться', fx:{n:10}, res:'Ты отвернулась. Ника говорила что-то в спину. Ты не слушала. Малышка смотрела Нике вслед. Потом — на тебя. Как будто спрашивала: «Кто это?» — «Никто», — сказала ты ей.'}},
 
   {id:'nastya_c16a_roof', hero:'nastya', none:['den_out','run','shram_knows','prison'], w:61, who:'Крыша, вечер', av:'🌇', bg:'#ffd6e6',
-   lines:[['','Лиза сидит с малышкой. Дэн ведёт тебя на крышу. Ту самую. Где весной было предложение. Или почти предложение.'],
+   lines:[['','Лиза сидит с малышкой. Дэн ведёт тебя на крышу. Ту самую. Где вы когда-то сидели до рассвета и думали, что взрослые.'],
           ['{g}','Я тут думал… короче. Я хочу, чтоб как тогда. Только честно. Без вранья. Без Ники. Без пацанов. Мы трое — и всё.'],
           ['','Зимний закат. Холодно. Он отдаёт тебе свой шарф.']],
    l:{mood:'love', t:'Поцеловать его', fx:{g:10,n:-10}, res:'Холодный поцелуй, тёплый шарф. Вы стояли, пока не замёрзли совсем. Спустились — Лиза уснула на диване с малышкой. Обе — с открытыми ртами. Одинаково.'},
    r:{mood:'shocked', t:'«Докажи. Не словами»', fx:{g:5,n:5}, res:'«Как?» — «Сам придумай». Он думал неделю. Потом принёс тебе ключ. «Я снял комнату. Через дорогу от твоей мамы. На троих. Пока маленькую». Ты посмотрела на ключ. Взяла.'}},
 
   {id:'nastya_c16a_ashot', hero:'nastya', none:['den_out','run','shram_knows','prison'], w:62, who:'Шиномонтаж', av:'🔧', bg:'#efe6d6',
-   lines:[['Ашот','Он сдал на разряд. Вчера. Лучше всех. Мастер теперь. Я ему зарплату поднял — тридцать пять.','den_legit'],
-          ['Ашот','Я его снова зову. Мастером. Учиться — я сам научу. Тридцать для начала. Он думает. Скажи ему.','!den_legit'],
+   lines:[['Ашот','Он сдал на разряд. Вчера. Лучше всех. Мастер теперь. Я ему зарплату поднял — тридцать пять. А он вакансии на Север листает. Скажи ему.'],
           ['','Дэн в яме под машиной. Чёрный от масла. Выглядывает, видит вас. Улыбается белыми зубами.']],
-   l:{mood:'happy', t:'«Иди к Ашоту»', fx:{g:5,m:10}, res:'Он вылез из ямы, вытер руки. Посмотрел на Ашота. На тебя. На неё. «Подумаю. Честно». Ашот хлопнул его по плечу: «Думай быстрее, мастер». Дэн засмеялся. Но вечером опять листал вакансии вахты.'},
+   l:{mood:'happy', t:'«Останься у Ашота»', fx:{g:5,m:10}, res:'Он вылез из ямы, вытер руки. Посмотрел на Ашота. На тебя. На неё. «Подумаю. Честно». Ашот хлопнул его по плечу: «Думай быстрее, мастер». Дэн засмеялся. Но вечером опять листал вакансии вахты.'},
    r:{mood:'thoughtful', t:'«Сам решай»', fx:{g:5}, res:'«Сам», — повторил он. «Подумаю». Ашот вздохнул: «Думай. Место держу. Но не вечно». Дэн нырнул обратно в яму. Думать.'}},
 
   {id:'nastya_c16a_luba_photo', hero:'nastya', none:['den_out','run','shram_knows','prison'], w:62, who:'Воскресный обед', av:'📷', bg:'#efe6d6',
-   lines:[['Свекровь','Все за стол! Ирина, садись. Игорь — ты тоже. Нечего в коридоре. Денис, где фотоаппарат?'],
-          ['','Две семьи за одним столом. Твоя мама и тётя Люба. Игорь и… Игорь. Дэн. Ты. Она — во главе стола, в стульчике.'],
+   lines:[['Свекровь','Все за стол! Таня, садись. {?igor_gone:|Игорь — ты тоже, нечего в коридоре.} Денис, где фотоаппарат?'],
+          ['','Две семьи за одним столом. Твоя мама и тётя Люба. {?igor_gone:|Игорь с вилкой наготове. }Дэн. Ты. Она — во главе стола, в стульчике.'],
           ['{P2}','(тётя Люба накладывает ему третью тарелку) Хватит. Хватит, говорю! …Ну ладно. Последнюю.','!igor_gone']],
-   l:{mood:'happy', t:'Встать для общего фото', fx:{p:5,g:5,n:-10}, res:'Таймер. Десять секунд. Все толкаются. Игорь моргнул. Тётя Люба с ложкой. Мама смеётся. Дэн обнимает тебя. Она — в центре, орёт. Лучшее семейное фото на свете. Кривое.'},
+   l:{mood:'happy', t:'Встать для общего фото', fx:{p:5,g:5,n:-10}, res:'Таймер. Десять секунд. Все толкаются. {?igor_gone:Лиза моргнула|Игорь моргнул}. Тётя Люба с ложкой. Мама смеётся. Дэн обнимает тебя. Она — в центре, орёт. Лучшее семейное фото на свете. Кривое.'},
    r:{mood:'happy', t:'Фотографировать всех самой', fx:{p:5,n:-5}, res:'Ты снимала. Тебя на фото нет. Но там все, кого ты любишь. Ты посмотрела на них через экран и подумала: «Семья». Даже если криво.'}},
 
   {id:'nastya_c16a_boroda', hero:'nastya', none:['den_out','run','shram_knows','prison'], w:63, who:'Двор', av:'🚬', bg:'#2a2340',
@@ -9125,7 +9211,7 @@ const STORY = [
    lines:[['','Он садится напротив. Кладёт на стол бумагу. Контракт. С печатью.'],
           ['{g}','Я подписал. Ямал. Шестьдесят дней. Автобус — в пятницу, в пять утра.'],
           ['{g}','Насть, не кричи. Я не спросил, потому что ты бы сказала нет. А нам надо. Сто двадцать в месяц. Своя квартира через год.','!married'],
-          ['{g}','Насть, не кричи. Кредит за свадьбу. Сто двадцать в месяц — и мы его закроем за полгода.','married'],
+          ['{g}','Насть, не кричи. {?wed_big:Кредит за свадьбу. Сто двадцать в месяц — и мы его закроем за полгода.|Сто двадцать в месяц. Полгода — и у нас своё жильё.}','married'],
           ['','Пятница — через два дня.']],
    l:{t:'«Ты опять решил без меня»', fx:{n:20,g:-10}, set:['vahta_signed']},
    r:{t:'Молча собирать ему сумку', fx:{n:20}, set:['vahta_signed']}},
@@ -9163,7 +9249,7 @@ const STORY = [
   {id:'nastya_c16b_dad', hero:'nastya', all:['den_out','route_alone','dad_visits'], none:['shram_knows'], w:62, who:'Кафе', av:'☕', bg:'#e0f0ff',
    lines:[['','Кафе. Он, ты и она. Первая встреча — не на лестнице, не в аптеке. За столом.'],
           ['','Он держит её неловко. Как Дэн в начале. Все мужчины держат её одинаково — как бомбу.'],
-          ['','Отец: «Я тебя тоже так держал. Один раз. Тебе было три недели. Потом я ушёл. Ты… ты злишься?»']],
+          ['','Отец: «Я тебя так ни разу не держал. Я ушёл раньше, чем ты родилась. Ты… ты злишься?»']],
    l:{mood:'thoughtful', t:'«Да. Но я пришла»', fx:{n:-5}, res:'Он кивнул. «Это честно». Вы пили кофе. Говорили о ней. Не о прошлом. В конце он спросил: «Можно ещё?» — «Можно». Мама потом спросила, как он. Ты сказала: «Старый». Мама засмеялась. Впервые — про него.'},
    r:{mood:'thoughtful', t:'«Не знаю. Ещё не решила»', fx:{n:5}, res:'«Решай сколько надо. Я подожду. Я умею ждать — научился». Он заплатил за всё. Ушёл первым. Ты смотрела ему в спину и думала, что спина у него — как у тебя. Сутулая.'}},
 
@@ -9182,7 +9268,7 @@ const STORY = [
    r:{mood:'lost', t:'«Он меня бросил. С ней»', fx:{n:10}, res:'«Бросил, — согласилась тётя Люба. — Дурак. Я ему сама это говорю каждый день». Обняла тебя. «Ты права. Но и он — живой». Ты не ответила. Обе знали, что ты подумаешь.'}},
 
   {id:'nastya_c16b_mom_back', hero:'nastya', all:['den_out','route_alone'], none:['shram_knows'], w:64, who:'Мама дома', av:'👩', bg:'#efe6d6',
-   lines:[['{P1}','Я ушла с уборки. Только больница. Одна работа. Врач сказал — или так, или в следующий раз не откачают.'],
+   lines:[['{P1}','Я ушла с уборки. Только кухня у Гули. Одна работа. Врач сказал — или так, или в следующий раз не откачают.'],
           ['{P1}','Денег будет меньше. Насть. Ты же понимаешь?'],
           ['Ты','(денег будет меньше. Мама будет живая)']],
    l:{mood:'determined', t:'«Я больше беру клиенток»', fx:{m:10,n:5}, res:'Ты взяла ещё трёх. Ногти — вечерами, на кухне. Мама сидела с малышкой. Денег хватало. Впритык. Но вы обе были дома по вечерам. Это стоило больше.'},
@@ -9200,7 +9286,7 @@ const STORY = [
   {id:'nastya_c16c_ring', hero:'nastya', all:['den_out','route_kostya'], none:['shram_knows'], w:59, who:'Кольцо', av:'💍', bg:'#e0f5f0',
    lines:[['','Кольцо — на цепочке, под свитером. Ты трогаешь его, когда никто не видит. Холодное, серебряное.','kostya_yes'],
           ['','Кольцо — у него в кармане. Он носит его с собой. Каждый день. Ты знаешь — видела, как он проверяет карман.','!kostya_yes'],
-          ['{F}','(видит цепочку или его карман — неважно) Так. Свадьба когда? Я свидетельница. Это не обсуждается.','!lisa_lost']],
+          ['{F}','{?kostya_yes:(видит цепочку)|(видит, как он опять проверяет карман)} Так. Свадьба когда? Я свидетельница. Это не обсуждается.','!lisa_lost']],
    l:{mood:'happy', t:'«Когда восемнадцать»', fx:{n:-10}, res:'«Восемнадцать — это через полтора года!» — «Он подождёт». Лиза вздохнула: «Он-то подождёт. Я — нет». И начала искать платье. Себе. Свидетельское.'},
    r:{mood:'happy', t:'Покраснеть и сменить тему', fx:{n:-5}, res:'Лиза засмеялась. «Ладно. Но платье я уже выбрала». Показала. Розовое, с перьями. Ты сказала: «Нет». Лиза сказала: «Посмотрим». Это была война.'}},
 
@@ -9212,7 +9298,7 @@ const STORY = [
    r:{mood:'happy', t:'«Можешь остаться на обед»', fx:{g:10,n:-5}, set:['den_kostya_peace'], res:'Он остался. Борщ, четверо за столом — ты, Костя, Дэн, она в стульчике. Неловко. Потом Костя спросил про футбол. Дэн ответил. Через полчаса они спорили о «Крыльях Советов». Ты убирала посуду и улыбалась.'}},
 
   {id:'nastya_c16c_exam', hero:'nastya', all:['den_out','route_kostya'], none:['shram_knows'], w:61, who:'Зачётка', av:'📚', bg:'#e0f5f0',
-   lines:[['','Костя восстановился в колледже. Сессия. Ночные смены — и экзамены днём. Он спит по три часа.'],
+   lines:[['','У Кости вторая сессия. Ночные смены — и экзамены днём. Он спит по три часа.'],
           ['Костя','(засыпает над учебником по фармакологии) Атропин… блокирует… м-холинорецепторы… Насть, я сплю?'],
           ['','Малышка ползёт к нему по ковру. Хватает за носок.']],
    l:{mood:'happy', t:'Гонять его по билетам', fx:{n:-5}, set:['kostya_study'], res:'Ты читала вопрос, он отвечал. Малышка грызла его носок. На экзамене — «отлично». Он принёс зачётку и положил её малышке в кроватку. «Это ей. Она носки грызла — для мотивации».'},
@@ -9245,7 +9331,7 @@ const STORY = [
    lines:[['Психолог','Следователь дала мне ваш номер. Для пострадавших — бесплатно. Можно просто сидеть и молчать. Это тоже работа.'],
           ['','Ты сидишь. Молчишь. Двадцать минут. Потом говоришь: «Мне снится озеро. Каждую ночь»'],
           ['Психолог','Хорошо. Давайте про озеро. Не про ту ночь. Про само озеро. Какое оно было днём?']],
-   l:{mood:'crying', t:'Рассказать, какое оно было днём', fx:{n:-15}, set:['told_psych'], res:'Днём оно было тёплое. С камышами. Ты в детстве ловила там лягушек с папой — с тем, которого не помнишь. Ты вспомнила. Плакала. Психолог кивала. Озеро в ту ночь тебе не снилось.'},
+   l:{mood:'crying', t:'Рассказать, какое оно было днём', fx:{n:-15}, set:['told_psych'], res:'Днём оно было тёплое. С камышами. Ты в детстве ловила там лягушек с мамой. Она смеялась и подворачивала юбку. Ты вспомнила. Плакала. Психолог кивала. Озеро в ту ночь тебе не снилось.'},
    r:{mood:'relief', t:'«Я не хочу про озеро»', fx:{n:-5}, res:'«Не надо. Давайте про неё». Ты рассказала про зуб, про кабачок. Психолог смеялась. Ты ушла легче. Чуть-чуть. Записалась на следующую неделю.'}},
 
   {id:'nastya_c16g_lurk', hero:'nastya', all:['shram_knows','shram_jailed'], w:60, who:'Детская площадка', av:'⚠️', bg:'#2a2340',
@@ -9270,7 +9356,7 @@ const STORY = [
    r:{mood:'relief', t:'«Ты молодец, что сдержался»', fx:{g:5,n:-5}, set:['den_defended'], res:'«Ты меня научила», — сказал он. «Чему?» — «Не бить первым». Ты засмеялась. Невесело. Но засмеялась.'}},
 
   {id:'nastya_c16g_alena', hero:'nastya', if:'shram_knows', w:63, who:'Алёна', av:'🦊', bg:'#e6e0ff',
-   lines:[['Алёна','Я поступила. В Самару. На юриста. Заочно. Хочу таких, как он, сажать.'],
+   lines:[['Алёна','Я документы собрала. Летом подаю. В Самару. На юриста. Хочу таких, как он, сажать.'],
           ['Алёна','Буду приезжать. На её день рождения. На все. Можно?'],
           ['','Она держит малышку. Та тянет её за рыжий хвост. Алёна смеётся и не отбирает.']],
    l:{mood:'happy', t:'«Будешь её крёстной?»', fx:{n:-10}, set:['alena_godmother'], res:'Алёна замерла. «Я? После всего?» — «Ты. После всего». Она заплакала. Первый раз, сколько ты её знаешь. Малышка дёрнула её за хвост, и Алёна засмеялась сквозь слёзы.'},
@@ -9292,7 +9378,8 @@ const STORY = [
    r:{t:'Остаться и слушать', fx:{n:25}}},
 
   {id:'nastya_c16g_cliff_den', hero:'nastya', all:['shram_knows','den_out'], w:65, who:'Звонок в дверь', av:'🚪', bg:'#e6e6ee',
-   lines:[['','Звонок. Ты открываешь. Дэн. Похудевший. С бумагой в руке.'],
+   lines:[['','Шраму дали восемь лет. Ты вернулась из суда час назад и ещё не сняла куртку.'],
+          ['','Звонок. Ты открываешь. Дэн. Похудевший. С бумагой в руке.'],
           ['','Бумага — копия экспертизы из суда. Он где-то её достал. «Вероятность отцовства — 0%». Его имя.'],
           ['{g}','Я знаю. Весь город знает. Насть. Мне всё равно.'],
           ['{g}','Можно я её подержу? Я хочу быть ей отцом. Не по крови. Просто — быть.']],
@@ -9326,11 +9413,11 @@ const STORY = [
    lines:[['','Салон красоты. Требуется администратор. Без опыта. Можно без восемнадцати — «оформим через маму».'],
           ['','Хозяйка смотрит, как ты красишь клиентку, пока та ждёт мастера. «Ты кто? Откуда руки?»'],
           ['','«Из Сызрани», — говоришь ты. Хозяйка смеётся. «Хорошо. Возьму. Не на ресепшен. Ученицей визажиста»']],
-   l:{mood:'happy', t:'Согласиться', fx:{m:10,n:5}, set:['spb_job'], res:'Три дня в неделю. Баба Нина или Дэн — с малышкой. Ты пришла домой после первого дня с мозолью на пальце и пятнадцатью сотнями чаевых. Положила их на стол. Дэн смотрел на них, как на чудо.'},
+   l:{mood:'happy', t:'Согласиться', fx:{m:10,n:5}, set:['spb_job'], res:'Три дня в неделю. {?spb_own:Баба Нина|Малика} или Дэн — с малышкой. Ты пришла домой после первого дня с мозолью на пальце и пятнадцатью сотнями чаевых. Положила их на стол. Дэн смотрел на них, как на чудо.'},
    r:{mood:'thoughtful', t:'«Мне не с кем её оставить»', fx:{n:5}, res:'«Найдёшь — приходи, — сказала хозяйка. — Место держу неделю». Ты нашла через две. Место уже было занято. Хозяйка сказала: «Приходи весной. Руки не забудь». Ты не забыла.'}},
 
   {id:'nastya_c16r_grandpa', hero:'nastya', all:['run','grandpa_den'], w:62, who:'Рыбалка', av:'🎣', bg:'#e0e6ff',
-   lines:[['','Дэн и его отец едут на рыбалку. Залив, лёд, лунки. Первый раз вместе — за двадцать лет.'],
+   lines:[['','Дэн и его отец едут на рыбалку. Залив, лёд, лунки. Первый раз вместе. Вообще первый.'],
           ['','Вечером Дэн возвращается. Без рыбы. Красный с мороза. Молчаливый.'],
           ['{g}','Он плакал. На льду. Сказал — «прости». Я не знал, что делать. Я сказал «ладно». Это нормально — «ладно»?']],
    l:{mood:'love', t:'«Это лучшее, что ты мог сказать»', fx:{g:10,n:-10}, res:'Он сел на пол у дивана. Положил голову тебе на колени. Молчал долго. Потом сказал: «Я ей никогда не дам повода говорить мне “прости”. Никогда». Ты гладила его по голове. Верила.'},
@@ -9354,10 +9441,10 @@ const STORY = [
   /* ================= ГЛАВА 17 · начало (своё в каждой линии) ================= */
   {id:'nastya_c17a_open', hero:'nastya', none:['den_out','run','shram_knows','prison'], chap:'Глава 17 · Пятница, 04:30', tag:'ГЛАВА 17', w:66, who:'Остановка, 04:30', av:'🚌', bg:'#2a2340',
    lines:[['','Пятница. Половина пятого. Темно. Мороз. Вахтовый автобус у остановки, мужики курят, грузят баулы.'],
-          ['{g}','(с сумкой на плече) Насть. Скажи — и я не поеду. Порву эту бумагу. Пойду к Ашоту. Скажи.'],
+          ['{g}','(с сумкой на плече) Насть. Скажи — и я не поеду. Порву эту бумагу. Вернусь к Ашоту. Скажи.'],
           ['','Она спит у тебя в слинге, под курткой. Он целует её в шапку. Водитель сигналит.']],
    l:{mood:'lost', t:'«Езжай. Мы дождёмся»', fx:{g:5,m:15,n:10}, set:['den_vahta'], res:'Он поцеловал тебя. Долго. Водитель сигналил второй раз. Он запрыгнул в автобус. В окне — его ладонь. Автобус ушёл в темноту. Ты стояла, пока не перестала видеть фары. Шестьдесят дней.'},
-   r:{mood:'relief', t:'«Не езди. Иди к Ашоту»', fx:{g:10,m:-5}, set:['den_legit'], res:'Он смотрел на тебя секунду. Потом снял сумку. Порвал контракт пополам. Ещё раз. Выкинул в урну. Водитель покрутил пальцем у виска. Автобус ушёл без него. В восемь утра Дэн был у Ашота. «Мастером. Беру».'}},
+   r:{mood:'relief', t:'«Не езди. Останься у Ашота»', fx:{g:10,m:-5}, set:['den_legit'], res:'Он смотрел на тебя секунду. Потом снял сумку. Порвал контракт пополам. Ещё раз. Выкинул в урну. Водитель покрутил пальцем у виска. Автобус ушёл без него. В восемь утра Дэн был у Ашота. Тот даже не удивился: «Опоздал на пять минут, мастер».'}},
 
   {id:'nastya_c17j_open_udo', hero:'nastya', all:['prison','took_blame'], none:['den_out','shram_knows'], chap:'Глава 17 · Суд по УДО', tag:'ГЛАВА 17', w:66, who:'Зал суда', av:'⚖️', bg:'#e6eef5',
    lines:[['Судья','Свидетель, вы готовы принять осуждённого? Обеспечить ему место жительства, контроль, поддержку?'],
@@ -9375,8 +9462,8 @@ const STORY = [
 
   {id:'nastya_c17b_open', hero:'nastya', all:['den_out','route_alone'], none:['shram_knows'], chap:'Глава 17 · Угрозы', tag:'ГЛАВА 17', w:66, who:'Утро', av:'💋', bg:'#e6e6ee',
    lines:[['','Утро. Голосовое Ники — снова в голове. «Посмотрим, кому её отдадут»'],
-          ['{g}','(в трубке, утром — ему переслала, или нет — мама сказала, неважно) Насть. Я ей всё сказал. Она больше не напишет. Я её заблокировал. Везде. Насть, я с ней не… давно уже нет.','den_visits'],
-          ['{P1}','(прочитала через плечо) Пусть пишет. В опеку. Пусть приходят. Нам нечего прятать. Я старшая медсестра, а ты — лучшая мать, которую я видела.','!den_visits']],
+          ['{g}','(в трубке, злой, не выспавшийся) Насть. Мне мать всё пересказала. Я ей всё сказал. Она больше не напишет. Я её заблокировал. Везде. Насть, я с ней не… давно уже нет.','den_visits'],
+          ['{P1}','(прочитала через плечо) Пусть пишет. В опеку. Пусть приходят. Нам нечего прятать. У меня санкнижка и две грамоты, а ты — лучшая мать, которую я видела.','!den_visits']],
    l:{mood:'determined', t:'Отнести голосовое в полицию', fx:{n:-5,b:5}, set:['nika_reported'], res:'Участковый послушал. Записал. «Угроза. Оформим». Нику вызвали на беседу. Она больше не писала. Никогда. Ты удалила голосовое. Копия осталась у Палыча.'},
    r:{mood:'worried', t:'Удалить и забыть', fx:{n:5}, res:'Ты удалила. Ника не написала больше. Опека не пришла. Но ещё месяц ты вздрагивала от каждого звонка в дверь. Потом — перестала.'}},
 
@@ -9412,8 +9499,8 @@ const STORY = [
    lines:[['','Плацкарт. Верхняя полка — Дэн, нижняя — ты с ней. Шестнадцать часов. Питер — Сызрань.'],
           ['{g}','Я дам показания — и обратно. Три дня. Никого не увидим. Только твоя мама. Обещаю.'],
           ['','Она спит под стук колёс. Ты смотришь в окно. Снег, лес, станции. Каждая — ближе к дому. И к нему.']],
-   l:{mood:'relief', t:'Позвонить маме: «Едем»', fx:{p:5,n:-10}, res:'Мама встретила на перроне. С Игорем. Игорь забрал сумки, мама — её. Ты стояла с пустыми руками на своём перроне. Дома. Через полгода. Пахло мокрым снегом и вокзальными пирожками.'},
-   r:{mood:'worried', t:'Ехать тихо, никому не говорить', fx:{n:10}, res:'Никому. Такси с вокзала, мамина квартира, задёрнутые шторы. Мама плакала в прихожей. Город не знал, что вы здесь. Пока.'}},
+   l:{mood:'relief', set:['mom_contact'], t:'Позвонить маме: «Едем»', fx:{p:5,n:-10}, res:'Мама встретила на перроне. С Игорем. Игорь забрал сумки, мама — её. Ты стояла с пустыми руками на своём перроне. Дома. Впервые с того побега. Пахло мокрым снегом и вокзальными пирожками.'},
+   r:{mood:'worried', t:'Ехать тихо, никому не говорить', fx:{n:10}, res:'{?mom_contact:Никому. Такси с вокзала, мамина квартира, задёрнутые шторы. Мама плакала в прихожей. Город не знал, что вы здесь. Пока.|Никому. Такси, ночь, квартира тёти Любы. По дороге проехали твой дом. В маминой кухне горел свет. Ты попросила водителя не останавливаться.}'}},
 
   /* ---- ГЛАВА 17 · общий быт (7–9 месяцев) ---- */
   {id:'nastya_c17_mama', hero:'nastya', w:67, who:'Утро', av:'👶', bg:'#fff0f6',
@@ -9421,21 +9508,21 @@ const STORY = [
           ['','Потом ещё раз. «Ма-ма». Не «агу». Не «ба». «Мама».'],
           ['Ты','(в интернете пишут — это просто слоги. Она не понимает. Не понимает?..)']],
    l:{mood:'with_baby', t:'«Да! Мама! Это я!»', fx:{n:-15}, res:'Ты подхватила её и закружила. Она смеялась и повторяла: «Мама! Мама!» Может, это были просто слоги. Ты знала, что нет.'},
-   r:{mood:'with_baby', t:'Позвонить маме', fx:{p:5,n:-10}, res:'Ты позвонила маме. Поднесла телефон. «Мама», — сказала малышка в трубку. Твоя мама на том конце заплакала. Потом засмеялась: «Так. А “баба” когда?»'}},
+   r:{mood:'with_baby', t:'{?run&!mom_contact:Записать на видео|Позвонить маме}', fx:{p:5,n:-10}, res:'{?run&!mom_contact:Ты записала. Девять секунд. Открыла чат с мамой. Палец завис. Ты отправила. Две синие галочки появились сразу. Ответа не было. Но галочки были сразу.|Ты позвонила маме. Поднесла телефон. «Мама», — сказала малышка в трубку. Твоя мама на том конце заплакала. Потом засмеялась: «Так. А “баба” когда?»}'}},
 
   {id:'nastya_c17_crawl_fast', hero:'nastya', w:68, who:'Квартира', av:'🏃', bg:'#fff3d6',
    lines:[['','Она ползает. Быстро. Очень быстро. Ты отворачиваешься на секунду — её уже нет.'],
           ['','Она на кухне. Под столом. Грызёт ножку табуретки. Довольная.'],
           ['','Через минуту — у мусорного ведра. Ещё через минуту — у кошачьей миски. Хотя кошки нет. Миска — соседская.']],
    l:{mood:'with_baby', t:'Купить манеж', fx:{m:-5,b:5}, res:'Манеж. Она в нём — как в тюрьме. Возмущённая. Сидит, держится за сетку и смотрит на тебя, как Дэн на Палыча. Через неделю привыкла. Ты — нет. Хотелось выпустить.'},
-   r:{mood:'happy', t:'Ползать вместе с ней', fx:{n:-10}, res:'Ты ползала с ней по ковру. На четвереньках. Она хохотала и удирала. Мама пришла с работы, увидела вас обеих на полу и сказала: «Ну, хоть кто-то тут взрослый?» И легла рядом.'}},
+   r:{mood:'happy', t:'Ползать вместе с ней', fx:{n:-10}, res:'Ты ползала с ней по ковру. На четвереньках. Она хохотала и удирала. {?run:Дэн пришёл с работы, увидел вас обеих на полу и сказал|Мама пришла с работы, увидела вас обеих на полу и сказала}: «Ну, хоть кто-то тут взрослый?» И {?run:лёг|легла} рядом.'}},
 
   {id:'nastya_c17_spring', hero:'nastya', w:69, who:'Весна', av:'🌷', bg:'#e6f5e6',
    lines:[['','Март. Солнце. Сосульки капают. Первая весна. Её.'],
           ['','Ты снимаешь с неё комбинезон — впервые за зиму. Она в лёгкой куртке. Смотрит на свои ноги в ботиночках. Удивляется.'],
-          ['Ты','(год назад я сидела в школьном туалете с тестом. А сейчас — вот)']],
+          ['Ты','(позапрошлой осенью я сидела с тестом и думала, что жизнь кончилась. А сейчас — вот)']],
    l:{mood:'happy', t:'Пойти гулять далеко', fx:{n:-10}, res:'Вы гуляли три часа. Парк, набережная, лужи. Она трогала каждую ветку. Ты — каждую лужу. Сапогами. Как в детстве. Домой вернулись мокрые и счастливые.'},
-   r:{mood:'relief', t:'Посидеть на лавке и подумать', fx:{n:-5}, res:'Ты сидела, она спала в коляске. Солнце грело. Ты думала про год назад. Про тест, про страх, про «как я справлюсь». Справилась. Ты закрыла глаза и подставила лицо солнцу.'}},
+   r:{mood:'relief', t:'Посидеть на лавке и подумать', fx:{n:-5}, res:'Ты сидела, она спала в коляске. Солнце грело. Ты вспоминала. Про тест, про страх, про «как я справлюсь». Справилась. Ты закрыла глаза и подставила лицо солнцу.'}},
 
   {id:'nastya_c17_stand', hero:'nastya', w:70, who:'Диван', av:'🧍', bg:'#fff0f6',
    lines:[['','Она держится за край дивана. Подтягивается. Встаёт. Стоит. На своих ногах. Покачиваясь.'],
@@ -9449,7 +9536,7 @@ const STORY = [
           ['','Давится. Кашляет. Лицо краснеет.'],
           ['Ты','(курсы первой помощи. Видео. Что там было? Головой вниз. Между лопаток)']],
    l:{mood:'shocked', t:'Перевернуть и хлопнуть между лопаток', fx:{n:15,b:5}, res:'Ты сделала всё как на видео. Кусочек вылетел. Она заплакала — громко, обиженно. Значит, дышит. Ты села на пол и держала её, пока не перестали трястись руки. Потом записалась на курсы первой помощи. Очные.'},
-   r:{mood:'shocked', t:'Позвать на помощь', fx:{n:20}, res:'Ты закричала. Она откашлялась сама — до того, как кто-то прибежал. Ты держала её и не могла дышать сама. Мама сказала: «Курсы. Завтра». Ты пошла.'}},
+   r:{mood:'shocked', t:'Позвать на помощь', fx:{n:20}, res:'Ты закричала. Она откашлялась сама — до того, как кто-то прибежал. Ты держала её и не могла дышать сама. {?run:Дэн сказал|Мама сказала}: «Курсы. Завтра». Ты пошла.'}},
 
   {id:'nastya_c17_photos', hero:'nastya', w:72, who:'Ночь, телефон', av:'📸', bg:'#2a2340',
    lines:[['','Ночь. Ты листаешь галерею. Восемь тысяч фото. Её.'],
@@ -9501,7 +9588,7 @@ const STORY = [
    r:{mood:'with_baby', t:'Взять её на руки', fx:{n:-5}, res:'Ты взяла. Она возмутилась. Вырвалась. Полезла снова — с первой ступеньки. Сама. Упрямая. Ты знала, в кого.'}},
 
   {id:'nastya_c17_bday17', hero:'nastya', w:70, who:'Тебе — семнадцать', av:'🎂', bg:'#ffe6f2',
-   lines:[['','Семнадцать. Год назад ты загадывала желание и думала о Дэне. О лете. О том, чтобы всё было как в кино.'],
+   lines:[['','Семнадцать. В шестнадцать ты загадывала, чтобы всё было как в кино. Ну вот. Сценарий, правда, кто-то поменял.'],
           ['','Сейчас на торте — одна свечка. Вторую задула она. Случайно. Чихнула.'],
           ['{g}','(видеозвонок с вахты, связь рвётся) С днюхой, малая! Я… тебе… подарок… в шкафу… за… ','den_vahta'],
           ['{g}','(с огромным букетом из «Магнита» и тортом) С днюхой, малая. Ты — лучшая мама в мире. Ну и вообще.','den_legit&!den_vahta'],
@@ -9510,12 +9597,12 @@ const STORY = [
           ['{g}','(с букетом) С днюхой, малая. Ты у меня самая.','!den_vahta&!den_legit&!den_out&!run&!prison'],
           ['{g}','(с огромным букетом из «Перекрёстка») С днюхой, питерская. Ты у меня самая.','run']],
    l:{mood:'happy', t:'Загадать желание вслух', fx:{n:-15}, res:'«Чтобы она была счастливая», — сказала ты вслух. Все засмеялись: «Вслух не сбудется!» Ты пожала плечами. Сбудется. Ты сама сделаешь, чтобы сбылось.'},
-   r:{mood:'happy', t:'Загадать про себя', fx:{n:-10}, res:'Ты загадала про себя. Не про неё. Про себя. Первый раз за год. Что именно — не скажешь никому. Но ты улыбалась весь вечер.'}},
+   r:{mood:'happy', t:'Загадать про себя', fx:{n:-10}, res:'Ты загадала про себя. Не про неё. Про себя. Первый раз за долгое время. Что именно — не скажешь никому. Но ты улыбалась весь вечер.'}},
 
   /* ---- ГЛАВА 17 · А · вахта или Ашот ---- */
   {id:'nastya_c17a_vahta_call', hero:'nastya', all:['den_vahta'], none:['den_out','run','shram_knows','prison'], w:67, who:'Видеозвонок с Ямала', av:'📱', bg:'#e6eef5',
    lines:[['','Видеозвонок. Связь — одна палка. Он в каске, в бушлате, за спиной — белое ничего и вышка.'],
-          ['{g}','Минус сорок два. Ресницы смерзаются. Покажи её. Покажи! Она что, сидит? Сама? Когда?!'],
+          ['{g}','Минус сорок два. Ресницы смерзаются. Покажи её. Покажи! Это что, второй зуб? Когда?!'],
           ['','Изображение замирает. Его лицо — пикселями. Голос: «…люблю… вас…» Связь обрывается.']],
    l:{mood:'with_baby', t:'Перезванивать до победного', fx:{g:5,n:5}, res:'Седьмой раз дозвонилась. Две минуты. Ты поднесла её к экрану. Она сказала: «Па». Случайно. Просто слог. Он смотрел в экран и молчал. Потом связь оборвалась. Ты знала: он там плачет. В минус сорок два.'},
    r:{mood:'with_baby', t:'Записать ему видео', fx:{g:5,n:-5}, res:'Видео — минута. Она сидит, грызёт сушку, смеётся. Ты отправила. Дошло через сутки. Он ответил одним словом: «Пересмотрел сто раз». И сердечком. Он никогда не ставил сердечки.'}},
@@ -9534,7 +9621,7 @@ const STORY = [
    l:{mood:'love', t:'Написать ему «скучаю»', fx:{g:5,n:-5}, res:'«Скучаю». Ответ в пять утра — у них смена: «Я тоже. Каждую минуту. Ещё 30. Я считаю на стене, как в тюрьме». Ты засмеялась. Тюрьма у вас в семье — не шутка. Но было смешно.'},
    r:{mood:'tired', t:'Не писать — ему тяжелее', fx:{n:10}, res:'Ты не написала. Утром он сам позвонил: «Ты чего не спишь? Я по статусу вижу — ты в сети в три ночи». — «Она болеет». — «Держись. Тридцать дней». Голос у него был — как будто он рядом. Почти.'}},
 
-  {id:'nastya_c17a_legit_room', hero:'nastya', all:['den_legit'], none:['den_out','run','shram_knows','prison','den_vahta'], w:67, who:'Своя комната', av:'🔑', bg:'#e0f5f0',
+  {id:'nastya_c17a_legit_room', hero:'nastya', both:{set:['own_room']}, all:['den_legit'], none:['den_out','run','shram_knows','prison','den_vahta'], w:67, who:'Своя комната', av:'🔑', bg:'#e0f5f0',
    lines:[['','Комната. Своя. Через дорогу от мамы. Двенадцать метров. Обои в полоску. Диван, кроватка, шкаф. Всё.'],
           ['{g}','Тридцать пять у Ашота. Пятнадцать — аренда. Двадцать — нам. Насть, это немного. Но это — наше.'],
           ['','Он вешает полку. Криво. Она падает. Он вешает снова. Ровно. Смотрит на тебя: «Мастер же».']],
@@ -9558,7 +9645,7 @@ const STORY = [
 
   {id:'nastya_c17a_father', hero:'nastya', none:['den_out','run','shram_knows','prison'], w:71, who:'Письмо из колонии', av:'✉️', bg:'#e6e6ee',
    lines:[['','Письмо. Из колонии. Но не от Дэна. От его отца. Шесть лет сидит. Седьмой.'],
-          ['Записка','«Сын. Мать написала — у тебя дочь. Я ей дед. Смешно. Я тебя видел последний раз, когда тебе было восемь»'],
+          ['Записка','«Сын. Мать написала — у тебя дочь. Я ей дед. Смешно. Я тебя видел последний раз, когда ты ещё в школу с ранцем ходил»'],
           ['Записка','«Не повторяй. Я не знаю, как сказать по-другому. Просто — не повторяй. Ни одного моего шага»']],
    l:{mood:'thoughtful', t:'Уговорить Дэна ответить', fx:{g:5,n:-5}, set:['den_father_ok'], res:'Дэн не хотел. Три дня. Потом сел и написал. Одну строчку: «Не повторю. Её зовут так-то. Она похожа на мать». Отправил. Ты не знаешь, что ответил отец. Дэн не сказал. Но стал спокойнее.'},
    r:{mood:'thoughtful', t:'Оставить решать ему', fx:{n:5}, res:'Он прочитал. Положил в ящик. Не ответил. Но не выкинул. Иногда ты видела — он достаёт и перечитывает. Молча.'}},
@@ -9566,7 +9653,7 @@ const STORY = [
   {id:'nastya_c17a_cliff', hero:'nastya', none:['den_out','run','shram_knows','prison'], w:74, who:'У подъезда, вечер', av:'🚘', bg:'#e6e0ff',
    lines:[['','Ты с коляской у подъезда. Тормозит чёрная машина. Стекло опускается.'],
           ['','Шрам. Вышел — раньше срока. Загорелый, в дорогой куртке. Улыбается.','shram_jailed'],
-          ['','Шрам. Загорелый, в дорогой куртке. Улыбается. Как будто не было ничего.','!shram_jailed'],
+          ['','Шрам. Отсиделся где-то на юге. Загорелый, в дорогой куртке. Улыбается. Как будто не было ничего.','!shram_jailed'],
           ['Шрам','Денис когда с Севера? Передай — есть тема. Как раньше. Без Бороды. Бороды — нет. А тема — есть.','den_vahta'],
           ['Шрам','(Дэну, который выходит из подъезда) Здорово, мастер. Слышал — у Ашота пашешь. За тридцать пять? Смешно. Есть тема. Как раньше.','!den_vahta'],
           ['','Дэн смотрит на тебя. Ты держишь коляску. Она спит.','!den_vahta']],
@@ -9577,7 +9664,7 @@ const STORY = [
   {id:'nastya_c17j_room', hero:'nastya', all:['prison','udo_granted'], none:['den_out','shram_knows'], w:68, who:'Комната с зайцами', av:'🐰', bg:'#efe6d6',
    lines:[['','Тётя Люба доклеила зайцев. Ты принесла кроватку. Игорь — шкаф. Ашот — телевизор: «Чтоб мужик не скучал».'],
           ['Свекровь','Через десять дней. Насть. Через десять дней он будет спать здесь. Под зайцами.'],
-          ['','Тётя Люба садится на новую кровать. И плачет. Громко, как ребёнок. Годы — выходят.']],
+          ['','Тётя Люба садится на новую кровать. И плачет. Громко, как ребёнок. Весь этот год — выходит.']],
    l:{mood:'crying', t:'Сесть рядом и плакать вместе', fx:{p:5,n:-10}, res:'Вы плакали вдвоём, обнявшись. Малышка смотрела из кроватки с интересом. Потом тоже заплакала — за компанию. Втроём. Потом тётя Люба засмеялась: «Ну мы и семейка». Семейка.'},
    r:{mood:'love', t:'Принести ей воды', fx:{p:5,n:-5}, res:'Тётя Люба пила маленькими глотками. «Спасибо. Ты… Насть, ты мне как дочь. Я не говорила. Говорю». Ты не знала, что ответить. Поцеловала её в щёку.'}},
 
@@ -9633,15 +9720,15 @@ const STORY = [
    r:{mood:'thoughtful', t:'«Я поеду с вами»', fx:{n:-5}, res:'Вы поехали втроём. Тётя Люба накрыла стол на четверых. Сидели неловко. Потом тётя Люба достала альбом: Дэн маленький. Ты смотрела — и видела её. Тот же нос. Те же сердитые брови.'}},
 
   {id:'nastya_c17b_dad', hero:'nastya', all:['den_out','route_alone','dad_visits'], none:['shram_knows'], w:69, who:'Парк', av:'🎈', bg:'#e0f0ff',
-   lines:[['','Парк. Он катит коляску. Ты — рядом. Мама — тоже. Первый раз втроём. За двадцать лет.'],
+   lines:[['','Парк. Он катит коляску. Ты — рядом. Мама — тоже. Первый раз втроём. Вообще первый.'],
           ['{P1}','(тихо, тебе) Не смотри на меня так. Я не простила. Я просто иду.'],
           ['','Отец покупает три шарика. Розовый — малышке. Голубой — тебе. Красный — маме. Мама берёт. Молча.']],
    l:{mood:'happy', t:'Взять маму под руку', fx:{p:5,n:-10}, res:'Ты шла между ними. Мама — слева, отец с коляской — справа. Мама не отпустила шарик до самого дома. Повесила его на кухне. Он висел неделю. Сдулся. Мама не выкинула.'},
    r:{mood:'relief', t:'Отстать и дать им поговорить', fx:{n:-5}, res:'Ты отстала на десять шагов. Они шли рядом и говорили. Ты не слышала о чём. Мама один раз засмеялась. Ты не помнила, чтобы она смеялась рядом с мужчиной. Никогда.'}},
 
   {id:'nastya_c17b_igor', hero:'nastya', all:['den_out','route_alone'], none:['shram_knows','igor_gone'], w:70, who:'Годовщина', av:'💐', bg:'#efe6d6',
-   lines:[['{P2}','(шёпотом, в коридоре) Слушай. У нас с матерью годовщина. Десять лет. Я ничего не придумал. Помоги.'],
-          ['','Игорь. Который десять лет говорил «не лезь». Просит помощи. У тебя.'],
+   lines:[['{P2}','(шёпотом, в коридоре) Слушай. У нас с матерью годовщина. Три года. Я ничего не придумал. Помоги.'],
+          ['','Игорь. Который три года говорил «не лезь». Просит помощи. У тебя.'],
           ['Ты','(ресторан не потянем. Цветы — банально. Что любит мама?)']],
    l:{mood:'happy', t:'Ужин дома, а мы уйдём гулять', fx:{p:10,n:-5}, set:['igor_peace'], res:'Ты приготовила. Он накрыл. Свечки, скатерть, мамино любимое — селёдка под шубой. Вы с малышкой ушли на три часа. Вернулись — мама сидела у Игоря на коленях. Как девчонка. Покраснела. Игорь подмигнул тебе. Первый раз.'},
    r:{mood:'happy', t:'«Подари ей выходной»', fx:{p:5,n:-5}, res:'Игорь договорился с её начальством. Сам. Мама получила выходной — первый за год. Проспала до обеда. Проснулась — завтрак в постель. Кривой омлет. Она съела всё.'}},
@@ -9649,7 +9736,7 @@ const STORY = [
   {id:'nastya_c17b_steps', hero:'nastya', all:['den_out','route_alone'], none:['shram_knows'], w:72, who:'Коридор', av:'👣', bg:'#fff0f6',
    lines:[['','Коридор. Она держится за стену. Ты — в двух метрах. Сидишь на корточках, руки вперёд.'],
           ['','Она отпускает стену. Шаг. Второй. Третий. Падает тебе в руки. Хохочет.'],
-          ['{P1}','(с кухни, с половником) Пошла?! Пошла! Ира, она пошла! …То есть я — Ира. Насть, она пошла!']],
+          ['{P1}','(с кухни, с половником) Пошла?! Пошла! Таня, она пошла! …То есть Таня — это я. Насть, она пошла!']],
    l:{mood:'with_baby', t:'Позвонить всем', fx:{n:-15}, res:'Ты позвонила всем. Маме — та была рядом. Лизе. Тёте Любе. И — сама не поняла как — Дэну. «Она пошла». Тишина. «Можно я приду посмотреть?» — «…Приходи». Он был через пятнадцать минут. Она прошла к нему три шага. Он сидел на полу и не мог встать.'},
    r:{mood:'happy', t:'Поставить её снова', fx:{n:-10}, res:'Ещё раз. И ещё. Семь шагов. Девять. Двенадцать — к маме на кухню. Мама уронила половник. Вы обе смеялись, сидя на полу. Малышка смотрела на вас: «Чего смешного? Я просто иду».'}},
 
@@ -9670,7 +9757,7 @@ const STORY = [
    l:{mood:'happy', t:'«Да. Теперь — да»', fx:{n:-15}, set:['kostya_yes'], res:'Он засмеялся. Тихо, чтобы не разбудить. Медсестра на посту сделала вид, что не слышит. Потом не выдержала и захлопала. Тоже тихо.'},
    r:{mood:'happy', t:'«Пусть спадёт. Подберу»', fx:{n:-10}, set:['kostya_yes'], res:'«Подберёшь», — согласился он. И вы сидели в больничном коридоре, втроём, пока не пришла твоя мама с термосом и не спросила: «Вы чего такие? Что-то случилось?» Случилось.'}},
 
-  {id:'nastya_c17c_move', hero:'nastya', all:['den_out','route_kostya','c_flat'], none:['shram_knows'], w:68, who:'Переезд', av:'📦', bg:'#e0f5f0',
+  {id:'nastya_c17c_move', hero:'nastya', both:{set:['own_room']}, all:['den_out','route_kostya','c_flat'], none:['shram_knows'], w:68, who:'Переезд', av:'📦', bg:'#e0f5f0',
    lines:[['','Переезд. Бабушкина квартира Кости. Обои — новые, ваши. Пол — покрашен вами. Кроватка — Игорева, подарок.'],
           ['{P1}','(стоит в дверях, держит коробку с посудой) Ну вот. Через дорогу. Можно сказать, никуда не уехала.'],
           ['','Мама ставит коробку. Не уходит. Стоит. Смотрит на тебя.']],
@@ -9685,7 +9772,7 @@ const STORY = [
    r:{mood:'relief', t:'«До шести. Как всегда»', fx:{g:5,n:-5}, res:'До шести. Как всегда. Он вернул её ровно в срок. На прощание сказал Косте: «Береги». Костя ответил: «Берегу». Это уже был их ритуал.'}},
 
   {id:'nastya_c17c_tamara', hero:'nastya', all:['den_out','route_kostya'], none:['shram_knows'], w:70, who:'Тамара Николаевна', av:'👩‍💼', bg:'#e6e6ee',
-   lines:[['Мама Кости','Я посижу с ней в среду. И в пятницу. У тебя же пары? Не смотри так. Я сама предложила.'],
+   lines:[['Мама Кости','Я посижу с ней в среду. И в пятницу. А ты иди подавай на свой колледж. На визажиста. Не смотри так. Я сама предложила.'],
           ['Мама Кости','Я сорок лет в бухгалтерии. Я умею считать. И я посчитала — тебе нужно учиться, ему — работать. А мне — на пенсии скучно.'],
           ['','Малышка тянет её за очки. Тамара Николаевна не отбирает.']],
    l:{mood:'relief', t:'«Спасибо, Тамара Николаевна»', fx:{n:-10}, set:['kostya_mom_soft'], res:'Среда и пятница. Ты на пары, она — с малышкой. Через месяц малышка звала её «Тата». Тамара Николаевна делала вид, что не нравится. Нравилось. Очень.'},
@@ -9702,7 +9789,7 @@ const STORY = [
    lines:[['','Тамара Николаевна. На пороге. С огромной коробкой. Нарядная, в бусах. Губы накрашены. Ты её такой никогда не видела.'],
           ['Мама Кости','Это — ей. Кукольный домик. Я сама в детстве такой хотела. Не было.'],
           ['Мама Кости','Костя. Сынок. Я должна сказать. Твой отец… Он нашёл меня. Он в Сызрани. Он внизу. Хочет тебя увидеть. И её. Внучку. Он так сказал — «внучку».'],
-          ['','Костя замирает. Двадцать лет. Ему было восемь.']],
+          ['','Костя замирает. Двенадцать лет прошло. Ему тогда было восемь.']],
    l:{t:'Взять Костю за руку', fx:{n:25}},
    r:{t:'Подойти к окну посмотреть', fx:{n:20}}},
 
@@ -9716,11 +9803,11 @@ const STORY = [
 
   {id:'nastya_c17g_baptism', hero:'nastya', all:['shram_knows','alena_godmother'], w:68, who:'Крестины', av:'⛪', bg:'#fff0f6',
    lines:[['','Церковь. Купель. Свечи. Она в белой рубашке — орёт на весь храм.'],
-          ['','Алёна — крёстная. В платке, бледная, держит её на руках. Крёстный — Тоха. Лиза требовала, но батюшка сказал — одна крёстная.','!den_out'],
+          ['','Алёна — крёстная. В платке, бледная, держит её на руках. Крёстный — Тоха. {?lisa_lost:|Лиза требовала тоже, но батюшка сказал — одна крёстная.}','!den_out'],
           ['','Алёна — крёстная. В платке, бледная, держит её. Крёстного нет. Батюшка говорит: «Можно и так. Бог видит»','den_out'],
           ['','Батюшка окунает её. Она замолкает. Удивлённо смотрит. И чихает. Весь храм улыбается.']],
    l:{mood:'with_baby', t:'Смотреть на Алёну', fx:{n:-15}, res:'Алёна держала её и плакала. Тихо. Потом прошептала ей что-то на ухо. Ты не слышала. Потом спросила. Алёна сказала: «Я обещала ей, что никто её не тронет. Никогда». Ты поверила.'},
-   r:{mood:'happy', t:'Сфотографировать всех', fx:{n:-10}, res:'Фото у храма: Алёна, мама, Лиза, тётя Люба, мать Шрама — чуть в стороне. Все, кто был рядом. Странная семья. Твоя.'}},
+   r:{mood:'happy', t:'Сфотографировать всех', fx:{n:-10}, res:'Фото у храма: Алёна, мама, {?lisa_lost:|Лиза, }тётя Люба{?shram_mom_ally:, мать Шрама — чуть в стороне|}. Все, кто был рядом. Странная семья. Твоя.'}},
 
   {id:'nastya_c17g_den', hero:'nastya', if:'shram_knows', none:['den_out','prison'], w:69, who:'Балкон', av:'🌙', bg:'#2a2340',
    lines:[['{g}','(курит на балконе, смотрит вниз) Насть. Когда тебе восемнадцать — давай распишемся. По-нормальному. С платьем. С Ашотом свидетелем.'],
@@ -9737,7 +9824,7 @@ const STORY = [
    r:{mood:'determined', t:'Переслать психологу', fx:{n:-5}, res:'Ты переслала все тридцать два. Психолог позвонила через час: «Спасибо. Я займусь. Это — не ваш груз. Но вы — молодец». Ты положила трубку и долго смотрела в окно.'}},
 
   {id:'nastya_c17g_lisa', hero:'nastya', if:'shram_knows', none:['lisa_lost'], w:71, who:'Лиза', av:'💅', bg:'#ffe6f2',
-   lines:[['{F}','Я сдала ЕГЭ. Профиль — семьдесят два. СЕМЬДЕСЯТ ДВА. Это ты меня научила. Я поступаю на учителя математики.'],
+   lines:[['{F}','Я последний пробник написала. Профиль — семьдесят два. СЕМЬДЕСЯТ ДВА. {?lisa_tutor:Это ты меня научила|Я сама! Без репетитора}. Буду поступать на учителя математики.'],
           ['{F}','Буду учить таких, как мы. Чтоб не боялись. Ни задач, ни этих… ни всяких.'],
           ['','Лиза кружит малышку по комнате. Та визжит.']],
    l:{mood:'happy', t:'«Ты будешь лучшим учителем»', fx:{n:-15}, res:'«Знаю», — сказала Лиза без скромности. И засмеялась. Вы праздновали на кухне — чай, торт, малышка в креме. Лучший праздник.'},
@@ -9752,7 +9839,7 @@ const STORY = [
    r:{t:'Отнести адвокату', fx:{n:20,b:5}}},
 
   /* ---- ГЛАВА 17 · Питер · Сызрань ---- */
-  {id:'nastya_c17r_room', hero:'nastya', if:'run', w:67, who:'Твоя комната', av:'🐰', bg:'#efe6d6',
+  {id:'nastya_c17r_room', hero:'nastya', all:['run','mom_contact'], w:67, who:'Твоя комната', av:'🐰', bg:'#efe6d6',
    lines:[['','Твоя комната. Обои с зайцами — Игорь клеил сам. Кроватка — перекрашенная, белая. На стене — фото. Её. Из Питера. Мама распечатала.'],
           ['{P2}','(в дверях, неловко) Ну… вот. Если что — тут всегда. Я не к тому, что «вернитесь». Я к тому, что — тут.'],
           ['','Малышка ползёт к Игорю. Хватает за штанину. Встаёт. Игорь замирает.']],
@@ -9763,18 +9850,18 @@ const STORY = [
    lines:[['','Дэн — на трибуне. Шрам — в клетке. Между ними — три метра и решётка.'],
           ['Адвокат','(адвокат Шрама) Свидетель, вы же сами работали на моего подзащитного? Перевозили «посылки»? Почему вы не на скамье?'],
           ['{g}','(смотрит на Шрама, не на адвоката) Потому что я ушёл. А он — остался. Вот и вся разница.']],
-   l:{mood:'worried', t:'Смотреть на Дэна из зала', fx:{g:10,n:-5}, res:'Он говорил полчаса. Всё. Про «посылки», про угрозы, про то, как уехал в Питер. Шрам улыбался. Потом перестал. Дэн вышел из зала мокрый, как после смены. Обнял тебя. «Всё. Я свободен».'},
-   r:{mood:'with_baby', t:'Ждать в коридоре с ней', fx:{g:5,n:5}, res:'Ты ждала в коридоре. Полчаса. Час. Он вышел, сел рядом на лавку. Взял её на руки. Молчал. Потом сказал: «Он на меня смотрел. Я на него — тоже. Насть, я не испугался». Ты знала.'}},
+   l:{mood:'worried', t:'Смотреть на Дэна из зала', fx:{g:10,n:-5}, res:'Он говорил полчаса. Всё. Про «посылки», про угрозы, про то, как уехал в Питер. Шрам улыбался. Потом перестал. Дэн вышел из зала мокрый, как после смены. Обнял тебя. «Всё. Я свободен». Следователь попросил не уезжать до приговора. Три дня превратились в три месяца.'},
+   r:{mood:'with_baby', t:'Ждать в коридоре с ней', fx:{g:5,n:5}, res:'Ты ждала в коридоре. Полчаса. Час. Он вышел, сел рядом на лавку. Взял её на руки. Молчал. Потом сказал: «Он на меня смотрел. Я на него — тоже. Насть, я не испугался». Ты знала. Следователь попросил не уезжать до приговора. Три дня превратились в три месяца.'}},
 
   {id:'nastya_c17r_lisa', hero:'nastya', all:['run'], none:['lisa_lost'], w:69, who:'Лиза', av:'💅', bg:'#ffe6f2',
    lines:[['{F}','(влетает без звонка) НАСТЯ! Ты приехала и не сказала?! Мне Тоха сказал! ТОХА! А не ты!'],
-          ['{F}','(видит малышку) Ой. Ой-ой-ой. Она… она такая большая. Она ходит?! Она ХОДИТ?!'],
+          ['{F}','(видит малышку) Ой. Ой-ой-ой. Она… она такая большая. Она сидит?! Сама?! Она СИДИТ?!'],
           ['','Лиза плачет и смеётся одновременно. Малышка смотрит на неё с подозрением.']],
    l:{mood:'love', t:'Обнять Лизу', fx:{n:-15}, res:'Вы обнимались в коридоре, пока малышка не начала дёргать Лизу за волосы. Лиза осталась до утра. Вы проговорили всю ночь. Как будто не было этих месяцев. Как будто ты никуда не уезжала.'},
    r:{mood:'relief', t:'«Прости, что не сказала»', fx:{n:-10}, res:'«Простила, — сказала Лиза. — Ещё в коридоре». И забрала малышку. «Тётя Лиза покажет тебе Сызрань. Самый лучший город. Ну, второй после Питера»'}},
 
   {id:'nastya_c17r_luba', hero:'nastya', if:'run', w:70, who:'Тётя Люба', av:'👩‍🦳', bg:'#efe6d6',
-   lines:[['','Тётя Люба. Видит внучку впервые с роддома. Полгода. Стоит в дверях. Не может войти.'],
+   lines:[['','Тётя Люба. Впервые видит внучку не на экране. {?mom_contact:Стоит в дверях. Не может войти.|Уже третий день — и всё равно каждый раз замирает.}'],
           ['Свекровь','(шёпотом) Это она? Это… такая? Денис, она же… она вся ты.'],
           ['{g}','Мам. Не плачь. Мам. Ну мам.']],
    l:{mood:'with_baby', t:'Дать ей подержать', fx:{g:5,p:5,n:-10}, res:'Тётя Люба держала её и раскачивалась. Пела ей что-то. Ту самую песню, которую пела Денису. Малышка уснула. Тётя Люба не отдавала её три часа.'},
@@ -9788,7 +9875,7 @@ const STORY = [
    r:{mood:'determined', t:'Улыбнуться и пройти мимо', fx:{n:-5}, res:'Ты прошла мимо. С улыбкой. Катя смотрела вслед. Ты чувствовала её взгляд спиной. И впервые тебе было всё равно, что думает Катя.'}},
 
   {id:'nastya_c17r_cliff', hero:'nastya', if:'run', w:74, who:'У подъезда, вечер', av:'🚘', bg:'#e6e0ff',
-   lines:[['','Вечер перед отъездом. Вы с Дэном у подъезда. Чёрная машина. Стекло опускается.'],
+   lines:[['','Вечер. Вы с Дэном у подъезда. Чёрная машина. Стекло опускается.'],
           ['','За рулём — Борода. Вышел под подписку. Улыбается.'],
           ['','Борода: «Шрам из СИЗО привет передаёт. Говорит — молодец, красиво говорил. Есть тема. Как раньше. В Питере. Ты же там теперь. Нам свой человек в Питере нужен»'],
           ['','Борода: «Откажешься — Шрам огорчится. А у тебя теперь — есть, за кого огорчаться»'],
@@ -9805,13 +9892,13 @@ const STORY = [
    l:{mood:'determined', t:'«Он больше не с вами. Уезжай»', fx:{n:10,g:5}, set:['den_defended'], res:'Шрам засмеялся. Но поднял стекло. Машина уехала. Ты стояла у подъезда, пока не перестали дрожать колени. Вечером Дэн сказал: «Ты как стена. Я за тобой — как за стеной». Это было лучшее, что он тебе говорил.'},
    r:{mood:'thoughtful', t:'Молча уйти: пусть решает сам', fx:{n:10,g:-5}, set:['den_choice_free'], res:'Ты ушла в подъезд. Не оглянулась. Дверь хлопнула. Что было дальше у машины — ты не видела. Дэн пришёл через час. Молчаливый. Ты не спросила.'}},
 
-  {id:'nastya_c18j_open', hero:'nastya', if:'prison', none:['den_out','shram_knows'], chap:'Глава 18 · Ворота', tag:'ГЛАВА 18', w:75, who:'Ворота колонии, 08:40', av:'🚪', bg:'#e6eef5',
+  {id:'nastya_c18j_open', hero:'nastya', if:'prison', none:['den_out','shram_knows'], chap:'Глава 18 · Ворота', tag:'ГЛАВА 18', w:75, who:'{?udo_granted:Ворота колонии, 08:40|Кабинет Палыча}', av:'🚪', bg:'#e6eef5',
    lines:[['','Ворота колонии. Без двадцати девять. Ты — с коляской. Палыч — в машине рядом, в форме. Тётя Люба — с пирогом.','udo_granted'],
           ['','Чуть поодаль — чёрная машина. Шрамовские. Видят Палыча в форме. Стоят. Не подходят.','udo_granted'],
-          ['','Ты стоишь у Палыча в кабинете. Пакет — на столе. Палыч смотрит в него и свистит. «Девочка. Ты понимаешь, что ты сейчас сделала?»','!udo_granted'],
+          ['','Куда бы ты ни шла с этим пакетом, ноги привели к Палычу. Пакет — у него на столе. Палыч смотрит в него и свистит. «Девочка. Ты понимаешь, что ты сейчас сделала?»','!udo_granted'],
           ['Палыч','Это — посадка. Тому, кто передал. И его хозяину. А мужа твоего мы переведём. В другую колонию. Подальше от этих.','!udo_granted']],
-   l:{mood:'love', t:'Ждать у самых ворот', fx:{n:-10,g:10}, set:['gate_wait'], res:'Ворота открылись. Он вышел. Увидел тебя, коляску, Палыча, маму. Чёрная машина — уехала. Он шёл к вам и не мог идти быстро. Ноги не слушались.'},
-   r:{mood:'relief', t:'«Палыч, спасибо»', fx:{n:-5,g:5}, set:['palych_report'], res:'Палыч махнул рукой: «Работа». Но ты видела — он доволен. Через неделю тебе позвонили: «Задержан гражданин такой-то. По вашему заявлению». Ещё через месяц Дэна перевели. Ближе. Без шрамовских.'}},
+   l:{mood:'love', t:'{?udo_granted:Ждать у самых ворот|«Он сказал — ему там будет плохо»}', fx:{n:-10,g:10}, set:['gate_wait'], res:'{?udo_granted:Ворота открылись. Он вышел. Увидел тебя, коляску, Палыча, маму. Чёрная машина — уехала. Он шёл к вам и не мог идти быстро. Ноги не слушались.|Палыч накрыл пакет газетой. «Не будет. Я сейчас позвоню — и не будет». Он звонил при тебе. Сорок минут. Через месяц Дэна перевели. Подальше от шрамовских.}'},
+   r:{mood:'relief', t:'«Палыч, спасибо»', fx:{n:-5,g:5}, set:['palych_report'], res:'{?udo_granted:Палыч махнул рукой: «Работа». Ворота открылись. Дэн вышел, увидел вас всех и остановился, будто не поверил. Чёрная машина завелась и уехала.|Палыч махнул рукой: «Работа». Но ты видела — он доволен. Через неделю тебе позвонили: «Задержан гражданин такой-то. По вашему заявлению». Ещё через месяц Дэна перевели. Туда, где нет шрамовских.}'}},
 
   {id:'nastya_c18b_open', hero:'nastya', all:['den_out','route_alone'], none:['shram_knows'], chap:'Глава 18 · Суд', tag:'ГЛАВА 18', w:75, who:'Районный суд', av:'⚖️', bg:'#e6eef5',
    lines:[['Судья','Стороны, суд предлагает мировое соглашение. Ответчица, ваше предложение по порядку общения?'],
@@ -9823,7 +9910,7 @@ const STORY = [
   {id:'nastya_c18c_open', hero:'nastya', all:['den_out','route_kostya'], none:['shram_knows'], chap:'Глава 18 · Отец', tag:'ГЛАВА 18', w:75, who:'Лестница', av:'👨', bg:'#e6e6ee',
    lines:[['','Костя спускается. Ты — с ним. С ней на руках. Внизу, у подъезда, — мужчина. Пятьдесят. Седой. С цветами.'],
           ['','Он видит Костю. Делает шаг. Останавливается. Цветы падают.'],
-          ['Костя','(тихо, тебе) Я помню его куртку. Он в ней ушёл. Двадцать лет. Он её носит до сих пор.']],
+          ['Костя','(тихо, тебе) Я помню его куртку. Он в ней ушёл. Двенадцать лет прошло. Он её носит до сих пор.']],
    l:{mood:'with_baby', t:'Отдать ему малышку подержать', fx:{n:-15}, res:'Ты протянула её. Мужчина взял — неумело, дрожащими руками. Посмотрел на Костю. «Прости». Костя молчал долго. Потом сказал: «Пойдём наверх. Чай есть». Они поднимались вдвоём. Ты — следом. Тамара Николаевна плакала в подъезде.'},
    r:{mood:'love', t:'Встать рядом с Костей', fx:{n:-10}, res:'Ты встала рядом. Костя взял тебя за руку. Сжал. Потом сделал шаг вперёд. Поднял цветы. Протянул отцу. «Ты уронил». Это было начало. Трудное. Но начало.'}},
 
@@ -9831,11 +9918,11 @@ const STORY = [
    lines:[['Адвокат','Это — угроза. Письменная. С её фото. Мы подаём на лишение его родительских прав. Даже если он не записан — суд установит и сразу лишит. Навсегда.'],
           ['Адвокат','И на запрет приближения. Пожизненный. Он выйдет — и не сможет подойти ближе километра.'],
           ['Ты','(навсегда. Это слово — как воздух)']],
-   l:{mood:'relief', t:'«Подаём»', fx:{n:-15}, set:['shram_no_rights'], res:'Ты подписала всё. Через три месяца — решение. «Лишить. Запретить». Ты держала бумагу и не верила. Мама сказала: «Всё. Его больше нет. Для неё — нет». Ты повесила копию в шкатулку. Сверху.'},
+   l:{mood:'relief', t:'«Подаём»', fx:{n:-15}, set:['shram_no_rights'], res:'Ты подписала всё. Через три недели — решение. «Лишить. Запретить». Ты держала бумагу и не верила. Мама сказала: «Всё. Его больше нет. Для неё — нет». Ты убрала копию в шкатулку. Сверху.'},
    r:{mood:'thoughtful', t:'«А если он правда хочет её знать?»', fx:{n:5}, res:'Адвокат посмотрела на тебя долго. «Он хочет её контролировать. Как вас. Это разное». Ты подумала. И подписала. Медленно. Но подписала.', set:['shram_no_rights']}},
 
   {id:'nastya_c18r_open', hero:'nastya', if:'run', chap:'Глава 18 · Последний поезд', tag:'ГЛАВА 18 · ПИТЕР', w:75, who:'У подъезда', av:'🚘', bg:'#e6e0ff',
-   lines:[['{g}','(Бороде, тихо) Слушай сюда. Я сегодня в суде всё сказал. Под протокол. Каждое слово. Ещё одно — и я скажу про тебя. Про машины. Про Казахстан.'],
+   lines:[['{g}','(Бороде, тихо) Слушай сюда. Я в суде всё сказал. Под протокол. Каждое слово. Ещё одно — и я скажу про тебя. Про машины. Про Казахстан.'],
           ['','Борода перестаёт улыбаться.'],
           ['{g}','Передай Шраму: у меня есть за кого огорчаться. Поэтому я с вами — никогда.']],
    l:{mood:'worried', t:'Взять Дэна за руку', fx:{g:10,n:-10}, set:['den_defended'], res:'Борода уехал. Быстро. Дэн стоял, держа тебя за руку. Рука дрожала — у него. Не у тебя. «Поехали домой», — сказал он. «Куда — домой?» Он не ответил. Вы оба думали об этом всю ночь.'},
@@ -9844,11 +9931,13 @@ const STORY = [
   /* ================= ГЛАВА 18 · ПЕРВЫЙ ГОД (прежний сюжет) ================= */
   {id:'night', hero:'nastya', w:76, who:'Май, 03:40 ночи', av:'😭', bg:'#e6e6ff',
    lines:[['','{baby} кричит второй час. Ты не спала двое суток.'],['Ты','(глаза закрываются стоя)'],
-          ['{P1}','(из-за стенки) Давай её сюда. Я покачаю. Иди поспи.','!run&!at_svek'],
+          ['{P1}','(из-за стенки) Давай её сюда. Я покачаю. Иди поспи.','!run&!at_svek&!own_room'],
+          ['{P1}','(из-за стенки) Давай её сюда. Я покачаю. Иди поспи.','run&mom_contact'],
+          ['Свекровь','(в дверях, в халате) Давай мне внучку. Я полжизни её ждала — покачаю.','run&!mom_contact'],
+          ['{g}','(сонно) Дай мне. Я покачаю. Мне к Ашоту только к восьми.','own_room&!den_out'],
+          ['Костя','(только со смены) Дай мне. Я всё равно ещё не сплю.','own_room&den_out'],
           ['Свекровь','(в дверях, в халате) Давай мне внучку. Я покачаю, мне на рынок только к шести.','at_svek&!run'],
-          ['','За стенкой коммуналки соседи стучат по батарее.','run&!spb_own'],
-          ['','За стенкой ворочается бабушка Нина. Она не жалуется. От этого ещё стыднее.','run&spb_own'],
-          ['{g}','(сонно) Дай мне. Я покачаю. Мне на стройку только к восьми.','run']],
+          ['{g}','(сонно) Дай мне. Я покачаю. Мне сегодня никуда не надо.','run']],
    l:{mood:'tired', t:'«Я сама»', fx:{n:15,b:5}, res:'Под утро вы уснули вместе — ты и она, на полу у кроватки.'},
    r:{mood:'tired', t:'Отдать и поспать', fx:{n:-15,p:5}, res:'Ты провалилась в сон, как в яму. Проснулась от тишины и запаха блинов.'}},
 
@@ -9865,30 +9954,32 @@ const STORY = [
    l:{mood:'with_baby', t:'Поблагодарить', fx:{n:10,g:5}, res:'Она показала, как пеленать «конвертиком». У неё получалось за десять секунд.'},
    r:{mood:'thoughtful', t:'«Спасибо, мы сами»', fx:{g:-10,n:5}, res:'Тётя Люба поджала губы, но суп оставила. Ты съела две тарелки, пока никто не видел.'}},
 
-  {id:'nastya_d_lecture2', hero:'nastya', none:['run','own_flat','at_svek'], w:76, who:'Кухня, 7 утра', av:'🗣️', bg:'#ffe0cc',
+  {id:'nastya_d_lecture2', hero:'nastya', none:['run','own_flat','at_svek','own_room'], w:76, who:'Кухня, 7 утра', av:'🗣️', bg:'#ffe0cc',
    lines:[['','{baby} плакала с шести утра. Ты не услышала — уснула в наушниках.'],
           ['{P1}','Я к ней встала. Опять я. А мне на работу через час.'],
           ['{P1}','Я в твоём возрасте уже на двух работах крутилась. А ты даже ночью к своей дочке встать не можешь.']],
    l:{mood:'angry', t:'Огрызнуться: «Я тоже устаю!»', fx:{p:-10,n:5}, res:'Вы поругались так, что {baby} снова проснулась.'},
    r:{mood:'with_baby', t:'Извиниться и забрать {baby:в}', fx:{p:10,b:5,n:5}, res:'Мама устало кивнула и ушла собираться на работу. На пороге обернулась: «Ты справишься».'}},
 
-  {id:'allowance', hero:'nastya', none:['den_out'], w:76, ifnot:'prison', who:'Пришли детские', av:'💳', bg:'#fff0d6',
+  {id:'allowance', hero:'nastya', none:['den_out','run','den_legit','den_vahta','den_defended','den_therapy'], w:76, ifnot:'prison', who:'Пришли детские', av:'💳', bg:'#fff0d6',
    lines:[['Ты','(на карту пришли детские)'],['{g}','займи пятёрку, в пятницу верну'],['{g}','ну чё ты как не родная']],
    l:{mood:'angry', t:'Не давать', fx:{g:-10,b:5}, res:'«Жадина». Вечером он всё-таки купил подгузники — на свои.'},
-   r:{mood:'angry', t:'Дать', fx:{m:-10,g:5}, res:'«Пятёрка» превратилась в новые кроссовки. В пятницу он ничего не вернул.'}},
+   r:{mood:'angry', set:['lent5'], t:'Дать', fx:{m:-10,g:5}, res:'«Пятёрка» превратилась в новые кроссовки. В пятницу он ничего не вернул.'}},
 
   // ПУТЬ 4 · СВАДЬБА: чужие духи
   {id:'nastya_wed_jealous', hero:'nastya', if:'married', post:true, w:76, who:'Три часа ночи', av:'🌹', bg:'#fff0f6',
-   lines:[['','Дэн вернулся в три ночи. От куртки пахнет чужими духами.'],
-          ['{g}','Да это в маршрутке, Насть! Ты чё, совсем?'],
-          ['Ты','(маршрутки в три ночи не ходят. Это знает любой, у кого отчим — водитель маршрутки)'],
-          ['Ты','(в сторис рыжей Алёны — та же куртка)','lake_no'],
+   lines:[['','Дэн вернулся в три ночи. От куртки пахнет чужими духами.','!den_vahta'],
+          ['','Три ночи. Звонок с Ямала — случайный, из кармана. Музыка. Женский смех. Совсем рядом.','den_vahta'],
+          ['{g}','Да это в маршрутке, Насть! Ты чё, совсем?','!den_vahta'],
+          ['{g}','(перезвонил через минуту) Да это повариха, Насть! У бригадира день рождения! Ты чё, совсем?','den_vahta'],
+          ['Ты','(маршрутки в три ночи не ходят. Это знает любой, у кого отчим — водитель маршрутки)','!den_vahta'],
+          ['Ты','(в сторис рыжей Алёны — та же куртка)','lake_no&!den_vahta'],
           ['Ты','(ты вспоминаешь, как Шрам шептался с ним на свадьбе)','shram_guest'],
           ['Ты','(ты уже раз уходила ночевать к маме. Второй раз будет проще)','wed_cracks']],
    l:{mood:'angry', t:'Скандал на весь подъезд', fx:{n:5}, set:['wed_scandal'], res:'Соседи стучали по батарее. Тётя Люба забрала {baby:в} к себе и закрыла дверь.'},
    r:{mood:'thoughtful', t:'«Я тебе верю. Но ещё раз — и всё»', fx:{n:5}, set:['marriage_work'], res:'Он долго молчал. Потом сказал: «Больше не будет». И, кажется, правда.'}},
 
-  {id:'h_letter', hero:'nastya', w:76, if:'prison', who:'Письмо из колонии', av:'✉️', bg:'#f2f2f2',
+  {id:'h_letter', hero:'nastya', w:76, if:'prison', none:['udo_granted','den_out'], who:'Письмо из колонии', av:'✉️', bg:'#f2f2f2',
    lines:[['Письмо','Малая, привет. Как {baby}? Покажи фото, тут все завидуют.'],
           ['Письмо','Я всё понял. Выйду — всё будет по-другому. Работу найду, отвечаю.'],
           ['Письмо','Адвокат говорит, из-за твоих показаний меня по УДО выпустят. Я тебе по жизни должен.','took_blame'],
@@ -9897,29 +9988,29 @@ const STORY = [
    r:{mood:'thoughtful', t:'Отправить фото и деньги', fx:{n:5}, set:['waiting'], res:'Ты распечатала три фотки и купила конверт. На почте женщина в окошке понимающе вздохнула.'}},
 
   // ВЕТКА «шиномонтаж»: своё жильё
-  {id:'nastya_legit_life', hero:'nastya', if:'den_legit', none:['den_still'], w:76, who:'Парк у дома', av:'🏠', bg:'#e6f5e6',
-   lines:[['{g}','Ашот сделал меня старшим. Тридцать пять теперь.'],
-          ['{g}','Шрама, кстати, закрыли. А я — вот он. Спасибо, что тогда не пустила.','den_clean'],
+  {id:'nastya_legit_life', hero:'nastya', if:'den_legit', none:['den_still','den_out','prison','run','den_vahta'], w:76, who:'Парк у дома', av:'🏠', bg:'#e6f5e6',
+   lines:[['{g}','Ашот опять накинул. Сорок теперь. Говорит, скоро бокс мне оставит.'],
+          ['{g}','Если б ты меня тогда к Шраму пустила, я бы сейчас не тут стоял. Спасибо.','den_clean'],
           ['{g}','Короче, я однушку присмотрел. Возле парка. Будем жить втроём. Как люди.'],
           ['{P1}','(вечером, тихо) Насть, подумай. Тебе семнадцать, ему восемнадцать.']],
-   l:{mood:'relief', t:'«Пока поживём у мамы»', fx:{p:10,g:-5}, res:'Дэн кивнул: «Понял. Подожду». И стал откладывать на залог.'},
+   l:{mood:'relief', t:'{?own_room:«Рано. Нам и в комнате хорошо»|«Пока поживём у мамы»}', fx:{p:10,g:-5}, res:'Дэн кивнул: «Понял. Подожду». И стал откладывать на залог.'},
    r:{mood:'happy', t:'«Снимаем!»', fx:{g:10,m:-5,p:-5,n:10}, set:['own_flat'], res:'Однушка с облезлыми обоями и видом на гаражи. Самое красивое место на свете.'}},
 
   /* --- быт: деньги заканчиваются --- */
   {id:'nastya_d_formula', hero:'nastya', w:76, who:'Магазин у дома', av:'🍼', bg:'#ffffff',
-   lines:[['Ты','(смесь закончилась. Молоко пропало ещё на втором месяце)'],
+   lines:[['Ты','(смесь закончилась. Своё молоко пропало ещё зимой)'],
           ['Ты','(в кошельке 300 рублей. до детских — неделя)'],
-          ['Ты','(«пятёрку» Дэн так и не вернул)','!den_out&!prison']],
+          ['Ты','(«пятёрку» Дэн так и не вернул)','lent5']],
    l:{mood:'worried', t:'Попросить у мамы', fx:{p:-5,m:10}, res:'Мама перевела без вопросов. Только вздохнула в трубку так, что лучше бы спросила.'},
    r:{mood:'worried', t:'Взять самую дешёвую', fx:{b:-10}, res:'От дешёвой смеси у {baby:р} пошла сыпь на щёчках. Пришлось всё равно идти к врачу.'}},
 
   {id:'nastya_d_nails', hero:'nastya', none:['lisa_lost','run'], w:76, who:'Лиза', av:'💅', bg:'#ffe6f2',
-   lines:[['{F}','Пошли на ноготочки перед моей днюхой? Я записала нас обеих!'],['Ты','(1 500 — это пачка подгузников)']],
+   lines:[['{F}','Пошли на ноготочки перед выпускным? Я записала нас обеих!'],['Ты','(1 500 — это пачка подгузников)']],
    l:{mood:'lost', t:'Отказаться', fx:{n:10}, res:'«Ну ладно». Лиза пошла одна и прислала фото: розовые, с блёстками. Ты смотрела на свои обгрызенные ногти.'},
-   r:{mood:'happy', t:'Пойти', fx:{m:-5,n:-15}, res:'Час в кресле, кофе и сплетни. Ты впервые за полгода почувствовала себя шестнадцатилетней.'}},
+   r:{mood:'happy', t:'Пойти', fx:{m:-5,n:-15}, res:'Час в кресле, кофе и сплетни. Ты впервые за полгода почувствовала себя просто девчонкой.'}},
 
   {id:'party', hero:'nastya', none:['lisa_lost','run','went_party'], w:76, who:'Переписка с {F:т}', av:'🎉', bg:'#f3e0ff',
-   lines:[['{F}','У меня днюха в субботу! Клуб, все наши!'],['{F}','Ты ж не будешь всю жизнь дома сидеть?'],['Ты','({baby} спит. Первый раз за день.)']],
+   lines:[['{F}','Последний звонок в субботу! Потом клуб, все наши!'],['{F}','Ты ж не будешь всю жизнь дома сидеть?'],['Ты','({baby} спит. Первый раз за день.)']],
    l:{mood:'lost', t:'Остаться дома', fx:{n:10,b:5}, res:'Ты смотрела сторис до двух ночи. Было обидно.'},
    r:{mood:'thoughtful', t:'Оставить {baby:в} с мамой и пойти', fx:{n:-15,p:-10}, res:'Ты протанцевала час и поехала домой. Скучала. По ней.'}},
 
@@ -9929,7 +10020,7 @@ const STORY = [
    l:{mood:'crying', t:'Сходить завтра', fx:{b:10,n:5}, res:'{baby} плакала ровно три секунды. Ты — дольше.'},
    r:{mood:'worried', t:'«Потом»', fx:{b:-10}, res:'Через месяц в поликлинике тебя встретили уже с распечатанным предупреждением.'}},
 
-  {id:'h_visit', hero:'nastya', w:76, if:'waiting', who:'Колония, длительное свидание', av:'⛓️', bg:'#e0e0e0',
+  {id:'h_visit', hero:'nastya', w:76, if:'waiting', none:['udo_granted','den_out'], who:'Колония, длительное свидание', av:'⛓️', bg:'#e0e0e0',
    lines:[['','Три часа на автобусе, досмотр, комната с клеёнкой на столе. {baby} спит у тебя на руках.'],
           ['{g}','Я тут подумал. Давай распишемся. Здесь можно, регистратор приходит.'],['Ты','Прямо тут?'],
           ['{g}','А чё. Платье тебе дадут. Мне — робу поновее.']],
@@ -9937,7 +10028,7 @@ const STORY = [
    r:{mood:'lost', t:'Расписаться', fx:{n:5}, set:['married_prison'], res:'Свадебная фотография: ты, он, решётка и {baby} на руках. Мама её порвала.'}},
 
   // ВЕТКА «без Дэна»: он объявляется сам (если не слышал сердцебиение и рядом нет Кости)
-  {id:'nastya_den_playground', hero:'nastya', if:'den_out', none:['den_heard','kostya','b_playground'], w:76, who:'Детская площадка, май', av:'🛝', bg:'#e6f5e6',
+  {id:'nastya_den_playground', hero:'nastya', if:'den_out', none:['den_heard','kostya','b_playground','route_kostya','shram_knows','den_visits'], w:76, who:'Детская площадка, май', av:'🛝', bg:'#e6f5e6',
    lines:[['','Ты качаешь {baby:в} на качелях. У забора площадки стоит парень в спортивках и не решается зайти.'],
           ['','Это Дэн. Похудел, подстригся, в руках — пакет из «Детского мира».'],
           ['{g}','Привет. Мне мать фотки показывала. Я… можно на неё посмотреть? Просто посмотреть.'],
@@ -9945,7 +10036,7 @@ const STORY = [
    l:{mood:'crying', t:'«Поздно. Уходи»', fx:{n:5}, res:'Он кивнул и ушёл. Пакет оставил на лавке. Там были крошечные кроссовки — такие же, как у него.'},
    r:{mood:'relief', t:'«Смотри. Только не больше пяти минут»', fx:{n:5}, set:['den_visits'], res:'Пять минут превратились в час. Через неделю он пришёл снова — и спросил, можно ли по субботам.'}},
 
-  {id:'nastya_d_vahta', hero:'nastya', none:['den_out','married','prison','run','vahta_signed'], w:76, who:'Кухня, вечер', av:'🚚', bg:'#e0eaf0',
+  {id:'nastya_d_vahta', hero:'nastya', none:['den_out','married','prison','run','vahta_signed','shram_knows'], w:76, who:'Кухня, вечер', av:'🚚', bg:'#e0eaf0',
    lines:[['{g}','Мне вахту предлагают. Север, девяносто тысяч.'],
           ['{g}','Ашот отпустит, обещал место держать.','den_legit'],
           ['{g}','На три месяца. Я ради нас!']],
@@ -9953,8 +10044,9 @@ const STORY = [
    r:{mood:'thoughtful', t:'«Езжай»', fx:{m:20,g:-10,n:10}, res:'Три месяца видеозвонков. Вернулся он с деньгами, обветренным лицом и привычкой молчать по вечерам.'}},
 
   // ---- Игорь ----
-  {id:'nastya_igor2', hero:'nastya', none:['run'], w:76, who:'Твоя комната', av:'🧔', bg:'#e6e6e6',
-   lines:[['','Ты с {baby:т} приехала к маме на выходные.','at_svek&!igor_gone'],
+  {id:'nastya_igor2', hero:'nastya', none:['run','igor_peace','igor_gone'], w:76, who:'Твоя комната', av:'🧔', bg:'#e6e6e6',
+   lines:[['','Вы зашли к маме в гости — через дорогу, в тапках.','own_room&!at_svek'],
+          ['','Ты с {baby:т} приехала к маме на выходные.','at_svek&!igor_gone'],
           ['','Игорь сам, без просьбы, собирает новую кроватку — {baby} из старой уже выросла.'],
           ['{P2}','Дай сюда отвёртку. Не так держишь.'],
           ['{P2}','Слушай… Я тогда зря на тебя наезжал.'],
@@ -9964,7 +10056,7 @@ const STORY = [
    r:{mood:'happy', t:'Обнять его', fx:{p:5}, set:['igor_peace'], res:'Теперь Игорь катает {baby:в} по двору и всем говорит «внучка». Мама плачет от счастья.'}},
 
   // ВЕТКА: ты воевала с Игорем и не помирилась → он уходит
-  {id:'nastya_igor_leave', hero:'nastya', if:'igor_war', none:['igor_peace','at_svek','run'], w:76, who:'Ночь, кухня', av:'🧳', bg:'#e6e6e6',
+  {id:'nastya_igor_leave', hero:'nastya', if:'igor_war', none:['igor_peace','at_svek','run','own_room'], w:76, who:'Ночь, кухня', av:'🧳', bg:'#e6e6e6',
    lines:[['','Ночью ты слышишь, как на кухне ругаются мама и Игорь.'],
           ['Ты','(неделю назад он собирал кроватку. А ты сказала «поздно»)'],
           ['{P2}','Я в этом детском саду жить не нанимался! Её крики, её ребёнок, её «ты мне не отец»!'],
@@ -9974,16 +10066,16 @@ const STORY = [
    r:{mood:'crying', t:'Не выходить из комнаты', fx:{p:-5,n:5}, set:['igor_gone'], res:'Утром Игоря не было. Мама неделю не вставала с дивана.'}},
 
   // ВЕТКА «тюрьма»: ты не ответила на письмо — тётя Люба просит ещё раз
-  {id:'nastya_luba_letter', hero:'nastya', if:'prison', none:['waiting','took_blame','kostya','igor_peace'], w:76, who:'Тётя Люба на пороге', av:'✉️', bg:'#fff3e0',
+  {id:'nastya_luba_letter', hero:'nastya', if:'prison', none:['waiting','took_blame','udo_granted','den_out','kostya','igor_peace'], w:76, who:'Тётя Люба на пороге', av:'✉️', bg:'#fff3e0',
    lines:[['','Тётя Люба пришла без звонка. В руках — пачка писем, перетянутых резинкой.'],
-          ['Свекровь','Он про вас в каждом письме спрашивает. Тебе писать боится — ты ж тогда не ответила.'],
+          ['Свекровь','Он про вас в каждом письме спрашивает. Тебе пишет реже. Боится надоесть. А мне — каждый день.'],
           ['Свекровь','Я не прошу ждать. Его отца я ждала — сама знаешь, чем кончилось. Просто напиши, что дочка растёт.','know_father'],
           ['Свекровь','Я не прошу ждать. Просто напиши, что дочка растёт.','!know_father']],
    l:{mood:'thoughtful', t:'«Не буду, тётя Люба»', fx:{n:5}, res:'Она кивнула, будто знала ответ заранее, и ушла. Письма оставила на тумбочке.'},
    r:{mood:'thoughtful', t:'Написать ему письмо', fx:{n:5}, set:['waiting'], res:'Ты писала до двух ночи. Получилось три страницы — и ни одного слова «люблю». Но ответ пришёл через неделю.'}},
 
   // ВЕТКА «тюрьма + взяла вину»: Дэн выходит раньше
-  {id:'nastya_release', hero:'nastya', if:'took_blame', w:76, who:'Май, у подъезда', av:'🚪', bg:'#e6eef5',
+  {id:'nastya_release', hero:'nastya', all:['took_blame','prison'], none:['shram_knows','den_out'], w:76, who:'Май, у подъезда', av:'🚪', bg:'#e6eef5',
    lines:[['','Дэна отпустили по УДО — помогли твои показания на суде.','!udo_granted'],
           ['','Он стоит у подъезда. Худой, бритый, с пакетом из колонии. В куртке не по погоде.','!udo_granted'],
           ['','Первая неделя на воле. Он стоит у подъезда — побритый, в новой куртке, с пакетом яблок. Мнётся.','udo_granted'],
@@ -9991,7 +10083,7 @@ const STORY = [
           ['{g}','Привет, жена.','married_prison'],
           ['{g}','Можно на неё посмотреть? Я её только на фотках видел.','!udo_granted'],
           ['{g}','Можно я сегодня её уложу? Сам. Я на мамином пледе тренировался.','udo_granted']],
-   l:{mood:'with_baby', t:'«Сначала докажи, что изменился»', fx:{g:-5,n:5}, set:['den_probation'], res:'Он кивнул. Каждый день приходил под окна и просто стоял. Через месяц ты вынесла ему {baby:в}.'},
+   l:{mood:'with_baby', t:'«Сначала докажи, что изменился»', fx:{g:-5,n:5}, set:['den_probation'], res:'Он кивнул. Жил у матери, а к вам приходил каждый день. Сначала стоял под окнами. На пятый день ты вынесла ему {baby:в}. На час.'},
    r:{mood:'love', t:'Впустить его домой', fx:{g:10,p:-10,n:5}, set:['den_home'], res:'Он взял {baby:в} на руки и заплакал. Впервые при тебе.'}},
 
   /* ================= ГЛАВА 18 · новые сцены ================= */
@@ -10004,7 +10096,7 @@ const STORY = [
 
   {id:'nastya_c18_night_think', hero:'nastya', w:77, who:'Ночь, кухня', av:'🌙', bg:'#2a2340',
    lines:[['','Два часа ночи. Она спит. Ты сидишь на кухне с остывшим чаем.'],
-          ['','Ровно год назад ты стояла у окна с тестом в руке. Две полоски. Ты думала — жизнь кончилась.'],
+          ['','Полтора года назад ты стояла у окна с тестом в руке. Две полоски. Ты думала — жизнь кончилась.'],
           ['Ты','(не кончилась. Просто стала другой. Совсем другой)']],
    l:{mood:'thoughtful', t:'Написать письмо себе тогдашней', fx:{n:-10}, res:'Ты написала в заметках: «Насть. Будет страшно. Будет больно. Будет очень смешно. Ты справишься. Она того стоит». Перечитала. Не удалила.'},
    r:{mood:'with_baby', t:'Пойти посмотреть на неё спящую', fx:{n:-10,b:5}, res:'Ты стояла у кроватки минут десять. Она спала попой кверху, как лягушонок. Ты накрыла её одеялом. Она тут же его скинула. Всё как всегда. Всё хорошо.'}},
@@ -10018,7 +10110,7 @@ const STORY = [
    r:{mood:'happy', t:'Научить его готовить', fx:{g:5,n:5}, res:'Вы готовили вместе до одиннадцати. Он записывал в телефон: «лук — сначала. соль — в конце. НЕ УХОДИТЬ ОТ ПЛИТЫ». Через неделю он сделал борщ. Сам. Тётя Люба попробовала и молча налила себе вторую тарелку.'}},
 
   {id:'nastya_c18a_vahta_back', hero:'nastya', all:['den_vahta'], none:['den_out','run','shram_knows','prison'], w:77, who:'Вокзал', av:'🚆', bg:'#e6eef5',
-   lines:[['','Он вернулся с вахты. Обветренный, бородатый, с огромной сумкой. Тянет к ней руки.'],
+   lines:[['','Он вернулся с вахты. На десять дней — потом обратно. Обветренный, бородатый, с огромной сумкой. Тянет к ней руки.'],
           ['','Она смотрит на него. Хмурится. Отворачивается. Утыкается тебе в плечо. И плачет.'],
           ['{g}','(тихо) Она меня не узнаёт. Насть. Она меня не узнаёт.']],
    l:{mood:'with_baby', t:'«Дай ей время. Она привыкнет»', fx:{g:5,n:5}, res:'Три дня она пряталась за тебя. На четвёртый он сел на пол и стал строить башню из кубиков. Молча. Она подползла. Сломала башню. Засмеялась. Он построил снова. К вечеру она спала у него на груди.'},
@@ -10033,16 +10125,16 @@ const STORY = [
 
   {id:'nastya_c18a_anniv', hero:'nastya', if:'married', none:['den_out','run','shram_knows','prison'], w:77, who:'Годовщина', av:'💍', bg:'#fff0f6',
    lines:[['','Год со свадьбы. Ты помнишь столовую, шарики, тётю Любу в люрексе.'],
-          ['{g}','(с Ямала, по видео) Я в календаре отметил! Видишь? Красным! Я не забыл!','den_vahta'],
+          ['{g}','(с Ямала, по видео) Я в календаре отметил! Видишь? Красным! А теперь закрой глаза. И иди открой дверь. Там курьер.','den_vahta'],
           ['{g}','Я тут… это… Короче. Закрой глаза.','!den_vahta'],
           ['Ты','(год. Все говорили — полгода и разбегутся)']],
-   l:{mood:'love', t:'Закрыть глаза и ждать', fx:{g:5,n:-5}, res:'Он надел тебе на палец кольцо. Настоящее. Тонкое, золотое. «В столовой было из ларька. А это — нормальное. Я три месяца откладывал». Ты не сняла его ни разу.'},
-   r:{mood:'love', t:'«Я тоже тебе кое-что приготовила»', fx:{g:5,n:-5}, res:'Ты отдала ему альбом. Год в фотографиях: столовая, роддом, первая улыбка, первая каша на стене. Он листал долго. На последней странице — «Продолжение следует». Он сказал: «Обязательно».'}},
+   l:{mood:'love', t:'Закрыть глаза и ждать', fx:{g:5,n:-5}, res:'{?den_vahta:В коробочке было кольцо.|Он надел тебе на палец кольцо.} Настоящее. Тонкое, золотое. «В столовой было из ларька. А это — нормальное. Я три месяца откладывал». Ты не сняла его ни разу.'},
+   r:{mood:'love', t:'«Я тоже тебе кое-что приготовила»', fx:{g:5,n:-5}, res:'{?den_vahta:Ты показала ему альбом, страницу за страницей, прямо в камеру.|Ты отдала ему альбом.} Год в фотографиях: столовая, роддом, первая улыбка, первая каша на стене. Он смотрел долго. На последней странице — «Продолжение следует». Он сказал: «Обязательно».'}},
 
   {id:'nastya_c18a_cliff', hero:'nastya', none:['den_out','run','shram_knows','prison'], w:78, who:'06:10, звонок в дверь', av:'🚔', bg:'#2a2340',
    lines:[['','Шесть утра. Звонок. Долгий. Требовательный. Так звонят только в одном случае.'],
           ['Полиция','Ковалёв Денис здесь проживает? Откройте. Есть вопросы по ночи с пятницы на субботу.'],
-          ['Полиция','Тему вашего знакомого задержали. С машиной. Он говорит, что был не один.'],
+          ['Полиция','Задержан Артём Гусев, Тёма. Знаете такого? С угнанной машиной. Он говорит, что был не один.'],
           ['','Дэн встаёт с кровати. Смотрит на тебя. Ты смотришь на него.','!den_vahta'],
           ['','Дэн на Ямале. Ты стоишь в дверях одна. С дочкой на руках.','den_vahta']],
    l:{t:'Открыть дверь', fx:{n:15}},
@@ -10051,7 +10143,7 @@ const STORY = [
   /* ---- ГЛАВА 18 · Ж · УДО ---- */
   {id:'nastya_c18j_curfew', hero:'nastya', all:['prison','udo_granted'], none:['den_out','shram_knows'], w:77, who:'22:07', av:'⏰', bg:'#2a2340',
    lines:[['','УДО. Правило одно: в 22:00 — дома. Каждый вечер. Инспектор может позвонить или прийти.'],
-          ['','22:07. Его нет. Телефон — «абонент недоступен».'],
+          ['','22:07. {?den_probation:Он прописан у матери, но сегодня вы все у неё: тётя Люба позвала на ужин. |}Его нет. Телефон — «абонент недоступен».'],
           ['','22:11. Звонок в дверь. Инспектор. «Ковалёв дома?»']],
    l:{mood:'worried', t:'«Он в душе. Сейчас выйдет»', fx:{n:10}, res:'Инспектор постоял, посмотрел на тебя, на дочку. «Пусть завтра отметится». Ушёл. В 22:20 прибежал Дэн — автобус сломался, телефон сел. Ты не стала кричать. Ты просто показала на часы. Он больше ни разу не опоздал.'},
    r:{mood:'determined', t:'«Его нет. Я не знаю, где он»', fx:{n:5,g:-5}, res:'Инспектор записал. Дэн пришёл в 22:25 — автобус сломался. Ему вынесли предупреждение. «Ты меня сдала?» — «Я сказала правду. Ты обещал — в десять дома». Он молчал всю ночь. Утром сказал: «Ты права».'}},
@@ -10061,7 +10153,7 @@ const STORY = [
           ['','Ванночка. Термометр. Он проверяет воду три раза. Локтем, как ты учила.'],
           ['','Она сидит в воде и смотрит на него очень серьёзно. Он — на неё. Кто кого боится — непонятно.']],
    l:{mood:'relief', t:'Оставить их вдвоём', fx:{g:5,n:-10}, res:'Ты стояла за дверью и слушала. Он пел ей. Что-то из блатного, но тихо и почти без слов. Она хлопала по воде. Когда он вынес её в полотенце, у него было мокрое всё. Даже брови. «Мы справились». Справились.'},
-   r:{mood:'thoughtful', t:'Стоять рядом и подсказывать', fx:{g:5,b:5}, res:'«Голову держи. Не так. Вот так». Он слушался. Потом сказал: «Насть. Я в колонии два года слушался. Дай я сам ошибусь». Ты вышла. Он не ошибся.'}},
+   r:{mood:'thoughtful', t:'Стоять рядом и подсказывать', fx:{g:5,b:5}, res:'«Голову держи. Не так. Вот так». Он слушался. Потом сказал: «Насть. Я в колонии только и делал, что слушался. Дай я сам ошибусь». Ты вышла. Он не ошибся.'}},
 
   {id:'nastya_c18j_cliff_udo', hero:'nastya', all:['prison','udo_granted'], none:['den_out','shram_knows'], w:78, who:'Детская площадка', av:'🚘', bg:'#2a2340',
    lines:[['','Площадка. Она в песочнице. Ты на лавке с телефоном.'],
@@ -10073,7 +10165,7 @@ const STORY = [
   /* ---- ГЛАВА 18 · Ж · срок ---- */
   {id:'nastya_c18j_new_colony', hero:'nastya', if:'prison', none:['den_out','shram_knows','udo_granted'], w:77, who:'Письмо из другой колонии', av:'✉️', bg:'#e6e6ee',
    lines:[['Письмо','«Перевели. Тут тихо. Никто ничего не передаёт. Я сплю. Первый раз за год — сплю»'],
-          ['Письмо','«Записался в училище при колонии. Сварщик. Мастер говорит — руки нормальные. Я и не знал»'],
+          ['Письмо','«Меня сразу в цех взяли. Сварщиком, с моим разрядом. Варю ворота. Ворота, Насть. Смешно, да?»'],
           ['Письмо','«Пришли её фото. Где она стоит. Мама сказала — она уже стоит»']],
    l:{mood:'with_baby', t:'Отправить фото и рисунок её рукой', fx:{g:5,n:-5}, res:'Ты обвела её ладошку на листе. Она пыталась съесть фломастер. Ответ пришёл через две недели: «Повесил над шконкой. Мужики спрашивают — чьё. Говорю — дочкино. Завидуют».'},
    r:{mood:'thoughtful', t:'Отправить только фото', fx:{g:5}, res:'Одно фото. Она стоит у дивана, держится одной рукой и смотрит в камеру с видом «ну и что». Ответ: «Вся в тебя. Такой же взгляд, когда я что-то не то сказал».'}},
@@ -10101,10 +10193,10 @@ const STORY = [
 
   {id:'nastya_c18b_den_sat', hero:'nastya', all:['den_out','route_alone','den_visits'], none:['shram_knows'], w:77, who:'Суббота, 18:00', av:'🧢', bg:'#dfe9ff',
    lines:[['','Дэн приводит её обратно. Ровно в шесть. Как по часам. Она — у него на плечах, в мороженом.'],
-          ['{g}','Насть. Она сегодня три шага сделала. Мне. Сама. Я снял, смотри.'],
-          ['','На видео она идёт к нему. Раз. Два. Три. Падает ему в руки. Он кричит так, что голуби взлетают.']],
-   l:{mood:'thoughtful', t:'«Здорово. Скинь мне видео»', fx:{g:5,n:-5}, res:'Он скинул. Ты пересмотрела раз двадцать. Ревновала — немного. Её первые шаги — не тебе. Но ему. И ты подумала: пусть. У неё должно быть что-то своё с отцом.'},
-   r:{mood:'relief', t:'«Останься на ужин. Покажешь ей ещё раз»', fx:{g:5,p:-5}, res:'Он остался. Она пошла — теперь к тебе. Четыре шага. Мама смотрела из кухни и молчала. Потом поставила на стол третью тарелку. Без слов.'}},
+          ['{g}','Насть. Она сегодня побежала! Не пошла — побежала. Я снял, смотри.'],
+          ['','На видео она бежит к нему. Раз. Два. Три. Падает ему в руки. Он кричит так, что голуби взлетают.']],
+   l:{mood:'thoughtful', t:'«Здорово. Скинь мне видео»', fx:{g:5,n:-5}, res:'Он скинул. Ты пересмотрела раз двадцать. Ревновала — немного. Первый раз побежала — не к тебе. К нему. И ты подумала: пусть. У неё должно быть что-то своё с отцом.'},
+   r:{mood:'relief', t:'«Останься на ужин. Покажешь ей ещё раз»', fx:{g:5,p:-5}, res:'Он остался. Она побежала — теперь к тебе. Через весь коридор. Мама смотрела из кухни и молчала. Потом поставила на стол третью тарелку. Без слов.'}},
 
   {id:'nastya_c18b_salon2', hero:'nastya', all:['den_out','route_alone'], none:['shram_knows'], w:77, who:'Салон', av:'💄', bg:'#ffe6f2',
    lines:[['Хозяйка салона','Насть. Я открываю второй салон. На Советской. Мне нужен человек на макияж. Постоянно.'],
@@ -10115,7 +10207,7 @@ const STORY = [
 
   {id:'nastya_c18b_cliff', hero:'nastya', all:['den_out','route_alone'], none:['shram_knows'], w:78, who:'03:12 ночи', av:'🌡️', bg:'#2a2340',
    lines:[['','Три ночи. Она горит. Градусник: 39,8. Ты дала жаропонижающее час назад. Не помогает.'],
-          ['','Мама — на ночной смене. Игоря нет. Ты одна.'],
+          ['','Мама — на ночной смене. Игорь в ночном рейсе. Ты одна.'],
           ['','И вдруг её тело выгибается. Глаза закатываются. Ручки дёргаются.']],
    l:{t:'Звонить 103', fx:{n:20}},
    r:{t:'Звонить Дэну — у него машина друга', fx:{n:20}}},
@@ -10124,42 +10216,44 @@ const STORY = [
   {id:'nastya_c18c_dad_tea', hero:'nastya', all:['den_out','route_kostya'], none:['shram_knows'], w:77, who:'Кухня Тамары Николаевны', av:'🫖', bg:'#efe6d6',
    lines:[['','Его отец приходит по воскресеньям. Пьёт чай. Мало говорит. Каждый раз приносит дочке игрушку.'],
           ['','Костя с ним вежлив. Слишком вежлив. Как с пациентом.'],
-          ['Костя','(ночью, тебе) Я не знаю, что с ним делать. Я двадцать лет его ненавидел. А он — просто старый. И руки у него трясутся.']],
+          ['Костя','(ночью, тебе) Я не знаю, что с ним делать. Я двенадцать лет его ненавидел. А он — просто усталый. И руки у него трясутся.']],
    l:{mood:'thoughtful', t:'«Не надо ничего делать. Просто пей с ним чай»', fx:{n:-10}, res:'Он пил чай. Каждое воскресенье. Через месяц отец рассказал, почему ушёл. Костя слушал молча. Потом сказал: «Я понял». Не «я простил». «Я понял». Это было больше.'},
-   r:{mood:'thoughtful', t:'«Спроси его прямо — почему»', fx:{n:5}, res:'Костя спросил. При тебе. Отец долго молчал. Потом сказал: «Испугался. Тебе было восемь. Мне — двадцать восемь. А я был трусливей, чем ты сейчас». Костя кивнул. Встал. Налил ему ещё чаю.'}},
+   r:{mood:'thoughtful', t:'«Спроси его прямо — почему»', fx:{n:5}, res:'Костя спросил. При тебе. Отец долго молчал. Потом сказал: «Испугался. Тебе было восемь. Мне — тридцать пять. А я был трусливей, чем ты сейчас». Костя кивнул. Встал. Налил ему ещё чаю.'}},
 
   {id:'nastya_c18c_tamara', hero:'nastya', all:['den_out','route_kostya'], none:['shram_knows'], w:77, who:'Пироги', av:'🥧', bg:'#fff3d6',
    lines:[['Мама Кости','Настя. Иди сюда. Руки помой. Будем тесто ставить.'],
-          ['Мама Кости','Константин любит с капустой. Его отец тоже любил. Я двадцать лет не пекла с капустой.'],
+          ['Мама Кости','Константин любит с капустой. Его отец тоже любил. Я двенадцать лет не пекла с капустой.'],
           ['Мама Кости','А теперь — научу тебя. Чтоб умела. Мало ли.']],
    l:{mood:'happy', t:'«Научите»', fx:{n:-10,p:5}, res:'Тесто, капуста, яйцо. Она хлопала тебя по рукам: «Не мни! Нежно!» К вечеру — гора пирогов. Костя пришёл со смены, откусил и замер. «Мам, это… как тогда». Она сказала: «Это Настя». Он посмотрел на тебя так, что ты покраснела.'},
    r:{mood:'thoughtful', t:'«А можно с яблоками? Он мне говорил»', fx:{n:-5}, res:'Она подняла брови. «Говорил? Про яблоки?» — «Говорил, что вы пекли ему на день рождения. Каждый год. До восьми лет». Она отвернулась. Достала яблоки. Пекли молча. Вкусно.'}},
 
   {id:'nastya_c18c_cliff', hero:'nastya', all:['den_out','route_kostya'], none:['shram_knows'], w:78, who:'Крыша', av:'🚁', bg:'#2a2340',
    lines:[['','Крыша вашего дома. Он привёл тебя сюда ночью. Город внизу. Над вами — вертолёт санавиации. Мигает огнями.'],
-          ['Костя','Они позвонили. Самара. Место освобождается не через год. Сейчас. Ответ — до понедельника.'],
+          ['Костя','Они позвонили. Самара. Место освобождается не через год. Сейчас. Ответ — до понедельника.','kostya_samara'],
+          ['Костя','Они опять позвонили. Самара. Я же отказался. А они держат место. Последний раз — до понедельника.','!kostya_samara'],
           ['Костя','Насть. Я не поеду без вас. Но я должен спросить по-честному. Поедешь со мной? Сейчас?']],
    l:{t:'Взять его за руку', fx:{n:15}},
    r:{t:'Смотреть на вертолёт', fx:{n:15}}},
 
   /* ---- ГЛАВА 18 · Г · чужая кровь ---- */
   {id:'nastya_c18g_exam', hero:'nastya', if:'shram_knows', w:77, who:'Экзамен', av:'📝', bg:'#e6eef5',
-   lines:[['','Экстернат. Последний экзамен. Математика. Ты не решала уравнения с тех пор, как узнала про две полоски.'],
+   lines:[['','Экстернат. Последний экзамен. Математика. Единственный предмет, которого ты никогда не боялась.'],
           ['','Вопрос пятый. Задача про вероятность. Ты смеёшься вслух. Экзаменатор смотрит строго.'],
           ['Ты','(вероятность. Ну да. Ты в ней специалист)']],
    l:{mood:'happy', t:'Решить всё до конца', fx:{n:10,p:5}, res:'Ты сидела до последней минуты. Через неделю — результат. Четыре. Аттестат. Твой. Мама вставила его в рамку. Рядом с её фото на выписке.'},
    r:{mood:'happy', t:'Решить что можешь и сдать раньше', fx:{n:-5}, res:'Три. Но — аттестат. Ты вышла и позвонила маме: «Я закончила школу». Мама молчала секунду. Потом сказала: «Я знала». И заплакала. А ты — нет. Ты улыбалась.'}},
 
   {id:'nastya_c18g_den_adopt', hero:'nastya', if:'shram_knows', none:['den_out','prison'], w:77, who:'Кухня, ночь', av:'📄', bg:'#e6e6ee',
-   lines:[['{g}','Насть. Адвокат сказала: раз его лишили — я могу её удочерить. По-настоящему. Чтоб в свидетельстве — я.'],
-          ['{g}','Ковалёва. Ну, если ты не против. И отчество — Денисовна.'],
-          ['Ты','(в графе «отец» — прочерк. Год. Он хочет его заполнить)']],
+   lines:[['{g}','Насть. Адвокат сказала: запись в ЗАГСе ещё можно оспорить. А если через суд закрепить — уже никто и никогда.'],
+          ['{g}','Ковалёва. Денисовна. Насовсем. Ну, если ты не против.'],
+          ['Ты','(в свидетельстве он уже есть. Он хочет, чтобы это нельзя было отнять)']],
    l:{mood:'relief', t:'«Подаём»', fx:{g:5,n:-10}, set:['den_choose_g','g_adopt'], res:'Ты кивнула. Он выдохнул, будто держал воздух год. Утром вы пошли к адвокату. Он нёс её на руках и всю дорогу говорил: «Ковалёва. Денисовна. Слышишь, как звучит?» Она не слышала. Она грызла его капюшон.'},
    r:{mood:'thoughtful', t:'«Давай после суда. Пусть всё уляжется»', fx:{g:-5,n:5}, res:'Он кивнул. «После суда». Не обиделся. Но ты видела — он сложил бумагу пополам и положил в паспорт. Носил с собой. На всякий случай.'}},
 
   {id:'nastya_c18g_grandma', hero:'nastya', if:'shram_knows', w:77, who:'Скамейка у подъезда', av:'👩', bg:'#efe6d6',
    lines:[['Мать Шрама','Здравствуй. Я не надолго. Я ничего не прошу.'],
-          ['Мать Шрама','Я вязала. Вот. Носочки. Я не знаю размер. Я на глаз.'],
+          ['Мать Шрама','Я вязала. Вот. Носочки. Я не знаю размер. Я на глаз.','!shram_mom_ally'],
+          ['Мать Шрама','Те носочки, наверное, уже малы. Я новые связала. На глаз.','shram_mom_ally'],
           ['','Она смотрит на коляску. Не подходит. Боится, что ты прогонишь.']],
    l:{mood:'thoughtful', t:'Дать ей подержать внучку', fx:{n:-10}, set:['g_grandma'], res:'Она взяла её так бережно, будто та стеклянная. Плакала молча. Сказала: «У неё мои уши. Не его. Мои». Ты разрешила ей приходить по средам. На лавку. При тебе.'},
    r:{mood:'thoughtful', t:'Взять носочки и поблагодарить', fx:{n:5}, res:'Она кивнула. Поняла. «Спасибо, что не прогнала». Ушла, не оглядываясь. Носочки были ровно по размеру.'}},
@@ -10172,8 +10266,9 @@ const STORY = [
    r:{t:'Спрятать конверт в сумку', fx:{n:15}}},
 
   /* ---- ГЛАВА 18 · Питер · последние дни в Сызрани ---- */
-  {id:'nastya_c18r_mom', hero:'nastya', if:'run', w:77, who:'Кухня мамы', av:'🥟', bg:'#fff3d6',
-   lines:[['{P1}','Билеты у вас на пятницу. Я видела. На холодильнике.'],
+  {id:'nastya_c18r_mom', hero:'nastya', if:'run', w:77, who:'{?mom_contact:Кухня мамы|Мама пришла сама}', av:'🥟', bg:'#fff3d6',
+   lines:[['','Мама узнала от бабы Шуры, что вы в городе. Пришла к тёте Любе сама. Стоит на кухне, не раздевается.','!mom_contact'],
+          ['{P1}','Билеты у вас на пятницу. {?mom_contact:Я видела. На холодильнике.|Мне Люба сказала.}'],
           ['{P1}','Я не буду просить остаться. Я просила один раз, ты сбежала. Больше не буду.'],
           ['{P1}','Просто… звони. Не раз в месяц. Каждый день. Можно?']],
    l:{mood:'love', t:'Обнять маму', fx:{p:15,n:-10}, set:['mom_contact'], res:'Ты обняла её. Она пахла тестом и лаком для волос. Как в детстве. «Каждый день, мам. По видео. Чтоб ты её видела». Мама кивнула и стала лепить пельмени. Тебе в дорогу. Триста штук.'},
@@ -10201,19 +10296,19 @@ const STORY = [
           ['Ты','(он был дома. Всю ночь. У неё резались зубы, он ходил с ней по коридору до пяти)','den_defended'],
           ['Ты','(в ту ночь он ушёл «на час». Вернулся в четыре. Ты не спросила, где был)','!den_defended'],
           ['','Дэн стоит за спиной полицейского. Молчит. Не подсказывает.']],
-   l:{mood:'worried', t:'Рассказать всё, как было', fx:{n:10,g:-5}, res:'Ты рассказала. Ровно то, что знала. Полицейский записывал долго. Дэна увезли «побеседовать». Вернулся к вечеру. Сел на пол в коридоре. «Тема всё на себя взял. Сказал — один был». Посмотрел на тебя. «Спасибо, что не врала. Я бы не смог потом смотреть тебе в глаза».'},
+   l:{mood:'worried', t:'Рассказать всё, как было', fx:{n:10,g:-5}, res:'Ты рассказала. Ровно то, что знала. Полицейский записывал долго. Дэна увезли «побеседовать». Вернулся к вечеру. Сел на пол в коридоре. «Тёма всё на себя взял. Сказал — один был». Посмотрел на тебя. «Спасибо, что не врала. Я бы не смог потом смотреть тебе в глаза».'},
    r:{mood:'determined', t:'«Он был дома. Всю ночь»', fx:{n:5,g:5}, set:['alibi_lie'], res:'Полицейский посмотрел на тебя долго. «Распишитесь». Ты расписалась. Рука не дрожала. Когда дверь закрылась, Дэн сказал: «Спасибо». Ты не спросила — за что именно. Ты боялась ответа.'}},
 
   {id:'nastya_c19a_open_vahta', hero:'nastya', all:['den_vahta'], none:['den_out','run','shram_knows','prison'], chap:'Глава 19 · Алиби', tag:'ГЛАВА 19', w:79, who:'Прихожая, 06:15', av:'🚔', bg:'#e6eef5',
    lines:[['Полиция','Где был Ковалёв в ночь с пятницы на субботу?'],
-          ['Ты','На Ямале. Третий месяц. Вот видеозвонок в ту ночь — в 02:14. Вот табель с вахты. Хотите — звоните бригадиру.'],
+          ['Ты','На Ямале. Вторая вахта. Вот видеозвонок в ту ночь — в 02:14. Вот табель с вахты. Хотите — звоните бригадиру.'],
           ['','Полицейский листает твой телефон. Видит: Дэн в каске, в снегу, машет дочке. Время — 02:14.']],
    l:{mood:'thoughtful', t:'«Ещё вопросы?»', fx:{n:-10,g:5}, res:'Вопросов не было. Полицейский извинился — неловко, как школьник. Ты закрыла дверь и позвонила Дэну. Он долго молчал. Потом сказал: «Если б я остался — я бы был с ними в ту ночь. Я знаю. Вахта меня спасла». Ты сказала: «Не вахта. Ты сам».'},
-   r:{mood:'worried', t:'Позвонить Дэну при полицейском', fx:{n:-5,g:5}, res:'Ты набрала. Дэн ответил из вагончика, сонный. Увидел полицию. Побелел. Потом всё понял. Сказал полицейскому: «Я тут. Записывайте. Тему знаю. С марта не виделись». Полицейский кивнул и ушёл. Дэн смотрел на тебя через экран. «Ты меня защищаешь. Опять».'}},
+   r:{mood:'worried', t:'Позвонить Дэну при полицейском', fx:{n:-5,g:5}, res:'Ты набрала. Дэн ответил из вагончика, сонный. Увидел полицию. Побелел. Потом всё понял. Сказал полицейскому: «Я тут. Записывайте. Тёму знаю. С марта не виделись». Полицейский кивнул и ушёл. Дэн смотрел на тебя через экран. «Ты меня защищаешь. Опять».'}},
 
   {id:'nastya_c19j_open_udo', hero:'nastya', all:['prison','udo_granted'], none:['den_out','shram_knows'], chap:'Глава 19 · Шрам', tag:'ГЛАВА 19', w:79, who:'Детская площадка', av:'😈', bg:'#2a2340',
    lines:[['Шрам','(из окна машины) Да не дёргайся ты. Я ж не к тебе.'],
-          ['Шрам','Передай мужу: вечером заеду. Поговорить. По-братски. Я ему два года передачки слал, между прочим.'],
+          ['Шрам','Передай мужу: вечером заеду. Поговорить. По-братски. Я ему весь срок передачки слал, между прочим.'],
           ['Шрам','А малая — красивая. Повезло ему. Береги её.'],
           ['','Стекло поднимается. Машина уезжает медленно. Не торопясь.']],
    l:{mood:'worried', t:'Рассказать Дэну всё', fx:{n:10,g:5}, res:'Ты рассказала. Дословно. Про «береги её» — тоже. Дэн слушал и не моргал. Потом сказал: «Пусть приезжает. Я выйду». Ты не знала, что это значит. Он, кажется, тоже.'},
@@ -10264,7 +10359,8 @@ const STORY = [
 
   // Дэн вышел → прошлое стучится в дверь
   {id:'nastya_relapse_test', hero:'nastya', any:['den_home','den_probation'], w:76, who:'Вечер, у подъезда', av:'🚘', bg:'#e6e0ff',
-   lines:[['','У подъезда тормозит чёрная машина. Из неё вылезает Шрам. Он вышел раньше Дэна.'],
+   lines:[['','Вечер. Он приехал, как и обещал. Чёрная машина тормозит у самого подъезда. Из неё вылезает Шрам.','udo_granted'],
+          ['','У подъезда тормозит чёрная машина. Из неё вылезает Шрам. Он вышел раньше Дэна.','!udo_granted'],
           ['Шрам','С возвращением, брат. Есть тема. Как раньше.'],
           ['Шрам','И нос я тебе простил, видишь какой я добрый.','den_violent'],
           ['','Дэн смотрит на тебя. Ты держишь {baby:в} на руках.'],
@@ -10273,7 +10369,7 @@ const STORY = [
    r:{mood:'determined', t:'Встать между ними: «Он больше не с вами»', fx:{n:10,g:5}, set:['den_defended'], res:'Шрам засмеялся, но уехал. Дэн долго смотрел ему вслед. Потом взял тебя за руку.'}},
 
   // ВЕТКА «одна»: Костя
-  {id:'nastya_kostya2', hero:'nastya', if:'kostya', any:['den_out','prison'], none:['den_home','den_probation','den_visits','married_prison'], w:78, who:'Вечер, кухня', av:'🚑', bg:'#e0f5f0',
+  {id:'nastya_kostya2', hero:'nastya', if:'kostya', any:['den_out','prison'], none:['den_home','den_probation','den_visits','married_prison','route_kostya','kostya_yes','udo_granted','udo2'], w:78, who:'Вечер, кухня', av:'🚑', bg:'#e0f5f0',
    lines:[['','Костя заходит после смены — с пачкой подгузников и шоколадкой для тебя.'],
           ['Костя','У неё зубы режутся. Вот гель, он нормальный, не развод.'],
           ['Костя','Насть… я бы хотел быть рядом. С вами обеими. Если ты не против.'],
@@ -10283,7 +10379,7 @@ const STORY = [
    r:{mood:'relief', t:'«Давай попробуем»', fx:{n:-10,b:5,p:5}, set:['kostya_yes'], res:'В ту ночь ты впервые за год уснула спокойно.'}},
 
   // ПУТЬ 4 · СВАДЬБА: вахта
-  {id:'nastya_wed_vahta', hero:'nastya', if:'married', none:['vahta_signed'], w:78, who:'Кухня, вечер', av:'🚚', bg:'#e0eaf0',
+  {id:'nastya_wed_vahta', hero:'nastya', if:'married', none:['vahta_signed','den_out','prison','run'], w:78, who:'Кухня, вечер', av:'🚚', bg:'#e0eaf0',
    lines:[['Ты','(после той ночи с чужими духами вы почти не разговариваете)','wed_scandal'],
           ['{g}','Мне вахту предлагают. Ямал, три месяца. Сто двадцать тысяч.'],
           ['{g}','Мамкин кредит закроем, на своё жильё отложим.','wed_big'],
@@ -10299,7 +10395,7 @@ const STORY = [
           ['Ты','(ты так и хочешь домой — с самой выписки)','homesick'],
           ['{g}','Решай ты. Я поеду, куда ты скажешь.']],
    l:{mood:'with_baby', t:'Вернуться домой', fx:{p:5,n:5}, set:['run_back'], res:'Плацкарт, верхняя полка, дочка спит у тебя на груди. Сызрань встретила дождём и мамиными пирожками.'},
-   r:{mood:'determined', t:'Остаться в Питере', fx:{g:5,n:5}, set:['run_stay'], res:'Ты подала документы в питерский колледж — на визажиста. Дэн устроился в автосервис — уже официально.'}},
+   r:{mood:'determined', t:'Остаться в Питере', fx:{g:5,n:5}, set:['run_stay'], res:'Ты подала документы в питерский колледж — на визажиста. Дэна в пекарне сделали старшим — уже официально, с трудовой.'}},
 
   /* ================= ГЛАВА 19 · общие сцены ================= */
   {id:'nastya_c19_bite', hero:'nastya', w:80, who:'Песочница', av:'🦷', bg:'#fff3d6',
@@ -10331,7 +10427,7 @@ const STORY = [
    r:{mood:'with_baby', t:'Сфотографировать и уйти', fx:{n:5}, res:'Ты сфотографировала его на телефон. Купила подгузники. Дома показала фото дочке: «Красивое?» Она ткнула пальцем в экран: «Дай». Не дам, малая. Даже себе пока не дам. Но когда-нибудь.'}},
 
   {id:'nastya_c19_lisa_go', hero:'nastya', none:['lisa_lost','run'], w:84, who:'Лиза', av:'🎒', bg:'#ffe6f2',
-   lines:[['{F}','Насть. Я поступила. В Казань. На журфак. Бюджет. Уезжаю через месяц.'],
+   lines:[['{F}','Насть. Я поступила. В Казань. {?shram_knows:На педагогический, на математику|На журфак}. Бюджет. Уезжаю через месяц.'],
           ['{F}','Я так долго не решалась тебе сказать. Как будто я тебя бросаю.'],
           ['Ты','(Лиза. Которая держала тебя за руку у кабинета гинеколога. Которая прогуливала, чтобы посидеть с дочкой)']],
    l:{mood:'crying', t:'«Ты меня не бросаешь. Ты летишь»', fx:{n:-10}, res:'Вы ревели обе. Потом пошли на набережную и ели мороженое, как в девятом классе. Лиза взяла с тебя слово: «Летом — ко мне. С малой. Покажу Казань». Ты дала слово. Ты собиралась его сдержать.'},
@@ -10356,7 +10452,7 @@ const STORY = [
    lines:[['Свекровь','Я к сестре в деревню. Насовсем. Дом там, огород, куры. А мне — шестьдесят скоро.'],
           ['Свекровь','Квартиру — вам. Не продавать. Внучке. Я так решила. Не спорь.'],
           ['','Она кладёт на стол ключи. С брелоком-иконкой.']],
-   l:{mood:'happy', t:'Взять ключи', fx:{g:5,n:-10,p:-5}, set:['own_flat'], res:'Ты взяла. Тётя Люба кивнула и пошла собирать сумки. Дэн три дня клеил обои в комнате, где вырос. Розовые. «Для неё». Тётя Люба уехала с рассадой и двумя котами. Звонила каждый вечер.'},
+   l:{mood:'happy', t:'Взять ключи', fx:{g:5,n:-10,p:-5}, set:['own_flat','luba_flat'], res:'Ты взяла. Тётя Люба кивнула и пошла собирать сумки. Дэн три дня клеил обои в комнате, где вырос. Розовые. «Для неё». Тётя Люба уехала с рассадой и двумя котами. Звонила каждый вечер.'},
    r:{mood:'thoughtful', t:'«А вы? Вам же одной там»', fx:{p:5}, res:'«Я там не одна. Я там — с сестрой и курами». Она засмеялась. Ключи всё равно оставила. «Подумайте. Ключи не убегут». Вы думали месяц. Потом переехали. Без обоев. Пока.', set:['own_flat']}},
 
   {id:'nastya_c19a_cliff', hero:'nastya', none:['den_out','run','shram_knows','prison','den_vahta'], w:85, who:'02:40 ночи', av:'📵', bg:'#2a2340',
@@ -10367,7 +10463,7 @@ const STORY = [
    r:{t:'Сесть у окна и ждать', fx:{n:15}}},
 
   {id:'nastya_c19a_cliff_vahta', hero:'nastya', all:['den_vahta'], none:['den_out','run','shram_knows','prison'], w:85, who:'Видеозвонок', av:'❄️', bg:'#2a2340',
-   lines:[['{g}','(связь рвётся) Насть… Буран. Вертолёт отменили. Дорогу замело.'],
+   lines:[['{g}','(связь рвётся) Насть… Туман третий день. Вертолёт отменили. Дорогу размыло.'],
           ['{g}','Я на её день рождения… не успеваю. Насть, я не успеваю. Я год ждал этого дня.'],
           ['','Экран замирает. Его лицо — квадратиками. Звонок обрывается.']],
    l:{t:'Перезвонить', fx:{n:15}},
@@ -10377,7 +10473,7 @@ const STORY = [
   {id:'nastya_c19j_floor', hero:'nastya', all:['prison','udo2'], none:['den_out','shram_knows'], w:81, who:'Первая ночь дома', av:'🛏️', bg:'#2a2340',
    lines:[['','Первая ночь. Ты просыпаешься в три. Его нет в кровати.'],
           ['','Он спит на полу. У кроватки. На куртке. Свернувшись.'],
-          ['{g}','(не открывая глаз) Не могу на мягком. Два года. И… я хочу слышать, как она дышит.']],
+          ['{g}','(не открывая глаз) Не могу на мягком. Отвык. И… я хочу слышать, как она дышит.']],
    l:{mood:'love', t:'Лечь рядом с ним на пол', fx:{g:5,n:-10}, res:'Ты взяла одеяло и легла рядом. На полу. Он удивился. Потом обнял тебя. Вы спали втроём — двое на полу, одна в кроватке. Через неделю он перебрался на диван. Через две — в кровать.'},
    r:{mood:'love', t:'Укрыть его одеялом', fx:{g:5,n:-5}, res:'Ты укрыла его. Он что-то пробормотал. Ты легла обратно. Слушала, как дышат они оба. Он — тяжело. Она — тихо. Сегодня в этом доме было три человека. Впервые.'}},
 
@@ -10385,7 +10481,7 @@ const STORY = [
    lines:[['','Пятнадцать минут разговора. Раз в неделю. Ты включаешь громкую связь.'],
           ['{g}','Малая? Это папа. Па-па. Скажи «па-па».'],
           ['','Она смотрит на телефон. Хмурится. И вдруг: «Па. Па-па». Тишина в трубке.']],
-   l:{mood:'thoughtful', t:'«Ты слышал?»', fx:{g:5,n:-10}, res:'«Слышал». Голос — чужой. Сдавленный. «Насть, я… мне тут нельзя. Мужики смотрят». Он отключился раньше. Тётя Люба сказала потом: он писал ей, что ревел всю ночь. И что это была лучшая ночь за два года.'},
+   l:{mood:'thoughtful', t:'«Ты слышал?»', fx:{g:5,n:-10}, res:'«Слышал». Голос — чужой. Сдавленный. «Насть, я… мне тут нельзя. Мужики смотрят». Он отключился раньше. Тётя Люба сказала потом: он писал ей, что ревел всю ночь. И что это была лучшая ночь за весь срок.'},
    r:{mood:'happy', t:'Записать и отправить тёте Любе', fx:{g:5,p:5}, res:'Ты записала. «Па-па». Тётя Люба показала на свидании. Он смотрел запись двадцать раз. Охранник не торопил. Охранник, говорят, тоже отец.'}},
 
   {id:'nastya_c19j_cliff_out', hero:'nastya', all:['prison'], any:['udo_granted','udo2'], none:['den_out','shram_knows'], w:85, who:'Звонок, 21:40', av:'📋', bg:'#2a2340',
@@ -10411,14 +10507,14 @@ const STORY = [
    r:{mood:'thoughtful', t:'«Спасибо. Мне домой»', fx:{n:5}, res:'Он кивнул. «Понял». Отдал тебе кофе. «Это всё равно твой». Ты пила его в автобусе. Тёплый. Сладкий. Ты подумала: может, потом. Когда-нибудь. Не сейчас.'}},
 
   {id:'nastya_c19b_den_talk', hero:'nastya', all:['den_out','route_alone','den_visits'], none:['shram_knows'], w:82, who:'Лавка у подъезда', av:'🧢', bg:'#dfe9ff',
-   lines:[['{g}','Насть. После больницы я всё думаю. Я хочу больше. Не субботу. Хочу забирать её из садика. Водить к врачу.'],
+   lines:[['{g}','Насть. После больницы я всё думаю. Я хочу больше. Не субботу. Хочу забирать её из яслей, когда пойдёт. Водить к врачу.'],
           ['{g}','Я не прошу вернуться к тебе. Я понимаю. Я прошу — быть отцом. Нормальным. Не воскресным.']],
-   l:{mood:'happy', t:'«Садик — твой. Вторник и четверг»', fx:{g:5,n:-5}, set:['den_more'], res:'Он записал в телефон. «Вторник. Четверг». Через месяц воспитательница сказала: «Ваш муж — самый пунктуальный папа в группе». Ты не поправила. Опять.'},
+   l:{mood:'happy', t:'«Ясли — твои. Вторник и четверг»', fx:{g:5,n:-5}, set:['den_more'], res:'Он записал в телефон. «Вторник. Четверг». Осенью воспитательница сказала: «Ваш муж — самый пунктуальный папа в группе». Ты не поправила. Опять.'},
    r:{mood:'thoughtful', t:'«Давай не торопиться»', fx:{n:5}, res:'Он кивнул. Не спорил. «Я подожду. Я теперь умею ждать». И правда — ждал. Каждую субботу. Ровно в десять. Ни разу не опоздал.'}},
 
   {id:'nastya_c19b_cliff', hero:'nastya', all:['den_out','route_alone'], none:['shram_knows'], w:85, who:'Кухня, вечер', av:'🧪', bg:'#2a2340',
    lines:[['','Мама сидит на кухне. Перед ней — тест. Две полоски. Ты смотришь на тест. На маму. На тест.'],
-          ['{P1}','Насть. Мне сорок один. Я… Я сама не знаю, как это.'],
+          ['{P1}','Насть. Мне сорок. Я… Я сама не знаю, как это.'],
           ['{P1}','Игорь ещё не знает. Я сначала — тебе. Ты у нас теперь… специалист.','!igor_gone'],
           ['{P1}','И Игоря нет. Ушёл — и вот. Подарок на прощание.','igor_gone']],
    l:{t:'Сесть рядом с мамой', fx:{n:20}},
@@ -10430,7 +10526,7 @@ const STORY = [
           ['{P1}','(подписывает маркером) «Детское. Хрупкое. Настино — не выбрасывать». Голос ровный. Руки — нет.'],
           ['{P1}','Полтора часа. Это не край света. Я буду приезжать. Каждые выходные. Ты меня ещё прогонять будешь.']],
    l:{mood:'love', t:'Обнять маму среди коробок', fx:{p:10,n:-10}, res:'Вы сидели на полу среди коробок. Мама гладила тебя по голове, как маленькую. «Я так боялась, что ты останешься одна. А ты — уезжаешь. С мужчиной, который тебя любит. Я — счастлива. Просто плачу». Ты знала.'},
-   r:{mood:'love', t:'Отдать маме ключи от старой комнаты', fx:{p:5,n:-5}, res:'Ты положила ключи ей в ладонь. «Комната — твоя. Сделай там мастерскую. Ты же хотела шить». Мама посмотрела на ключи. Потом на тебя. «Откуда ты помнишь? Я это в восемьдесят девятом хотела». Ты помнила.'}},
+   r:{mood:'love', t:'Отдать маме ключи от старой комнаты', fx:{p:5,n:-5}, res:'Ты положила ключи ей в ладонь. «Комната — твоя. Сделай там мастерскую. Ты же хотела шить». Мама посмотрела на ключи. Потом на тебя. «Откуда ты помнишь? Я это в девятом классе хотела». Ты помнила.'}},
 
   {id:'nastya_c19c_den', hero:'nastya', all:['den_out','route_kostya'], none:['shram_knows'], w:82, who:'Суббота', av:'🧢', bg:'#dfe9ff',
    lines:[['{g}','Значит, Самара. Или он улетает. Неважно. Я понял.'],
@@ -10442,7 +10538,7 @@ const STORY = [
   {id:'nastya_c19c_cliff_yes', hero:'nastya', all:['den_out','route_kostya'], none:['shram_knows','c_wait'], w:85, who:'Набережная, закат', av:'💍', bg:'#2a2340',
    lines:[['','Набережная. Закат. Она спит в коляске. Костя странно молчит весь вечер.'],
           ['','Он останавливается. Опускается на одно колено. Прямо на мокрый асфальт.'],
-          ['Костя','Насть. Я не умею красиво. Я фельдшер. Я умею — когда плохо. А я хочу — когда хорошо. Всегда. С вами.']],
+          ['Костя','Насть. Я уже спрашивал. В суде и в больнице. Оба раза — когда плохо. Я фельдшер, я по-другому не умею. А хочу — когда хорошо. Вот сейчас.']],
    l:{t:'Закрыть лицо руками', fx:{n:15}},
    r:{t:'Посмотреть на коляску', fx:{n:15}}},
 
@@ -10497,7 +10593,7 @@ const STORY = [
   /* ---- ГЛАВА 19 · Питер ---- */
   {id:'nastya_c19r_stay_life', hero:'nastya', all:['run','run_stay'], w:83, who:'Колледж', av:'🎨', bg:'#ffe6f2',
    lines:[['','Питерский колледж. Визаж. Первая пара. Ты — самая младшая. И единственная с ребёнком.'],
-          ['','Преподавательница смотрит твоё портфолио — фото со свадеб в Сызрани.'],
+          ['','Преподавательница смотрит твоё портфолио — фото подруг, соседок и Малики перед праздником.'],
           ['','«Это ты делала? Сама? Без курсов?» Ты киваешь. «Тогда что ты тут забыла? Иди сразу на второй курс»']],
    l:{mood:'happy', t:'«Я хочу с самого начала»', fx:{n:-5,p:5}, res:'Она подняла бровь. «Почему?» — «Потому что я всё в жизни начала с середины. Хоть что-то — с начала». Она засмеялась и записала тебя в старосты.'},
    r:{mood:'tired', t:'«На второй. У меня мало времени»', fx:{n:5,m:5}, res:'Второй курс. Через год — диплом. Ты учила по ночам, красила по выходным. Дэн забирал дочку из ясель. По вечерам вы падали оба. Но в одном городе. В своём.'}},
@@ -10518,8 +10614,8 @@ const STORY = [
 
   {id:'nastya_c19r_cliff', hero:'nastya', if:'run', w:85, who:'Телефон', av:'📱', bg:'#2a2340',
    lines:[['{P1}','(голосовое) Насть. Я купила билет. На её день рождения. В Питер. С Игорем. Не отговаривай.','mom_contact&!run_back'],
-          ['{g}','Насть. Мне питерский шеф звонил. Говорит — место держит. Мастером. Сто тысяч. Если вернусь.','run_back'],
-          ['','Сообщение. С маминого номера. Первое за полгода. Два слова: «Как она?»','!mom_contact'],
+          ['{g}','Насть. Мне питерский шеф звонил. Говорит — место держит. Старшим пекарем. Сто тысяч. Если вернусь.','run_back'],
+          ['','Сообщение. С маминого номера. Первое с того вокзала. Два слова: «Как она?»','!mom_contact'],
           ['','Ты смотришь на экран. Неделя до дня рождения.']],
    l:{t:'Прочитать ещё раз', fx:{n:15}},
    r:{t:'Отложить телефон', fx:{n:10}}},
@@ -10534,20 +10630,20 @@ const STORY = [
    l:{mood:'love', t:'Обнять его', fx:{g:5,n:-10}, res:'Ты обняла. Крепко. Он стоял, не опуская ношу, и дышал тебе в макушку. «Всё. Я дома». Ты очень хотела, чтобы это было правдой. Навсегда.'},
    r:{mood:'determined', t:'«Или мы, или они. Без “последних разов”»', fx:{g:-5,n:5}, res:'Он поставил ношу на пол. Посмотрел на тебя долго. «Я выбрал. Давно. Вас». Ты кивнула. Ты знала: слова — это только слова. Правду покажет время.'}},
 
-  {id:'nastya_c20a_open_vahta', hero:'nastya', all:['den_vahta'], none:['den_out','run','shram_knows','prison'], chap:'Глава 20 · Буран', tag:'ГЛАВА 20', w:86, who:'Видеозвонок', av:'❄️', bg:'#e6eef5',
-   lines:[['{g}','(связь наконец есть) Насть. Буран кончился. Вертолёт — послезавтра. Если повезёт.'],
+  {id:'nastya_c20a_open_vahta', hero:'nastya', all:['den_vahta'], none:['den_out','run','shram_knows','prison'], chap:'Глава 20 · Туман', tag:'ГЛАВА 20', w:86, who:'Видеозвонок', av:'❄️', bg:'#e6eef5',
+   lines:[['{g}','(связь наконец есть) Насть. Туман ушёл. Вертолёт — послезавтра. Если повезёт.'],
           ['{g}','До поезда — двое суток. Я не успею к утру. Но к вечеру — может быть.'],
           ['','Дочка лезет к экрану и целует его в нос. Экран мокрый.']],
-   l:{mood:'love', t:'«Мы подождём со свечкой до вечера»', fx:{g:5,n:5}, res:'«Правда?» — «Правда. Торт подождёт. Она подождёт. Я подожду». Он отвернулся от камеры. Ты услышала, как кто-то в вагончике сказал: «Ковалёв, ты чего?» — «Ничего. Снег в глаз попал».'},
+   l:{mood:'love', t:'«Мы подождём со свечкой до вечера»', fx:{g:5,n:5}, res:'«Правда?» — «Правда. Торт подождёт. Она подождёт. Я подожду». Он отвернулся от камеры. Ты услышала, как кто-то в вагончике сказал: «Ковалёв, ты чего?» — «Ничего. Мошка в глаз попала».'},
    r:{mood:'lost', t:'«Празднуем без тебя. Включим тебя по видео»', fx:{n:-5}, res:'Он кивнул. «Правильно. Она не должна ждать. Я — должен». Ты положила трубку и долго смотрела на телефон. Правильно. Но всё равно обидно. За неё. За него. За себя.'}},
 
   {id:'nastya_c20j_open_out', hero:'nastya', all:['prison'], any:['udo_granted','udo2'], none:['den_out','shram_knows'], chap:'Глава 20 · Отметка', tag:'ГЛАВА 20', w:86, who:'Ночь, город', av:'🔦', bg:'#2a2340',
    lines:[['','Ты нашла его в два часа ночи.'],
-          ['','В больнице. В коридоре кардиологии. Тётя Люба — в реанимации. Инфаркт. Он вызвал скорую, поехал с ней и забыл про всё.','den_defended'],
+          ['','В больнице. В коридоре кардиологии. Тёте Любе стало плохо с сердцем. Он вызвал скорую, поехал с ней и забыл про всё на свете. Врач уже сказал: обошлось.','den_defended'],
           ['','У гаражей. У чёрной машины. Шрам смеётся. Дэн стоит рядом. Видит тебя — и улыбка сползает с его лица.','!den_defended'],
           ['{g}','Насть…']],
-   l:{mood:'determined', t:'Позвонить инспектору вместе', fx:{g:5,n:5}, res:'Ты набрала номер. Дала ему трубку. Он объяснил. Сбивчиво. Честно. Инспектор помолчал и сказал: «Завтра в девять. С документами». Повесил трубку. Дэн выдохнул и сел прямо на асфальт.'},
-   r:{mood:'angry', t:'«Домой. Сейчас. Я не спрашиваю»', fx:{g:-5,n:10}, res:'Он пошёл. Молча. Ты шла впереди и не оборачивалась. Дома он сел на кухне и сказал: «Я больше не буду». Ты слышала эти слова. Разные люди. Много раз. Ты легла спать, не ответив.'}},
+   l:{mood:'determined', t:'Позвонить инспектору вместе', fx:{g:5,n:5}, res:'Ты набрала номер. Дала ему трубку. Он объяснил. Сбивчиво. Честно. Инспектор помолчал и сказал: «Завтра в девять. С документами». Повесил трубку. Дэн выдохнул и сел прямо на пол.'},
+   r:{mood:'angry', t:'«Домой. Сейчас. Я не спрашиваю»', fx:{g:-5,n:10}, res:'{?den_defended:Он кивнул. Вы шли через весь город молча. Дома он сказал: «Я должен был позвонить. Хоть слово». — «Должен». И ты обняла его первой.|Он пошёл. Молча. Ты шла впереди и не оборачивалась. Дома он сел на кухне и сказал: «Я больше не буду». Ты слышала эти слова. Разные люди. Много раз. Ты легла спать, не ответив.}'}},
 
   {id:'nastya_c20j_open_stay', hero:'nastya', if:'prison', none:['den_out','shram_knows','udo_granted','udo2'], chap:'Глава 20 · Поселение', tag:'ГЛАВА 20', w:86, who:'Колония-поселение', av:'🏘️', bg:'#e6eef5',
    lines:[['','Колония-поселение. Не решётки — забор. Не камеры — общежитие. Мужики в рабочих куртках курят у ворот.'],
@@ -10559,16 +10655,16 @@ const STORY = [
   {id:'nastya_c20b_open', hero:'nastya', all:['den_out','route_alone'], none:['shram_knows'], chap:'Глава 20 · Новость', tag:'ГЛАВА 20', w:86, who:'Кухня', av:'🧪', bg:'#fff0f6',
    lines:[['','Мама сидит, вцепившись в чашку. Тест лежит между вами, как улика.'],
           ['{P1}','Ну? Скажи что-нибудь. Ты же умная. Ты всё это уже прошла.'],
-          ['Ты','(год назад ты сидела на этом же месте. С таким же тестом. И мама кричала)']],
-   l:{mood:'love', t:'«Мам. Мы справимся. Вместе»', fx:{p:15,n:-10}, set:['mom_baby'], res:'Мама заплакала. Не от горя. От того, что ты не кричала. «Я на тебя тогда так орала…» — «Я помню». — «Прости». — «Уже». Вы сидели и считали: тебе — семнадцать, дочке — год, маме — сорок один. И новенькому — минус семь месяцев.'},
+          ['Ты','(полтора года назад ты сидела на этом же месте. С таким же тестом. И мама кричала)']],
+   l:{mood:'love', t:'«Мам. Мы справимся. Вместе»', fx:{p:15,n:-10}, set:['mom_baby'], res:'Мама заплакала. Не от горя. От того, что ты не кричала. «Я на тебя тогда так орала…» — «Я помню». — «Прости». — «Уже». Вы сидели и считали: тебе — семнадцать, дочке — год, маме — сорок. И новенькому — минус семь месяцев.'},
    r:{mood:'happy', t:'«Ну что, мамочка. Добро пожаловать в клуб»', fx:{p:10,n:-15}, set:['mom_baby'], res:'Мама застыла. А потом захохотала. Сквозь слёзы. Ты тоже. Вы смеялись так, что дочка в соседней комнате проснулась и тоже засмеялась. Три поколения. Хохочут на кухне в два ночи.'}},
 
   {id:'nastya_c20c_open_yes', hero:'nastya', all:['den_out','route_kostya'], none:['shram_knows','c_wait'], chap:'Глава 20 · Ответ', tag:'ГЛАВА 20', w:86, who:'Набережная', av:'💍', bg:'#fff0f6',
-   lines:[['','Кольцо. Простое, серебряное. В коробочке из-под зубного порошка — другой не нашлось.'],
+   lines:[['','Кольцо. То самое, серебряное. Неделю назад ты решила, что потеряла его, и ревела в ванной. А он носил его ювелиру — ушить.'],
           ['Костя','Это не потому что надо. Не из-за неё. Хотя из-за неё — тоже. Из-за вас обеих.'],
           ['','В коляске она просыпается. Смотрит на Костю на мокром асфальте. И говорит: «Ко-тя».']],
    l:{mood:'love', t:'«Да»', fx:{n:-15}, set:['c_engaged'], res:'Ты сказала «да». Он надел кольцо — с третьей попытки, руки тряслись. Он, который на вызовах держит капельницу на ходу в машине. Прохожие хлопали. Она хлопала тоже. Не понимала зачем. Но хлопала.'},
-   r:{mood:'happy', t:'«Да. Но свадьба — после колледжа»', fx:{n:-10}, set:['c_engaged'], res:'Он засмеялся. «После колледжа. После сессии. После чего угодно. Главное — “да”». Он надел кольцо. Оно было велико. Ты носила его на большом пальце. Пока не ушили. Не снимала.'}},
+   r:{mood:'happy', t:'«Да. Но свадьба — после колледжа»', fx:{n:-10}, set:['c_engaged'], res:'Он засмеялся. «После колледжа. После сессии. После чего угодно. Главное — “да”». Он надел кольцо. Теперь — ровно по пальцу. Больше ты его не снимала.'}},
 
   {id:'nastya_c20c_open_no', hero:'nastya', all:['den_out','route_kostya','c_wait'], none:['shram_knows'], chap:'Глава 20 · Ответ', tag:'ГЛАВА 20', w:86, who:'Перрон', av:'🚆', bg:'#e6eef5',
    lines:[['','Посадка заканчивается. Проводница смотрит на Костю: «Молодой человек, вы едете?»'],
@@ -10591,7 +10687,7 @@ const STORY = [
    l:{mood:'determined', t:'Встать и сказать', fx:{n:10}, res:'Ты встала. «Вы её снимали с машины. Сорок раз. Вы слали мне её фото с угрозами. Это не участие. Это охота». Судья кивнула. Шрам перестал улыбаться. «Апелляцию отклонить». Ты вышла из зала. Она ждала с мамой на лавке. Ей сегодня — год.'},
    r:{mood:'determined', t:'«Нет. Всё есть в деле»', fx:{n:-5}, res:'Ты села. Молча. Адвокат сказала всё за тебя — ровно, по пунктам. Шрам смотрел на тебя через экран. Ты не опустила глаза. «Апелляцию отклонить». Ты вышла. Ты не обернулась. Ей сегодня — год.'}},
 
-  {id:'nastya_c20r_open_stay', hero:'nastya', all:['run','mom_contact'], none:['run_back'], chap:'Глава 20 · Дом', tag:'ГЛАВА 20 · ПИТЕР', w:86, who:'Московский вокзал', av:'🚉', bg:'#e0e6f0',
+  {id:'nastya_c20r_open_stay', hero:'nastya', both:{set:['mom_visit']}, all:['run','mom_contact'], none:['run_back'], chap:'Глава 20 · Дом', tag:'ГЛАВА 20 · ПИТЕР', w:86, who:'Московский вокзал', av:'🚉', bg:'#e0e6f0',
    lines:[['','Московский вокзал. Поезд из Сызрани. Ты стоишь на перроне с дочкой и плакатом «БАБА И ДЕДА».'],
           ['','Мама выходит первой. С сумкой пирожков. Игорь — следом. С коробкой. Огромной.'],
           ['{P1}','Ну, показывайте свой Питер. Только сначала — внучку. Дай сюда. Дай-дай-дай.']],
@@ -10599,7 +10695,7 @@ const STORY = [
    r:{mood:'happy', t:'«Мам. А может — мы к вам? Насовсем?»', fx:{p:10,g:-5}, set:['run_back','run_home_late'], res:'Мама остановилась посреди перрона. «Ты серьёзно?» Ты сама не знала. Пока не сказала. Дэн посмотрел на тебя и кивнул: «Я — куда ты». Мама заплакала. Прямо там. С пирожками.'}},
 
   {id:'nastya_c20r_open_back', hero:'nastya', all:['run','run_back'], chap:'Глава 20 · Дом', tag:'ГЛАВА 20', w:86, who:'Кухня', av:'🏡', bg:'#efe6d6',
-   lines:[['{g}','Сто тысяч, Насть. Мастер. В Питере. Это вчетверо больше, чем у Ашота.'],
+   lines:[['{g}','Сто тысяч, Насть. Старший пекарь. В Питере. Это втрое больше, чем у Ашота.'],
           ['{g}','Но я — как ты скажешь. Ты тогда решила вернуться. Значит — так и надо было.'],
           ['','Мама за стеной гремит посудой. Слишком громко. Она слышит.']],
    l:{mood:'determined', t:'«Мы остаёмся. Здесь наш дом»', fx:{p:10,m:-5}, res:'Он кивнул. Перезвонил шефу при тебе. «Спасибо. Нет». Положил трубку. Мама за стеной перестала греметь. Потом зашла и поставила перед вами блины. Молча. Это было «спасибо».'},
@@ -10616,7 +10712,7 @@ const STORY = [
   {id:'nastya_c20_cake', hero:'nastya', w:87, who:'Кухня, накануне', av:'🎂', bg:'#fff3d6',
    lines:[['','Завтра ей год. Торт. Ты смотришь рецепты третий час.'],
           ['','В кондитерской — красивый, с единичкой и единорогом. Три тысячи.'],
-          ['','Дома — мука, яйца, сметана. И ты. Которая не пекла ни разу в жизни.']],
+          ['','Дома — мука, яйца, сметана. И ты. Которая ни разу в жизни не пекла торт.']],
    l:{mood:'happy', t:'Печь самой', fx:{n:10,m:5}, res:'Коржи подгорели снизу. Крем потёк. Единичка из мармелада получилась похожей на семёрку. Ты стояла над этим тортом в два ночи и думала: идеально. Потому что сама. Потому что для неё.'},
    r:{mood:'happy', t:'Заказать в кондитерской', fx:{m:-5,n:-5}, res:'Единорог. Единичка. Розовые звёздочки. Ты забрала его утром и несла домой, как хрустальную вазу. Она увидит его — и запустит в крем обе руки. Ты знала. Ради этого и брала.'}},
 
@@ -10628,7 +10724,7 @@ const STORY = [
    r:{mood:'thoughtful', t:'Удалить фото теста', fx:{n:-5}, res:'Ты задержала палец над кнопкой. Потом — удалила. Не потому что стыдно. Потому что начинать историю надо не с испуга. А с неё. Первое фото в галерее теперь — она. Красная, сморщенная, кричащая. Идеально.'}},
 
   {id:'nastya_c20_guests', hero:'nastya', w:87, who:'Список гостей', av:'📝', bg:'#fff0f6',
-   lines:[['','Ты пишешь список гостей. Мама, Лиза… и дальше ручка зависает.'],
+   lines:[['','Ты пишешь список гостей. Мама{?lisa_lost:|, Лиза}… и дальше ручка зависает.'],
           ['','Год назад у тебя был целый класс друзей. Сейчас — список на полстраницы.'],
           ['Ты','(те мамочки с площадки? Соседка, которая сидела с ней? Девчонки из колледжа?)']],
    l:{mood:'happy', t:'Позвать всех, кто был рядом этот год', fx:{n:-10,m:-5}, res:'Получилось пятнадцать человек. Половину из них год назад ты не знала. Мамочки с площадки, соседка, девчонки с курса. Ты смотрела на список и думала: друзья никуда не делись. Просто они теперь другие. Настоящие.'},
@@ -10638,7 +10734,7 @@ const STORY = [
    lines:[['','Ты чистишь ей зубы. Два сверху, два снизу и один, который только лезет.'],
           ['','Она вдруг отталкивает щётку, смотрит тебе прямо в глаза и говорит чётко, по слогам:'],
           ['','«Ма-ма. Моя».']],
-   l:{mood:'love', t:'«Твоя. Навсегда твоя»', fx:{n:-15}, res:'Ты села на край ванны. Она обняла тебя мокрыми руками за шею. От неё пахло детской пастой. Ты подумала: двадцать лет назад так же стояла твоя мама. В этой же ванной. И тоже не могла дышать.'},
+   l:{mood:'love', t:'«Твоя. Навсегда твоя»', fx:{n:-15}, res:'Ты села на край ванны. Она обняла тебя мокрыми руками за шею. От неё пахло детской пастой. Ты подумала: когда-то так же стояла твоя мама. С мокрой тобой на шее. И тоже не могла дышать.'},
    r:{mood:'happy', t:'Записать на видео — пусть скажет ещё', fx:{n:-10}, res:'Ты включила камеру. «Скажи ещё!» Она посмотрела в телефон, нахмурилась и сказала: «Дай». Ну конечно. Но первое «моя» ты запомнила и без видео. На всю жизнь.'}},
 
   {id:'nastya_c20_letter18', hero:'nastya', w:88, who:'Ночь, кухня', av:'✉️', bg:'#2a2340',
@@ -10664,23 +10760,24 @@ const STORY = [
    r:{mood:'thoughtful', t:'«Я их ей передам. Когда вырастет»', fx:{n:-5}, res:'Тётя Люба помолчала. Потом улыбнулась: «Правильно. Так и надо. По кругу». Ты положила серёжки в шкатулку — рядом с её первым локоном и биркой из роддома.'}},
 
   {id:'nastya_c20j_luba', hero:'nastya', if:'prison', none:['den_out','shram_knows'], w:88, who:'Тётя Люба', av:'👩‍🦳', bg:'#efe6d6',
-   lines:[['Свекровь','Я пирог испекла. С вишней. Денис в детстве только такой ел. Пусть и она попробует.'],
+   lines:[['Свекровь','{?udo_granted&den_defended:Врач велел лежать. А я пирог испекла.|Я пирог испекла.} С вишней. Денис в детстве только такой ел. Пусть и она попробует.'],
           ['Свекровь','Год, Насть. Я весь год боялась, что ты нас бросишь. Его — понятно. Но и меня. А ты не бросила.']],
    l:{mood:'crying', t:'Обнять тётю Любу', fx:{n:-10,p:5}, res:'Она была маленькая и тёплая. Плакала тебе в плечо. Потом вытерла глаза и сказала строго: «Только не реветь при ребёнке. Праздник же». И первая разревелась снова.'},
    r:{mood:'love', t:'«Вы же её бабушка. Куда я вас брошу»', fx:{n:-5}, res:'«Бабушка», — повторила она. Как будто пробовала слово. Год она была «мамой того, кто сидит». Теперь — бабушка. Она отрезала дочке самый большой кусок. С самой большой вишней.'}},
 
-  {id:'nastya_c20b_den', hero:'nastya', all:['den_out','route_alone'], none:['shram_knows'], w:88, who:'Подъезд', av:'🧢', bg:'#dfe9ff',
+  {id:'nastya_c20b_den', hero:'nastya', all:['den_out','route_alone'], none:['shram_knows','den_back_b'], w:88, who:'Подъезд', av:'🧢', bg:'#dfe9ff',
    lines:[['','Дэн у подъезда. С коробкой. Не поднимается — ждёт, пока ты выйдешь.'],
           ['{g}','Я не напрашиваюсь. Знаю, у вас там своё. Просто передай. Это кукла. Я выбирал два часа. Продавщица меня уже ненавидела.'],
-          ['{g}','И… спасибо. Что она у меня есть. Хоть так.']],
+          ['{g}','И… спасибо. Что она у меня есть. Хоть так.','!den_visits'],
+          ['{g}','Сегодня не суббота, я помню. Но день рождения же. И… спасибо. Что она у меня есть.','den_visits']],
    l:{mood:'happy', t:'«Поднимайся. На час. Ей будет приятно»', fx:{g:5,n:-5}, res:'Он поднялся. Сидел на краешке дивана, как в гостях у директора. Дочка притащила ему куклу обратно — показать. Он смотрел на неё и улыбался так, что мама на кухне отвернулась.'},
    r:{mood:'thoughtful', t:'Взять коробку: «Передам. Спасибо»', fx:{n:-5}, res:'Он кивнул и ушёл. Не оглядываясь. Кукла оказалась самой любимой игрушкой года. Ты так ему и не сказала. Может, потом.'}},
 
   {id:'nastya_c20c_tamara', hero:'nastya', all:['den_out','route_kostya'], none:['shram_knows'], w:88, who:'Мама Кости', av:'👩‍💼', bg:'#efe6d6',
    lines:[['Мама Кости','Настя. Я долго думала, что подарить. Она маленькая, ей всё равно. А тебе — нет.'],
           ['','Альбом. Старый, кожаный. В нём — фотографии маленького Кости. Восемь лет. С отцом.'],
-          ['Мама Кости','Я их двадцать лет не открывала. Пусть будут у вас. У вас — правильно.']],
-   l:{mood:'thoughtful', t:'Листать вместе с ней', fx:{n:-10}, res:'Вы листали весь вечер. Костя в шапке с помпоном. Костя на плечах у отца. Костя с медицинским набором — уже тогда. Тамара Николаевна рассказывала про каждую фотографию. Впервые за двадцать лет — без слёз.'},
+          ['Мама Кости','Я их двенадцать лет не открывала. Пусть будут у вас. У вас — правильно.']],
+   l:{mood:'thoughtful', t:'Листать вместе с ней', fx:{n:-10}, res:'Вы листали весь вечер. Костя в шапке с помпоном. Костя на плечах у отца. Костя с медицинским набором — уже тогда. Тамара Николаевна рассказывала про каждую фотографию. Впервые за двенадцать лет — без слёз.'},
    r:{mood:'thoughtful', t:'Отдать альбом Косте', fx:{n:-5}, res:'Костя открыл его ночью, когда все уснули. Ты видела полоску света из кухни. Утром альбом лежал на столе. Открытый на фото, где ему восемь и он смеётся. Рядом стояла чашка. Две чашки.'}},
 
   {id:'nastya_c20g_mom', hero:'nastya', if:'shram_knows', w:88, who:'Мама', av:'👩', bg:'#fff0f6',
@@ -10704,7 +10801,7 @@ const STORY = [
           ['','Дэн спит на диване. Одетый. Телефон в руке. Телефон всё время жужжит.','!den_defended&!den_vahta'],
           ['','Звонок в дверь. На пороге — Дэн. Бородатый, с рюкзаком, трое суток в поездах. «Я успел?»','den_vahta&vahta_quit'],
           ['{g}','Насовсем. Я уволился. Насовсем, слышишь?','den_vahta&vahta_quit'],
-          ['','На телефоне — видеозвонок с Ямала. Дэн в каске, на фоне снега. С бумажным колпаком на голове.','den_vahta&!vahta_quit']],
+          ['','На телефоне — видеозвонок с Ямала. Дэн в каске, на фоне тундры. С бумажным колпаком на голове.','den_vahta&!vahta_quit']],
    l:{mood:'happy', t:'Разбудить всех: «Ей год!»', fx:{n:-10,g:5}, res:'Ты закричала на всю квартиру. Она — тоже, просто за компанию. Через минуту на кухне был шум, гам, чайник, кто-то искал свечку. Ты стояла в дверях и смотрела. Год назад ты боялась этого дня. Сегодня — ждала его.'},
    r:{mood:'with_baby', t:'Взять её на руки — пять минут тишины', fx:{n:-15}, res:'Ты взяла её. Тёплую, сонную, пахнущую молоком. Подошла к окну. Город просыпался. «С днём рождения, малая. Мы справились. Обе». Она сказала: «Ма». И ткнула пальцем в окно. Там летел голубь. Ей было интереснее голубь. И правильно.'}},
 
@@ -10753,7 +10850,7 @@ const STORY = [
 
   {id:'bday', hero:'nastya', w:92, who:'Первый день рождения {baby:р}', av:'🎂', bg:'#fff0f6',
    lines:[['','Торт с одной свечкой. {baby} пытается её схватить.'],
-          ['','Праздник — в вашей однушке с видом на гаражи.','own_flat'],
+          ['','Праздник — {?luba_flat:в бывшей квартире тёти Любы, где теперь розовые обои|в вашей однушке с видом на гаражи}.','own_flat'],
           ['','Дэн пришёл с огромным зайцем и стоит в дверях, не зная, куда его деть.','den_visits'],
           ['','На столе — открытка из колонии, нарисованная шариковой ручкой.','waiting&!den_home&!den_probation'],
           ['Костя','(зажигает свечку) Загадывай, малая. Ой, то есть — помогай маме загадывать.','kostya_yes'],
@@ -10762,7 +10859,8 @@ const STORY = [
           ['Ты','(Игорь так и не вернулся. Мама делает вид, что ей всё равно)','igor_gone'],
           ['{P1}','Ну что, мамочка. Год прошёл.','!run'],
           ['{P1}','Ну что, мамочка. Год прошёл. Хорошо, что вы вернулись.','run_back'],
-          ['{P1}','(по видеосвязи из Сызрани) Ну что, мамочка. Год прошёл. Я по вам так скучаю.','mom_contact&!run_back'],
+          ['{P1}','(по видеосвязи из Сызрани) Ну что, мамочка. Год прошёл. Я по вам так скучаю.','mom_contact&!run_back&!mom_visit'],
+          ['{P1}','(прижимает к себе именинницу) Ну что, мамочка. Год прошёл. А я — вот она. Тут.','mom_visit&!run_back'],
           ['{g}','Ну чё, мамка. Год. В Питере. Кто бы сказал — не поверил.','run&!run_back'],
           ['{g}','(по видео с Ямала) С днюхой, малая! Папа скоро приедет!','den_vahta&!vahta_quit'],
           ['{g}','Ковалёва, задувай! Папа поможет. Папа — это я, если что.','den_choose_g'],
