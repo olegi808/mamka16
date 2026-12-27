@@ -7,7 +7,7 @@
 <script src="https://telegram.org/js/telegram-web-app.js"></script>
 <script>
 // телефон мог открыть старую копию игры из памяти: сверяемся с version.txt и, если вышла новая, перезагружаемся (номер ставит stamp.py)
-window.M16_VER = '20261227153131';
+window.M16_VER = '20261227193106';
 if(/^http/.test(location.protocol)) fetch('version.txt?' + Date.now(), {cache:'no-store'}).then(r => r.ok ? r.text() : '').then(v => {
   v = v.trim(); const u = new URL(location.href), g = document.getElementById('s-game');
   if(!/^\d{14}$/.test(v) || v === window.M16_VER || u.searchParams.get('v') === v || (g && g.classList.contains('on'))) return;
@@ -341,23 +341,23 @@ if(/^http/.test(location.protocol)) fetch('version.txt?' + Date.now(), {cache:'n
   <div class="toast" id="toast"></div>
 </div>
 
-<script src="story.js?v=20261227153131"></script>
-<script src="extras_nastya.js?v=20261227153131"></script>
-<script src="extras_phone.js?v=20261227153131"></script>
-<script src="extras_bridge.js?v=20261227153131"></script>
-<script src="extras_memory.js?v=20261227153131"></script>
-<script src="extras_places.js?v=20261227153131"></script>
-<script src="extras_year.js?v=20261227153131"></script>
-<script src="extras_tempo.js?v=20261227153131"></script>
-<script src="extras_pics.js?v=20261227153131"></script>
-<script src="thumbs.js?v=20261227153131"></script>
+<script src="story.js?v=20261227193106"></script>
+<script src="extras_nastya.js?v=20261227193106"></script>
+<script src="extras_phone.js?v=20261227193106"></script>
+<script src="extras_bridge.js?v=20261227193106"></script>
+<script src="extras_memory.js?v=20261227193106"></script>
+<script src="extras_places.js?v=20261227193106"></script>
+<script src="extras_year.js?v=20261227193106"></script>
+<script src="extras_tempo.js?v=20261227193106"></script>
+<script src="extras_pics.js?v=20261227193106"></script>
+<script src="thumbs.js?v=20261227193106"></script>
 <!-- Карина, Алина и Вика отложены: чтобы вернуть, подключить их файлы и убрать отбор героинь ниже
 <script src="story_karina.js"></script>
 <script src="story_alina.js"></script>
 <script src="story_vika.js"></script>
 -->
 <script>HEROES.splice(0, HEROES.length, ...HEROES.filter(h => h.id === 'nastya'));</script>
-<script src="music.js?v=20261227153131"></script>
+<script src="music.js?v=20261227193106"></script>
 <script>
 /* =====================================================================
    ПЕРСОНАЖИ
@@ -1447,9 +1447,46 @@ function speakerArt(sp){
 }
 // место, где идёт сцена (extras_places.js)
 function placeOf(c){
-  const p = hero.places && hero.places[c.id.replace(/_res$/,'')]; if(!p) return '';
-  const m = /^\?([^:]+):([^|]*)\|(.*)$/.exec(p); return m ? (flagsOk(m[1]) ? m[2] : m[3]) : p;
+  const p = (hero.places && hero.places[c.id.replace(/_res$/,'')]) || '';
+  const m = /^\?([^:]+):([^|]*)\|(.*)$/.exec(p), r = m ? (flagsOk(m[1]) ? m[2] : m[3]) : p;
+  // пока Настя живёт в Питере, «дом» — это комната в коммуналке, а не её комната в Сызрани
+  if(S && S.flags.run && !S.flags.run_back && !S.flags.spb_own && /^(|living|kitchen|crib)$/.test(r) && !m) return 'spbroom';
+  return (hero.placeVar && hero.placeVar[r + '_' + seaOf(c)]) || r;   // двор летом, осенью и зимой — разные картинки
 }
+// время года в сцене и на картинке
+function seaOf(c){
+  const id = c.id.replace(/_res$/,''); if(hero.sea && hero.sea[id]) return hero.sea[id];
+  return hero.seaOfWeek ? hero.seaOfWeek(c.w || (S && S.w) || 0) : '';
+}
+const seaOk = (src, c) => ((hero.picSea && hero.picSea[picKey(src)]) || 'gasw').includes(seaOf(c));
+const placeBase = p => p.replace(/_[gasw]$/, '');   // river_w — та же набережная, только зимой
+// фон портрета подходит к месту сцены? (таблица picBg — extras_places.js)
+const MOM_AT = {mom_bath:'bath', mom_birth:'delivery', mom_cake:'kitchen', mom_court:'court', mom_dad:'maternity', mom_balloon:'exit', mom_horse:'living', mom_rain:'yard', mom_train:'platform', den_asleep:'crib'};
+function bgOk(src, place){
+  const b = hero.picBg && hero.picBg[picKey(src)]; if(!b) return true;
+  return b.includes('*') || b.includes(MOM_AT[place] || placeBase(place) || 'room');
+}
+// Настя: до живота, с животом, после родов — чтобы на замену не попалась картинка из другого времени
+function stageOf(c){
+  const id = c.id.replace(/_res$/,''), m = /^(?:nastya_)?c(\d+)/.exec(id), k = m ? +m[1] : 0, w = c.w || (S && S.w) || 0;
+  if(/^nastya_c12_(admission|contractions|epidural|push|give_up)$/.test(id)) return 'b';
+  return k ? (k > 11 ? 'c' : k > 6 ? 'b' : 'a') : w >= 40 ? 'c' : w >= 22 ? 'b' : 'a';
+}
+// портрет того же героя с нужным фоном и тем же настроением; нет такого — ''
+const FAR_OK = ['room','kitchen','living','stairs','balcony','winter','yard','yard2'];   // откуда звонят и пишут
+function altPic(src, place, c, n, far){
+  const k = picKey(src), who = k.split('/')[0], mood = (hero.picMood||{})[k], at = MOM_AT[place] || placeBase(place) || 'room'; if(!mood) return '';
+  const st = who === 'nastya' ? stageOf(c) : '';
+  const find = md => Object.keys(hero.picBg).filter(x => x.startsWith(who + '/') && hero.picMood[x] === md && (far ? hero.picBg[x].some(b => FAR_OK.includes(b)) : hero.picBg[x].includes(at)) && seaOk('/' + x + '.jpg', c) && !hero.picOnly.includes(x)
+    && (!st || ((hero.picStage && hero.picStage[x]) || (/\/belly_|\/pregnant$/.test(x) ? 'b' : md === 'baby' ? 'c' : 'ac')).includes(st)));
+  let list = find(mood); if(!list.length && (mood === 'pos' || mood === 'neg')) list = find('neu');   // нет радости или грусти — подойдёт спокойное лицо
+  if(!list.length) return '';
+  let v = n || 0; for(const ch of c.id) v = (v * 31 + ch.charCodeAt(0)) % 9973;
+  return src.replace(/[^\/]+\/[^\/]+\.\w+$/, list[v % list.length] + '.jpg');
+}
+const picKey = src => src.replace(/^.*\/([^\/]+\/[^\/]+)\.\w+$/, '$1');
+// говорят по телефону или в переписке: собеседник в другом месте, его фон — свой
+const isRemote = (c, sp) => !((hero.near||{})[c.id.replace(/_res$/,'')]||'').split(' ').includes(sp) && /переписк|сообщен|звон(?!ок в дверь)|видеозв|смс|чат|сторис|голосов|телефон|tiktok|письмо|по видео|номер/i.test(sub(c.who||''));
 // «a|b» — картинки по репликам, «?флаг:a|b» — по условию
 function moodList(s){ const m = /^\?([^:]+):([^|]*)\|(.*)$/.exec(s || ''); return m ? [flagsOk(m[1]) ? m[2] : m[3]] : String(s || '').split('|'); }
 const placePic = p => 'img/place/' + p + '.jpg';
@@ -1468,12 +1505,15 @@ function artHTML(c, sp, n, txt){
   const guySpeaks = !!sa;
   const moods = moodList((sa && sa.scenes[c.id.replace(/_res$/,'')]) || (sa && sa.def));
   const place = placeOf(c), here = place && !sa && showPlace(c, sp, n, txt);
-  const ha = sa ? artFile(sa, moods[Math.min(n || 0, moods.length - 1)]) : here ? placePic(place) : heroArt(c);
-  const wx = here && (hero.placeWx||{})[place];
+  let ha = sa ? artFile(sa, moods[Math.min(n || 0, moods.length - 1)]) : here ? placePic(place) : heroArt(c);
+  const far = !!sa && isRemote(c, sp);
+  const own = !here && ha && (!seaOk(ha, c) || (far ? ((hero.picBg||{})[picKey(ha)]||[]).join() === 'lake' : !bgOk(ha, place)));   // портрет нарисован в другом месте
+  if(own) ha = altPic(ha, place, c, n, far) || placePic(place || 'living');   // пока нет портрета с этим фоном — показываем само место
+  const atPlace = here || own, wx = atPlace && (hero.placeWx||{})[place];
   if(ha){
     // у героини есть иллюстрации — показываем её эмоцию в этой сцене
     return `
-      <img class="scene heroart${guySpeaks?' guyart':here?' placeart':place?' close':''}" src="${ha}" alt="" draggable="false" onerror="this.remove()">
+      <img class="scene heroart${atPlace?' placeart':guySpeaks?' guyart':place?' close':''}" src="${ha}" alt="" draggable="false" onerror="this.remove()">
       ${wx?`<div class="wx ${wx}"></div>`:''}
       ${c.tag?`<div class="tag">${c.tag}</div>`:''}
       ${sp?`<div class="spk${isMale(sp)?' male':''}">${spName(sp)}</div>`:''}
@@ -1523,6 +1563,7 @@ function cardPics(c){
     out.push(artFile(a, m[Math.min(k, m.length-1)]));
   });
   ['l','r'].forEach(s => { const ch = c[s]; if(ch && ch.res){ const m = ch.mood || reactMood(ch.fx||{}, c.id); out.push(ch.mood ? artFile(hero.art, m) : heroArt({nar:1, id:c.id, mood:m})); } });
+  if(pl) out.push(...out.slice(1).filter(x => x && !x.includes('/place/') && !(bgOk(x, pl) && seaOk(x, c))).map(x => altPic(x, pl, c, 0)));
   return [...new Set(out.filter(Boolean))];
 }
 function preload(c){
