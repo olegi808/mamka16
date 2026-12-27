@@ -7,7 +7,7 @@
 <script src="https://telegram.org/js/telegram-web-app.js"></script>
 <script>
 // телефон мог открыть старую копию игры из памяти: сверяемся с version.txt и, если вышла новая, перезагружаемся (номер ставит stamp.py)
-window.M16_VER = '20261227193106';
+window.M16_VER = '20261228011129';
 if(/^http/.test(location.protocol)) fetch('version.txt?' + Date.now(), {cache:'no-store'}).then(r => r.ok ? r.text() : '').then(v => {
   v = v.trim(); const u = new URL(location.href), g = document.getElementById('s-game');
   if(!/^\d{14}$/.test(v) || v === window.M16_VER || u.searchParams.get('v') === v || (g && g.classList.contains('on'))) return;
@@ -341,23 +341,23 @@ if(/^http/.test(location.protocol)) fetch('version.txt?' + Date.now(), {cache:'n
   <div class="toast" id="toast"></div>
 </div>
 
-<script src="story.js?v=20261227193106"></script>
-<script src="extras_nastya.js?v=20261227193106"></script>
-<script src="extras_phone.js?v=20261227193106"></script>
-<script src="extras_bridge.js?v=20261227193106"></script>
-<script src="extras_memory.js?v=20261227193106"></script>
-<script src="extras_places.js?v=20261227193106"></script>
-<script src="extras_year.js?v=20261227193106"></script>
-<script src="extras_tempo.js?v=20261227193106"></script>
-<script src="extras_pics.js?v=20261227193106"></script>
-<script src="thumbs.js?v=20261227193106"></script>
+<script src="story.js?v=20261228011129"></script>
+<script src="extras_nastya.js?v=20261228011129"></script>
+<script src="extras_phone.js?v=20261228011129"></script>
+<script src="extras_bridge.js?v=20261228011129"></script>
+<script src="extras_memory.js?v=20261228011129"></script>
+<script src="extras_places.js?v=20261228011129"></script>
+<script src="extras_year.js?v=20261228011129"></script>
+<script src="extras_tempo.js?v=20261228011129"></script>
+<script src="extras_pics.js?v=20261228011129"></script>
+<script src="thumbs.js?v=20261228011129"></script>
 <!-- Карина, Алина и Вика отложены: чтобы вернуть, подключить их файлы и убрать отбор героинь ниже
 <script src="story_karina.js"></script>
 <script src="story_alina.js"></script>
 <script src="story_vika.js"></script>
 -->
 <script>HEROES.splice(0, HEROES.length, ...HEROES.filter(h => h.id === 'nastya'));</script>
-<script src="music.js?v=20261227193106"></script>
+<script src="music.js?v=20261228011129"></script>
 <script>
 /* =====================================================================
    ПЕРСОНАЖИ
@@ -1476,10 +1476,14 @@ function stageOf(c){
 const FAR_OK = ['room','kitchen','living','stairs','balcony','winter','yard','yard2'];   // откуда звонят и пишут
 function altPic(src, place, c, n, far){
   const k = picKey(src), who = k.split('/')[0], mood = (hero.picMood||{})[k], at = MOM_AT[place] || placeBase(place) || 'room'; if(!mood) return '';
-  const st = who === 'nastya' ? stageOf(c) : '';
+  const st = stageOf(c), own = who === 'nastya';
   const find = md => Object.keys(hero.picBg).filter(x => x.startsWith(who + '/') && hero.picMood[x] === md && (far ? hero.picBg[x].some(b => FAR_OK.includes(b)) : hero.picBg[x].includes(at)) && seaOk('/' + x + '.jpg', c) && !hero.picOnly.includes(x)
-    && (!st || ((hero.picStage && hero.picStage[x]) || (/\/belly_|\/pregnant$/.test(x) ? 'b' : md === 'baby' ? 'c' : 'ac')).includes(st)));
-  let list = find(mood); if(!list.length && (mood === 'pos' || mood === 'neg')) list = find('neu');   // нет радости или грусти — подойдёт спокойное лицо
+    && ((!own && at === 'crib') || ((hero.picStage && hero.picStage[x]) || (!own ? (md === 'baby' ? 'c' : 'abc') : /\/belly_|\/pregnant$/.test(x) ? 'b' : md === 'baby' ? 'c' : 'ac')).includes(st)));
+  // тёплое или решительное лицо — не хохот и не крик: из листов берём спокойное
+  const soft = hero.picSoft && hero.picSoft.has(k);
+  let list = find(mood); if(soft) list = list.filter(x => !(hero.sheet && hero.sheet.has(x))).concat(find('neu').filter(x => hero.sheet && hero.sheet.has(x)));
+  if(soft && !list.length) list = find(mood);
+  if(!list.length && (mood === 'pos' || mood === 'neg')) list = find('neu');   // нет радости или грусти — подойдёт спокойное лицо
   if(!list.length) return '';
   let v = n || 0; for(const ch of c.id) v = (v * 31 + ch.charCodeAt(0)) % 9973;
   return src.replace(/[^\/]+\/[^\/]+\.\w+$/, list[v % list.length] + '.jpg');
@@ -1584,7 +1588,7 @@ function preload(c){
 let warmed = false;
 function warm(){
   if(warmed || !hero.art || (navigator.connection && navigator.connection.saveData)) return; warmed = true;
-  const all = Object.keys(window.THUMBS || {}).filter(x => x.startsWith(hero.art.dir) || (hero.guy.art && x.startsWith(hero.guy.art.dir))).filter(x => !(hero.latePics && hero.latePics.has(x)));
+  const all = Object.keys(window.THUMBS || {}).filter(x => x.startsWith(hero.art.dir) || (hero.guy.art && x.startsWith(hero.guy.art.dir))).filter(x => !(hero.latePics && hero.latePics.has(x)) && !(hero.sheet && hero.sheet.has(picKey(x))));
   const next = () => { const x = all.shift(); if(!x) return; if(PRE[x]) return next(); const i = preImg(x), go = ()=> setTimeout(next, 150); i.addEventListener('load', go); i.addEventListener('error', go); };
   setTimeout(next, 4000);
 }

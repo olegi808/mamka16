@@ -128,6 +128,7 @@
     "spb": "c20r_final"
   };
   for(const p in P) P[p].split(' ').forEach(id => { const k = id[0] === '=' ? id.slice(1) : 'nastya_' + id; if(!h.places[k]) h.places[k] = p; });
+  Object.assign(h.places, {nastya_c3_lake_road:'car', nastya_c5g_cliff:'car', nastya_c2_den_phone:'denroom', nastya_c3_nika:'denroom', nastya_c4a_father_letter:'denroom', nastya_c5a_den_room:'denroom', ultimatum:'denroom', d_gaming:'denroom', ring:'mall', nastya_c6a_rings:'mall'});
   // в каких местах уместен фон, нарисованный на портрете: room — комната Насти, * — везде, «-» — нигде
   const B = {
     'room living crib den_asleep':'nastya/calm nastya/crying nastya/determined nastya/early nastya/happy nastya/lost nastya/relief nastya/shocked nastya/test nastya/thoughtful nastya/tired nastya/worried nastya/belly_booties nastya/belly_crying nastya/belly_rest nastya/belly_night nastya/belly_window nastya/belly_strong nastya/rug_baby nastya/newborn_shoulder nastya/phone_shock nastya/sling nastya/crib_night nastya/with_baby den/asleep_baby den/night_bottle den/crib_build igor/crib luba/night yulia/warm',
@@ -193,12 +194,13 @@
   // настроение портрета: pos — радость, neu — спокойно, neg — грусть и тревога, ang — злость и решимость, baby — с малышкой.
   // Если фон портрета не подходит к месту, игра ищет у того же героя картинку с нужным фоном и таким же настроением.
   const M = {
-    pos:'nastya/happy nastya/love nastya/relief nastya/daisies nastya/tangerines nastya/river_happy nastya/balcony_spring nastya/belly_booties nastya/belly_heat_ nastya/belly_love nastya/belly_park nastya/belly_strong nastya/belly_window nastya/belly_spb nastya/makeup_work nastya/wedding den/happy den/tender den/chill den/cocky den/money den/river_laugh den/snow_smile den/balloons den/bakery den/crib_build den/wedding lisa/excited lisa/laughing lisa/sly lisa/gossip mom/happy mom/warm igor/toast igor/grandpa kostya/happy kostya/caring kostya/shy kostya/bday kostya/ring kostya/heli luba/kind luba/gift kostya_mom/soft kostya_mom/baking kostya_mom/festive shram/smirk shram/party alena/sly toha/laughing toha/filming palych/kind ashot/warm vera/kind babashura/kind babashura/gossip katya/kind dilnoza/warm nurik/warm shram_mom/soft midwife/smile doctor/smile',
-    neu:'igor/soft nastya/calm nastya/thoughtful nastya/early nastya/kitchen_night nastya/notebook_winter nastya/den_jacket nastya/balcony_autumn nastya/clinic_wait nastya/court_wait nastya/shabby_room nastya/bus_rain nastya/spb_winter nastya/belly_kitchen nastya/belly_rest nastya/belly_street nastya/belly_ward nastya/belly_stairs den/serious den/autumn_yard den/kitchen_tea den/winter_yard den/courier den/court den/work den/horse_garage den/vahta igor/awkward igor/smirk igor/crib igor/grumpy lisa/pensive lisa/vape kostya/hopeful mom/tired luba/tired luba/stroller luba/bossy palych/office alena/sorry',
-    neg:'nastya/worried nastya/lost nastya/crying nastya/tired nastya/shocked nastya/test nastya/school_sad nastya/winter_sad nastya/hall_crying nastya/letter_shock nastya/phone_shock nastya/belly_crying nastya/belly_shock nastya/belly_night nastya/pregnant nastya/labor nastya/belly_heat den/sorry den/stairs_sorry den/stressed den/scared den/shocked den/sullen den/balcony_night den/rain_flowers den/hospital_night den/prison lisa/crying lisa/worried lisa/hurt mom/worried mom/crying mom/shocked mom/finds mom/test igor/leaving kostya/sad luba/sad luba/scared luba/worried alena/scared toha/worried ashot/worried dilnoza/worried vera/sad nurik/shocked shram_mom/tired nika/hurt',
-    ang:'nastya/angry nastya/determined nastya/kitchen_angry nastya/belly_angry den/angry den/jealous mom/angry mom/stern igor/angry luba/stern kostya_mom/cold shram/menacing palych/stern ashot/stern shram_mom/firm midwife/teach doctor/stern doctor/er',
+    pos:'nastya/happy nastya/love nastya/relief nastya/daisies nastya/tangerines nastya/river_happy nastya/balcony_spring nastya/belly_booties nastya/belly_heat_ nastya/belly_love nastya/belly_park nastya/belly_strong nastya/belly_window nastya/belly_spb nastya/makeup_work nastya/wedding den/happy den/tender den/chill den/cocky den/money den/river_laugh den/snow_smile den/balloons den/bakery den/crib_build den/wedding lisa/excited lisa/laughing lisa/sly lisa/gossip mom/happy mom/warm igor/toast igor/grandpa kostya/happy kostya/caring kostya/shy kostya/bday kostya/ring kostya/heli luba/kind luba/gift kostya_mom/soft kostya_mom/baking kostya_mom/festive shram/smirk shram/party alena/sly toha/laughing toha/filming palych/kind ashot/warm vera/kind babashura/kind babashura/gossip katya/kind dilnoza/warm nurik/warm shram_mom/soft midwife/smile doctor/smile dedmisha/kind driver/smirk nika/smirk nika/story babanina/kind gulya/kind clerk/kind marina/sly katya/mock',
+    neu:'igor/soft nastya/calm nastya/thoughtful nastya/early nastya/kitchen_night nastya/notebook_winter nastya/den_jacket nastya/balcony_autumn nastya/clinic_wait nastya/court_wait nastya/shabby_room nastya/bus_rain nastya/spb_winter nastya/belly_kitchen nastya/belly_rest nastya/belly_street nastya/belly_ward nastya/belly_stairs den/serious den/autumn_yard den/kitchen_tea den/winter_yard den/courier den/court den/work den/horse_garage den/vahta igor/awkward igor/smirk igor/crib igor/grumpy lisa/pensive lisa/vape kostya/hopeful mom/tired luba/tired luba/stroller luba/bossy palych/office alena/sorry lawyer/whisper police/officer police/investigator',
+    neg:'nastya/worried nastya/lost nastya/crying nastya/tired nastya/shocked nastya/test nastya/school_sad nastya/winter_sad nastya/hall_crying nastya/letter_shock nastya/phone_shock nastya/belly_crying nastya/belly_shock nastya/belly_night nastya/pregnant nastya/labor nastya/belly_heat den/sorry den/stairs_sorry den/stressed den/scared den/shocked den/sullen den/balcony_night den/rain_flowers den/hospital_night den/prison lisa/crying lisa/worried lisa/hurt mom/worried mom/crying mom/shocked mom/finds mom/test igor/leaving kostya/sad luba/sad luba/scared luba/worried alena/scared toha/worried ashot/worried dilnoza/worried vera/sad nurik/shocked shram_mom/tired nika/hurt galya/tired',
+    ang:'nastya/angry nastya/determined nastya/kitchen_angry nastya/belly_angry den/angry den/jealous mom/angry mom/stern igor/angry luba/stern kostya_mom/cold shram/menacing palych/stern ashot/stern shram_mom/firm midwife/teach doctor/stern doctor/er teacher/stern neighbor/angry inspector/stern gosha/angry gena/menacing pediatrician/stern lawyer/hostile',
     baby:'nastya/with_baby nastya/newborn_shoulder nastya/crib_night nastya/sling nastya/ward_bassinet nastya/ward_evening nastya/ward_newborn den/dad den/night_bottle den/asleep_baby den/toddler_park kostya/baby luba/night mom/bday olya/tired',
   };
+  h.picSoft = new Set('nastya/relief nastya/determined nastya/belly_booties nastya/belly_love nastya/belly_park nastya/belly_strong nastya/belly_window nastya/belly_spb den/tender den/crib_build mom/warm kostya/caring kostya/shy luba/kind luba/gift palych/kind babashura/kind alena/sly lisa/sly lisa/gossip den/money palych/stern'.split(' '));
   h.picMood = {}; for(const m in M) M[m].split(' ').forEach(x => { h.picMood[x] = m; });
   // картинки «к случаю»: сами на замену не ставятся
   h.picOnly = 'nastya/daisies nastya/tangerines nastya/test nastya/early nastya/letter_shock nastya/phone_shock nastya/wedding nastya/makeup_work nastya/notebook_winter nastya/labor nastya/belly_booties nastya/bus_rain nastya/spb_winter den/jealous den/balloons den/wedding den/vahta den/crib_build den/court den/prison den/courier mom/finds mom/test mom/bday mom/shocked igor/toast igor/grandpa igor/crib igor/leaving kostya/bday kostya/ring kostya/heli kostya/baby luba/gift luba/night luba/stroller kostya_mom/festive kostya_mom/baking shram/party shram/bloody shram/drunk alena/stories'.split(' ');
@@ -226,6 +228,100 @@
   // то же место в другую пору; новая картинка «место_пора» (например river_w) подставится сама, если внести её в placeVar
   h.placeVar = {yard_w:'winter', yard_s:'yard2', yard2_w:'winter', yard2_g:'yard', winter_g:'yard', winter_a:'yard', winter_s:'yard2', park_w:'winter', park_s:'yard2',
     minibus_g:'minibus2', minibus_a:'minibus2', minibus_s:'minibus2', minibus2_w:'minibus', platform_g:'platform2', platform_a:'platform2', platform_s:'platform2', platform2_w:'platform'};
+  // места, нарисованные в другую пору
+  'school_w garage_w spb_w river_w roof_w pharmacy_w balcony_w ambulance_w school_s school_g river_s prison_g platform2_s minibus2_s prison_a car_w'.split(' ').forEach(v => {
+    const [b, k] = v.split('_'); h.placeVar[v] = v; h.picSea['place/' + v] = k;
+    if(h.placeAmb[b]) h.placeAmb[v] = h.placeAmb[b];
+    if(k === 'w' && !/school|pharmacy|car/.test(b)) h.placeWx[v] = 'snow';
+  });
+  h.placeVar.platform_s = 'platform2_s'; h.placeVar.minibus_s = 'minibus2_s'; h.picSea['place/car'] = 'a';
+  // портреты, нарисованные листами: [кто, начало имени, места, пора ('' — любая), Настя: a — до живота, b — с животом, c — после родов, настроения]
+  h.picStage = {}; h.sheet = new Set();   // sheet — грузятся только к своим сценам, не все сразу
+  [
+/*G*/
+    ['nastya','lakeday','lakeday','a','a','pos neu neg ang'],
+    ['nastya','lake','lake','a','a','pos neu neg ang'],
+    ['den','lakeday','lakeday','a','','pos neu neg ang'],
+    ['den','lake','lake','a','','pos neu neg ang'],
+    ['nastya','b_spbroom','spbroom','','b','pos neu neg ang'],
+    ['nastya','b_winter','winter','w','b','pos neu neg ang'],
+    ['nastya','b_office','office','','b','pos neu neg ang'],
+    ['nastya','b_clinic','clinic','','b','pos neu neg ang'],
+    ['nastya','b_tires','tires','','b','pos neu neg ang'],
+    ['nastya','b_bath','bath','','b','pos neu neg ang'],
+    ['nastya','b_spbroom2','spbroom','','b','pos neu neg ang'],
+    ['nastya','c_stairs','stairs','','c','pos neu neg baby'],
+    ['nastya','c_stairs2','stairs','','c','pos neu neg ang'],
+    ['nastya','c_maternity','maternity delivery','','c','pos neu neg ang'],
+    ['nastya','c_bath','bath','','c','pos neu neg ang'],
+    ['nastya','c_park','park','g','c','pos neu neg baby'],
+    ['nastya','c_exit','exit','g','c','pos neu neg baby'],
+    ['nastya','c_winter','winter','w','c','pos neu neg baby'],
+    ['nastya','c_kitchen','kitchen','','c','pos neu neg baby'],
+    ['nastya','c_salon','salon','','c','pos neu neg ang'],
+    ['den','spbroom','spbroom','','','pos neu neg ang'],
+    ['den','crib','crib living room','','c','pos neu neg baby'],
+    ['den','crib2','crib living room','','c','pos neu neg ang'],
+    ['den','stairs','stairs','','','pos neu neg ang'],
+    ['den','kitchen','kitchen','','','pos neu neg baby'],
+    ['den','office','office','','','pos neu neg ang'],
+    ['den','maternity','maternity delivery','','','pos neu neg baby'],
+    ['den','denroom','denroom room','','','pos neu neg ang'],
+    ['den','river_w','river','w','','pos neu neg ang'],
+    ['nastya','a_school_w','school','w','a','pos neu neg ang'],
+    ['nastya','a_winter','winter','w','a','pos neu neg ang'],
+    ['nastya','a_clinic','clinic','','a','pos neu neg ang'],
+    ['nastya','a_stairs','stairs','','a','pos neu neg ang'],
+    ['nastya','a_cafe','cafe','','a','pos neu neg ang'],
+    ['nastya','a_garage_w','garage','w','a','pos neu neg ang'],
+    ['nastya','a_bath','bath','','a','pos neu neg ang'],
+    ['nastya','a_denroom','denroom','','a','pos neu neg ang'],
+    ['lisa','living','living room','','','pos neu neg ang'],
+    ['lisa','living2','living room','','','pos neu neg ang'],
+    ['lisa','crib','crib','','','pos neu neg ang'],
+    ['kostya','living','living room','','','pos neu neg ang'],
+    ['kostya','stairs','stairs','','','pos neu neg ang'],
+    ['mom','living','living room','','','pos neu neg ang'],
+    ['mom','maternity','maternity delivery','','','pos neu neg ang'],
+    ['igor','living','living room','','','pos neu neg ang'],
+    ['igor','ward','ward maternity','','','pos neu neg ang'],
+    ['palych','stairs','stairs','','','pos neu neg ang'],
+    ['nastya','c_spbroom','spbroom','','c','pos neu ang baby'],
+    ['nastya','c_ward','ward','','c','pos neu neg baby'],
+    ['nastya','c_office','office','','c','pos neu ang baby'],
+    ['nastya','c_court','court','','c','pos neu neg ang'],
+    ['nastya','c_yard2_s','yard2','s','c','pos neu neg baby'],
+    ['nastya','c_platform2_g','platform2','g','c','pos neu neg baby'],
+    ['nastya','c_clinic','clinic','','c','pos neu neg baby'],
+    ['nastya','c_shop','shop','','c','pos neu neg baby'],
+    ['nastya','c_store','store','','c','pos neu neg ang'],
+    ['nastya','c_spb_g','spb','g','c','pos neu neg baby'],
+    ['nastya','b_yard_g','yard park','g','b','pos neu neg ang'],
+    ['nastya','b_metro','metro','','b','pos neu neg ang'],
+    ['nastya','b_school_w','school','w','b','pos neu neg ang'],
+    ['nastya','b_court','court','','b','pos neu neg ang'],
+    ['nastya','b_store','store','','b','pos neu neg ang'],
+    ['nastya','b_garage_g','garage','gs','b','pos neu neg ang'],
+    ['nastya','a_spb_w','spb','w','a','pos neu neg ang'],
+    ['nastya','a_tires','tires','','a','pos neu neg ang'],
+    ['nastya','a_yard_a','yard yard2','a','a','pos neu neg ang'],
+    ['nastya','a_pharmacy_w','pharmacy','w','a','pos neu neg ang'],
+    ['nastya','a_balcony_w','balcony','w','a','pos neu neg ang'],
+    ['den','spb_w','spb','w','','pos neu neg ang'],
+    ['den','roof_w','roof','w','','pos neu neg ang'],
+    ['den','bath','bath','','','pos neu neg baby'],
+    ['den','court','court','','','pos neu neg ang'],
+    ['toha','winter','winter','w','','pos neu neg ang'],
+    ['lawyer','office','office','','','pos neu neg ang'],
+    ['luba','living','living room','','','pos neu neg ang'],
+    ['babashura','winter','winter','w','','pos neu neg ang'],
+    ['kostya','crib','crib','','','pos neu neg baby'],
+/*/G*/
+  ].forEach(([who, pre, places, sea, st, moods]) => moods.split(' ').forEach(m => {
+    if(m === '-') return;
+    const k = who + '/' + pre + '_' + m;
+    h.picBg[k] = places.split(' '); h.picMood[k] = m; if(sea) h.picSea[k] = sea; if(st) h.picStage[k] = st; h.sheet.add(k);
+  }));
   // сцена про звонок или письмо, но этот человек стоит рядом
   h.near = {nastya_c6b_cliff:'{P1}', nastya_c7b_cliff:'{P1}', nastya_c7r_luba_call:'{g}', nastya_c8b_tv:'{P2}', nastya_c8a_cliff_shram:'{g}', nastya_c8b_cliff_loan:'{P2}', nastya_c9a_shram_msg:'{g}', nastya_c9c_absences:'Костя', nastya_c10r_den_dad:'{g}', nastya_c10r_cliff:'{g}', nastya_c12g_cliff:'{P1}', nastya_c13b_dad:'{P1}', nastya_c14a_loan:'{g}', nastya_c19r_cliff:'{g}'};
 })();

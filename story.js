@@ -247,7 +247,7 @@ const HEROES = [
         nastya_c5b_tv:'crying', nastya_c5b_lisa_party:'happy', nastya_c5b_luba:'thoughtful', nastya_c5b_gulya:'calm', nastya_c5b_tokha:'lost', nastya_c5b_box:'shocked',
         nastya_c5b_dad:'lost', nastya_c5b_class:'relief', nastya_c5b_letter_self:'thoughtful', nastya_c5b_cliff:'shocked',
         nastya_c5c_discharge:'relief', nastya_c5c_pressure:'happy', nastya_c5c_kostya_mom:'worried', nastya_c5c_textbook:'early', nastya_c5c_igor_kostya:'happy',
-        nastya_c5c_den_msg:'angry', nastya_c5c_room:'thoughtful', nastya_c5c_snow:'love', nastya_c5c_exam:'happy', nastya_c5c_school_lecture:'love',
+        nastya_c5c_den_msg:'angry', nastya_c5c_room:'thoughtful', nastya_c5c_snow:'love', nastya_c5c_exam:'happy', nastya_c5c_school_lecture:'thoughtful',
         nastya_c5c_lisa_meets:'love', nastya_c5c_night_shift:'relief', nastya_c5c_cliff:'shocked',
         nastya_c5g_google:'worried', nastya_c5g_den:'lost', nastya_c5g_den_out:'angry', nastya_c5g_shram_school:'worried', nastya_c5g_alena_cafe:'worried',
         nastya_c5g_gift:'worried', nastya_c5g_mom:'worried', nastya_c5g_lisa:'worried', nastya_c5g_rhesus:'lost', nastya_c5g_song:'lost', nastya_c5g_kostya:'worried',
