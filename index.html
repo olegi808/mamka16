@@ -7,7 +7,7 @@
 <script src="https://telegram.org/js/telegram-web-app.js"></script>
 <script>
 // телефон мог открыть старую копию игры из памяти: сверяемся с version.txt и, если вышла новая, перезагружаемся (номер ставит stamp.py)
-window.M16_VER = '20261227023851';
+window.M16_VER = '20261227122543';
 if(/^http/.test(location.protocol)) fetch('version.txt?' + Date.now(), {cache:'no-store'}).then(r => r.ok ? r.text() : '').then(v => {
   v = v.trim(); const u = new URL(location.href), g = document.getElementById('s-game');
   if(!/^\d{14}$/.test(v) || v === window.M16_VER || u.searchParams.get('v') === v || (g && g.classList.contains('on'))) return;
@@ -98,7 +98,8 @@ if(/^http/.test(location.protocol)) fetch('version.txt?' + Date.now(), {cache:'n
   .intro.male{border-left-color:#2f7cf6;background:linear-gradient(135deg,#fff,#e8f0fe);border-color:#cfe0fb}
   .intro .ie{font-size:30px;line-height:1.1}
   .intro .ie-img{width:48px;height:48px;border-radius:50%;object-fit:cover;object-position:center 20%;flex:none;border:2px solid #fff;box-shadow:0 2px 6px rgba(0,0,0,.15)}
-  .card .art .guyart{object-position:center 25%}
+  .card .art .guyart{object-position:center 0;transform-origin:50% 0;animation-name:kbtop}  /* макушка не обрезается */
+  @keyframes kbtop{from{transform:scale(1)}to{transform:scale(var(--z1,1.12))}}
   .intro .il{font-size:10px;font-weight:800;letter-spacing:1px;text-transform:uppercase;color:var(--pink);margin-bottom:1px}
   .intro.male .il{color:#2f7cf6}
   .intro .in{font-weight:800;font-size:14.5px}
@@ -340,22 +341,23 @@ if(/^http/.test(location.protocol)) fetch('version.txt?' + Date.now(), {cache:'n
   <div class="toast" id="toast"></div>
 </div>
 
-<script src="story.js?v=20261227023851"></script>
-<script src="extras_nastya.js?v=20261227023851"></script>
-<script src="extras_phone.js?v=20261227023851"></script>
-<script src="extras_bridge.js?v=20261227023851"></script>
-<script src="extras_memory.js?v=20261227023851"></script>
-<script src="extras_places.js?v=20261227023851"></script>
-<script src="extras_year.js?v=20261227023851"></script>
-<script src="extras_tempo.js?v=20261227023851"></script>
-<script src="thumbs.js?v=20261227023851"></script>
+<script src="story.js?v=20261227122543"></script>
+<script src="extras_nastya.js?v=20261227122543"></script>
+<script src="extras_phone.js?v=20261227122543"></script>
+<script src="extras_bridge.js?v=20261227122543"></script>
+<script src="extras_memory.js?v=20261227122543"></script>
+<script src="extras_places.js?v=20261227122543"></script>
+<script src="extras_year.js?v=20261227122543"></script>
+<script src="extras_tempo.js?v=20261227122543"></script>
+<script src="extras_pics.js?v=20261227122543"></script>
+<script src="thumbs.js?v=20261227122543"></script>
 <!-- Карина, Алина и Вика отложены: чтобы вернуть, подключить их файлы и убрать отбор героинь ниже
 <script src="story_karina.js"></script>
 <script src="story_alina.js"></script>
 <script src="story_vika.js"></script>
 -->
 <script>HEROES.splice(0, HEROES.length, ...HEROES.filter(h => h.id === 'nastya'));</script>
-<script src="music.js?v=20261227023851"></script>
+<script src="music.js?v=20261227122543"></script>
 <script>
 /* =====================================================================
    ПЕРСОНАЖИ
@@ -749,7 +751,7 @@ const snapKey = () => 'snaps_' + hero.id;
 function addSnap(chap){
   const n = chapNum(chap), list = load(snapKey(), []).filter(x => chapNum(x.chap) < n);
   const s = markPos(JSON.parse(JSON.stringify(S))); s.card = null; s.gate = null;
-  list.push({chap, S:s}); save(snapKey(), list);
+  list.push({chap, S:s}); save(snapKey(), list); forkSeen();
 }
 function showPath(){
   const list = load(snapKey(), []), free = subActive();
@@ -942,18 +944,26 @@ function showReveal(back){
 /* ================= СТАВКИ ================= */
 function betHTML(nx){
   const b = hero.bets && nx && hero.bets[nx.id]; if(!b) return '';
-  if(S.bet && S.bet.id === nx.id) return `<div class="bet"><b>${b[0]}</b><span>Твой ответ: ${b[1][S.bet.a]}. Скоро узнаешь</span></div>`;
+  if(S.bet && S.bet.id === nx.id) return `<div class="bet"><b>${b[0]}</b><span>Твой ответ: ${b[1][S.bet.a]}. Узнаешь в начале следующей главы. Угадаешь — получишь подсказку 🔮</span></div>`;
   if((meta.bets||{})[nx.id]) return '';   // на этот вопрос уже отвечала в прошлый раз
-  return `<div class="bet"><b>${b[0]}</b><small>Угадаешь — получишь 🔮 1</small><div><button data-bet="0">${b[1][0]}</button><button data-bet="1">${b[1][1]}</button></div></div>`;
+  return `<div class="bet"><b>${b[0]}</b><small>Угадаешь — получишь подсказку 🔮: она покажет, что изменит выбор</small><div><button data-bet="0">${b[1][0]}</button><button data-bet="1">${b[1][1]}</button></div></div>`;
 }
 function settleBet(cardId){
   if(!S.bet || S.bet.id !== cardId) return;
-  const b = hero.bets[cardId], win = S.bet.a === b[2]; S.bet = null;
+  const b = hero.bets[cardId], win = S.bet.a === b[2]; S.betRes = {id:cardId, a:S.bet.a}; S.bet = null;
   if(win){ meta.hints = (meta.hints||0) + 1; save('meta', meta); }
-  toast(win ? '🎯 Угадала! +1 🔮' : `🎯 Не угадала. Верный ответ: ${b[1][b[2]]}`, 2800);
+  toast(win ? '🎯 Угадала! +1 подсказка 🔮' : `🎯 Не угадала. Верный ответ: ${b[1][b[2]]}`, 5000);
+}
+// чем кончился прошлый прогноз — в конце главы, чтобы награду нельзя было пропустить
+function betResHTML(){
+  const r = S.betRes, b = r && hero.bets && hero.bets[r.id]; if(!b) return '';
+  const win = r.a === b[2];
+  return `<div class="bet"><b>${win ? '🎯 Прогноз сбылся: +1 подсказка 🔮' : '🎯 Прогноз не сбылся'}</b><span>${b[0]} ${win ? `Твой ответ: ${b[1][r.a]}. ${subActive() ? '' : `Подсказок у тебя: ${meta.hints||0}. `}Кнопка 🔮 под сценой покажет, что изменит выбор` : `Ты ответила: ${b[1][r.a]}. Верно: ${b[1][b[2]]}`}</span></div>`;
 }
 
 /* ================= КАРТА РАЗВИЛОК ================= */
+// самая дальняя пройденная сцена — помним и после новой игры
+function forkSeen(){ if((hero.forks||[]).length && S.i > (meta.forkTo||0)){ meta.forkTo = S.i; save('meta', meta); } }
 function markFork(cardId, side){
   if(side === 's') side = hero.timed && hero.timed[cardId] ? hero.timed[cardId][0] : 'l';
   if(!(hero.forks||[]).some(f => f[0] === cardId)) return;
@@ -964,9 +974,12 @@ function showForks(){
   const r = loadRun(); ((r && r.S.log) || []).forEach(x => { if(x.card && x.side) markFork(x.card, x.side); });   // решения из начатой истории
   const seen = meta.forks || {}; let ch = 1, open = 0; const nums = {};
   STORY.forEach(c => { if(c.hero !== hero.id) return; if(c.chap) ch = chapNum(c.chap); nums[c.id] = ch; });
+  // докуда дошла: по начатой истории и по пройденным главам
+  const upTo = Math.max(-1, meta.forkTo||0, r ? r.S.i - (r.S.card ? 1 : 0) : -1, ...load(snapKey(), []).map(x => x.S.i));
   const rows = hero.forks.map(f => {
     const c = STORY.find(x => x.id === f[0]), L = seen[f[0]+':l'], R = seen[f[0]+':r'];
     open += (L ? 1 : 0) + (R ? 1 : 0);
+    if(!L && !R && STORY.indexOf(c) < upTo) return `<div class="fork no"><small>Глава ${nums[f[0]]}</small><b>«${f[1].replace(/[«»]/g,'')}» — ты прошла мимо. ${f[4] ? (/^если/.test(f[4]) ? 'Откроется, ' : 'Откроется ') + f[4] : 'Вернись к этой главе, чтобы открыть'}</b></div>`;
     if(!L && !R) return `<div class="fork no"><small>Глава ${nums[f[0]]}</small><b>Развилка, до которой ты ещё не дошла</b></div>`;
     const cell = (on, ch, hint) => on ? `<span class="on">${plainEnd(sub(ch.t))}</span>` : `<span>${hint}</span>`;
     return `<div class="fork"><small>Глава ${nums[f[0]]}</small><b>${f[1]}</b><div>${cell(L, c.l, f[2])}${cell(R, c.r, f[3])}</div></div>`;
@@ -1024,7 +1037,7 @@ function chapterGate(nextChap){
   const poll = turn && turn.card ? turn : (S.log||[]).filter(x => x.chap === S.chap && x.poll).pop();   // чей процент показать
   syncState(teaser);
   const go_on = ()=>{
-    paidChaps[nextChap] = 1; S.gate = null;
+    paidChaps[nextChap] = 1; S.gate = null; S.betRes = null;
     if(S.later && S.later.length) S.laterWait = 1;   // ответ из телефона сработает сразу после первой сцены
     chapStart = markPos(JSON.parse(JSON.stringify(S)));   // точка для «начать главу заново»
     addSnap(nextChap); track('chapter', {result:'ch' + chapNum(nextChap)});
@@ -1036,6 +1049,7 @@ function chapterGate(nextChap){
     ${turn ? `<div class="meta">🧭 Ты выбрала: «${turn.t.replace(/[«»]/g,'')}». Это решение ещё вернётся.</div>` : ''}
     <div class="meta" id="m-pct" style="display:none"></div>
     <div class="nextchap"><b>${(next[0]||'').trim()}. ${(next[1]||'').trim()}</b>${teaser ? `<span>${teaser}</span>` : ''}</div>
+    ${betResHTML()}
     ${betHTML(nx)}
     ${mail ? `<button class="ghost phonebtn" id="m-phone">Телефон Насти${fresh ? `<em>${fresh}</em>` : ''}</button>` : ''}
     <button class="cta gold" id="m-next">Что дальше?${noCost ? '' : royal ? ' · 👑' : ' · ⚡' + CHAPTER_COST}</button>
@@ -1409,7 +1423,7 @@ function heroArt(c){
   const a = hero.art; if(!a) return '';
   if(c.nar && c.mood) return artFile(a, c.mood);
   const id = c.id.replace(/_res$/,'');
-  return artFile(a, a.scenes[id] || a.def);
+  return artFile(a, moodList(a.scenes[id] || a.def)[0]);
 }
 // эмоция для «что было дальше» — по самому сильному изменению шкалы
 function reactMood(fx, cardId){
@@ -1436,6 +1450,8 @@ function placeOf(c){
   const p = hero.places && hero.places[c.id.replace(/_res$/,'')]; if(!p) return '';
   const m = /^\?([^:]+):([^|]*)\|(.*)$/.exec(p); return m ? (flagsOk(m[1]) ? m[2] : m[3]) : p;
 }
+// «a|b» — картинки по репликам, «?флаг:a|b» — по условию
+function moodList(s){ const m = /^\?([^:]+):([^|]*)\|(.*)$/.exec(s || ''); return m ? [flagsOk(m[1]) ? m[2] : m[3]] : String(s || '').split('|'); }
 const placePic = p => 'img/place/' + p + '.jpg';
 // в начале сцены и пока рассказывают про обстановку — видно место; когда речь о Насте — её лицо крупно
 function showPlace(c, sp, n, txt){
@@ -1450,7 +1466,7 @@ function artHTML(c, sp, n, txt){
   // говорит персонаж со своими иллюстрациями — показываем его эмоцию в этой сцене, иначе — героиню
   const sa = speakerArt(sp);
   const guySpeaks = !!sa;
-  const moods = String((sa && sa.scenes[c.id.replace(/_res$/,'')]) || (sa && sa.def) || '').split('|');
+  const moods = moodList((sa && sa.scenes[c.id.replace(/_res$/,'')]) || (sa && sa.def));
   const place = placeOf(c), here = place && !sa && showPlace(c, sp, n, txt);
   const ha = sa ? artFile(sa, moods[Math.min(n || 0, moods.length - 1)]) : here ? placePic(place) : heroArt(c);
   const wx = here && (hero.placeWx||{})[place];
@@ -1503,7 +1519,7 @@ function cardPics(c){
   const pl = placeOf(c), out = pl ? [placePic(pl), heroArt(c)] : [heroArt(c)], nth = {};
   (c.lines||[]).filter(l => !l[2] || flagsOk(l[2])).forEach(([sp]) => {
     const a = speakerArt(sp); if(!a) return;
-    const m = String(a.scenes[c.id] || a.def || '').split('|'), k = nth[sp] = (nth[sp] ?? -1) + 1;
+    const m = moodList(a.scenes[c.id] || a.def), k = nth[sp] = (nth[sp] ?? -1) + 1;
     out.push(artFile(a, m[Math.min(k, m.length-1)]));
   });
   ['l','r'].forEach(s => { const ch = c[s]; if(ch && ch.res){ const m = ch.mood || reactMood(ch.fx||{}, c.id); out.push(ch.mood ? artFile(hero.art, m) : heroArt({nar:1, id:c.id, mood:m})); } });
@@ -1527,7 +1543,7 @@ function preload(c){
 let warmed = false;
 function warm(){
   if(warmed || !hero.art || (navigator.connection && navigator.connection.saveData)) return; warmed = true;
-  const all = Object.keys(window.THUMBS || {}).filter(x => x.startsWith(hero.art.dir) || (hero.guy.art && x.startsWith(hero.guy.art.dir)));
+  const all = Object.keys(window.THUMBS || {}).filter(x => x.startsWith(hero.art.dir) || (hero.guy.art && x.startsWith(hero.guy.art.dir))).filter(x => !(hero.latePics && hero.latePics.has(x)));
   const next = () => { const x = all.shift(); if(!x) return; if(PRE[x]) return next(); const i = preImg(x), go = ()=> setTimeout(next, 150); i.addEventListener('load', go); i.addEventListener('error', go); };
   setTimeout(next, 4000);
 }
@@ -1926,6 +1942,7 @@ function showYear(y, back){
 }
 
 function finale(){
+  forkSeen();
   const f = S.flags, st = S.st;
   // у героини может быть своя логика финала (story.js → finale)
   const own = hero.finale ? hero.finale(f, st) : '';

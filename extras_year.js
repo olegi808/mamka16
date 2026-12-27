@@ -18,7 +18,7 @@
       if(f.igor_gone) add('{P2}', 'съехал', false);
       else if(!(f.run && !f.mom_contact)) add('{P2}', f.igor_peace ? 'вы помирились' : 'ворчит, но помогает', true);
       // друзья
-      f.lisa_lost ? add('{F}', 'вы так и не помирились', false) : add('{F}', 'крёстная', true);
+      f.lisa_lost ? add('{F}', 'вы так и не помирились', false) : add('{F}', f.alena_godmother ? 'всегда на связи' : 'крёстная', true);
       if(f.kostya_yes || f.route_kostya) id === 'n_friend' ? add('Костя', 'учится в Самаре', false) : add('Костя', f.kostya_yes ? 'сказал «подожду» — и дождался' : 'сосед с пятого', true);
       if(f.gulya_after && !f.run) add('Гуля', 'держит тебе работу', true);
       else if(f.luba_close) add('Свекровь', 'зовёт тебя дочкой', true);
