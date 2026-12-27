@@ -7,7 +7,7 @@
 <script src="https://telegram.org/js/telegram-web-app.js"></script>
 <script>
 // телефон мог открыть старую копию игры из памяти: сверяемся с version.txt и, если вышла новая, перезагружаемся (номер ставит stamp.py)
-window.M16_VER = '20261227122543';
+window.M16_VER = '20261227153131';
 if(/^http/.test(location.protocol)) fetch('version.txt?' + Date.now(), {cache:'no-store'}).then(r => r.ok ? r.text() : '').then(v => {
   v = v.trim(); const u = new URL(location.href), g = document.getElementById('s-game');
   if(!/^\d{14}$/.test(v) || v === window.M16_VER || u.searchParams.get('v') === v || (g && g.classList.contains('on'))) return;
@@ -341,23 +341,23 @@ if(/^http/.test(location.protocol)) fetch('version.txt?' + Date.now(), {cache:'n
   <div class="toast" id="toast"></div>
 </div>
 
-<script src="story.js?v=20261227122543"></script>
-<script src="extras_nastya.js?v=20261227122543"></script>
-<script src="extras_phone.js?v=20261227122543"></script>
-<script src="extras_bridge.js?v=20261227122543"></script>
-<script src="extras_memory.js?v=20261227122543"></script>
-<script src="extras_places.js?v=20261227122543"></script>
-<script src="extras_year.js?v=20261227122543"></script>
-<script src="extras_tempo.js?v=20261227122543"></script>
-<script src="extras_pics.js?v=20261227122543"></script>
-<script src="thumbs.js?v=20261227122543"></script>
+<script src="story.js?v=20261227153131"></script>
+<script src="extras_nastya.js?v=20261227153131"></script>
+<script src="extras_phone.js?v=20261227153131"></script>
+<script src="extras_bridge.js?v=20261227153131"></script>
+<script src="extras_memory.js?v=20261227153131"></script>
+<script src="extras_places.js?v=20261227153131"></script>
+<script src="extras_year.js?v=20261227153131"></script>
+<script src="extras_tempo.js?v=20261227153131"></script>
+<script src="extras_pics.js?v=20261227153131"></script>
+<script src="thumbs.js?v=20261227153131"></script>
 <!-- Карина, Алина и Вика отложены: чтобы вернуть, подключить их файлы и убрать отбор героинь ниже
 <script src="story_karina.js"></script>
 <script src="story_alina.js"></script>
 <script src="story_vika.js"></script>
 -->
 <script>HEROES.splice(0, HEROES.length, ...HEROES.filter(h => h.id === 'nastya'));</script>
-<script src="music.js?v=20261227122543"></script>
+<script src="music.js?v=20261227153131"></script>
 <script>
 /* =====================================================================
    ПЕРСОНАЖИ
