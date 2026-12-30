@@ -7,7 +7,7 @@
 <script src="https://telegram.org/js/telegram-web-app.js"></script>
 <script>
 // телефон мог открыть старую копию игры из памяти: сверяемся с version.txt и, если вышла новая, перезагружаемся (номер ставит stamp.py)
-window.M16_VER = '20261230030754';
+window.M16_VER = '20261231032110';
 if(/^http/.test(location.protocol)) fetch('version.txt?' + Date.now(), {cache:'no-store'}).then(r => r.ok ? r.text() : '').then(v => {
   v = v.trim(); const u = new URL(location.href), g = document.getElementById('s-game');
   if(!/^\d{14}$/.test(v) || v === window.M16_VER || u.searchParams.get('v') === v || (g && g.classList.contains('on'))) return;
@@ -341,23 +341,24 @@ if(/^http/.test(location.protocol)) fetch('version.txt?' + Date.now(), {cache:'n
   <div class="toast" id="toast"></div>
 </div>
 
-<script src="story.js?v=20261230030754"></script>
-<script src="extras_nastya.js?v=20261230030754"></script>
-<script src="extras_phone.js?v=20261230030754"></script>
-<script src="extras_bridge.js?v=20261230030754"></script>
-<script src="extras_memory.js?v=20261230030754"></script>
-<script src="extras_places.js?v=20261230030754"></script>
-<script src="extras_year.js?v=20261230030754"></script>
-<script src="extras_tempo.js?v=20261230030754"></script>
-<script src="extras_pics.js?v=20261230030754"></script>
-<script src="thumbs.js?v=20261230030754"></script>
+<script src="story.js?v=20261231032110"></script>
+<script src="extras_nastya.js?v=20261231032110"></script>
+<script src="extras_phone.js?v=20261231032110"></script>
+<script src="extras_bridge.js?v=20261231032110"></script>
+<script src="extras_memory.js?v=20261231032110"></script>
+<script src="extras_places.js?v=20261231032110"></script>
+<script src="extras_year.js?v=20261231032110"></script>
+<script src="extras_tempo.js?v=20261231032110"></script>
+<script src="extras_pics.js?v=20261231032110"></script>
+<script src="thumbs.js?v=20261231032110"></script>
 <!-- Карина, Алина и Вика отложены: чтобы вернуть, подключить их файлы и убрать отбор героинь ниже
 <script src="story_karina.js"></script>
 <script src="story_alina.js"></script>
 <script src="story_vika.js"></script>
 -->
 <script>HEROES.splice(0, HEROES.length, ...HEROES.filter(h => h.id === 'nastya'));</script>
-<script src="music.js?v=20261230030754"></script>
+<script src="story_lera.js?v=20261231032110"></script>
+<script src="music.js?v=20261231032110"></script>
 <script>
 /* =====================================================================
    ПЕРСОНАЖИ
@@ -645,10 +646,30 @@ const WARN = {
 };
 
 const rnd = a => a[Math.floor(Math.random()*a.length)];
+// у героини могут быть свои названия шкал, подсказки и предупреждения (hero.ui)
+const BASE_UI = {stats:Object.fromEntries(STATS.map(s => [s.k, [s.ico, s.lbl]])), help:Object.assign({}, STAT_HELP), warn:Object.assign({}, WARN)};
+function applyUi(){
+  const u = (hero && hero.ui) || BASE_UI;
+  STATS.forEach(s => { [s.ico, s.lbl] = u.stats[s.k]; STAT_NAME[s.k] = s.lbl; });
+  Object.assign(STAT_HELP, u.help); Object.keys(WARN).forEach(k => { WARN[k] = u.warn[k] || ''; });
+}
+// «Кто знает»: список тех, кому уже известна правда (hero.know)
+function knowList(){
+  if(!S || !hero.know) return [];
+  const n = chapNum(S.chap), one = x => /^ch\d+$/.test(x) ? n >= +x.slice(2) : has(x);
+  return hero.know.filter(k => k[0].split('|').some(q => q.split('&').every(one))).map(k => k[1]);
+}
+// пост местного блогера в конце главы (hero.posts)
+function postHTML(n){
+  const p = ((hero.posts || {})[n] || []).find(x => !x[0] || flagsOk(x[0])); if(!p) return '';
+  const k = knowList(), r = hero.rate ? hero.rate(S.flags, n) : 0;
+  return `<div class="nextchap" style="text-align:left"><b>📱 Зареченск без купюр</b><span>${sub(p[1])}</span>
+    <span style="display:block;margin-top:8px;opacity:.8">📊 Рейтинг Градова: ${r}%${k.length ? `<br>👁 Правду знают: ${k.length} — ${k.join(', ')}` : ''}</span></div>`;
+}
 let heroIdx = (Number(load('hero', 0)) || 0) % HEROES.length;
 function newHero(step){
   heroIdx = (heroIdx + (step||0) + HEROES.length) % HEROES.length; save('hero', heroIdx);
-  hero = HEROES[heroIdx];
+  hero = HEROES[heroIdx]; applyUi();
   const av = document.getElementById('m-avatar');
   av.innerHTML = hero.art ? `<img src="${artFile(hero.art, hero.art.avatar)}" alt="${hero.name}" class="avatar" onerror="this.parentNode.textContent='🤰'">` : '🤰';
   const done = meta.ends.filter(e=>e.startsWith(hero.id+':')).length;
@@ -657,9 +678,9 @@ function newHero(step){
        <button class="pill" id="h-prev">◀</button>
        <span style="font-size:12px;opacity:.7">${heroIdx+1} / ${HEROES.length}</span>
        <button class="pill" id="h-next">▶</button></div>`)+
-    `👧 <b>${hero.name}</b>, 16 лет, г. ${hero.city}<br>`+
+    `${hero.title ? `📖 <b>«${hero.title}»</b><br>` : ''}${hero.emo} <b>${hero.name}</b>, 16 лет, г. ${hero.city}<br>`+
     `🏠 ${hero.bio}<br>`+
-    `${hero.guy.emo} Скоро встретит: <b>${hero.guy.name}</b> — ${hero.guy.type}<br>`+
+    `${hero.guy.emo} ${hero.meetTxt || 'Скоро встретит'}: <b>${hero.guy.name}</b> — ${hero.guy.type}<br>`+
     `<span style="font-size:12px;opacity:.7">🏆 Открыто концовок: ${done}</span>`;
   if(HEROES.length > 1){
     document.getElementById('h-prev').onclick = ()=>{ newHero(-1); haptic(); };
@@ -682,7 +703,7 @@ function declFem(name, c){
 }
 function sub(s){
   const male = hero.p1.g==='m';
-  const baby = (S && S.baby) || 'малышка';
+  const baby = (S && S.baby) || hero.babyDef || 'малышка';
   return String(s)
     .replace(/\[\[([^|\]]*)\|([^\]]*)\]\]/g, (_,m,f)=> male ? m : f)
     .replace(/\{P1\}/g, hero.p1.name)
@@ -702,7 +723,7 @@ function restsNow(id){
   const [i, all, keep] = g; return ((i - S.salt*keep) % all + all) % all >= keep;
 }
 function ok(c){
-  if(c.hero && c.hero!==hero.id) return false;
+  if(hero.only ? c.hero !== hero.id : c.hero && c.hero!==hero.id) return false;
   if(S && S.salt !== undefined && hero.rotate && restsNow(c.id)) return false;
   if(c.if && !has(c.if)) return false;
   if(c.ifnot && has(c.ifnot)) return false;
@@ -1049,6 +1070,7 @@ function chapterGate(nextChap){
     ${turn ? `<div class="meta">🧭 Ты выбрала: «${turn.t.replace(/[«»]/g,'')}». Это решение ещё вернётся.</div>` : ''}
     <div class="meta" id="m-pct" style="display:none"></div>
     <div class="nextchap"><b>${(next[0]||'').trim()}. ${(next[1]||'').trim()}</b>${teaser ? `<span>${teaser}</span>` : ''}</div>
+    ${postHTML(n)}
     ${betResHTML()}
     ${betHTML(nx)}
     ${mail ? `<button class="ghost phonebtn" id="m-phone">Телефон Насти${fresh ? `<em>${fresh}</em>` : ''}</button>` : ''}
@@ -1333,7 +1355,7 @@ function showCast(){
   modal(`
     <div class="e" style="font-size:54px">👥</div>
     <h2>Кто есть кто</h2>
-    <p>История ${h.name === 'Настя' ? 'Насти' : h.name === 'Карина' ? 'Карины' : h.name === 'Алина' ? 'Алины' : 'Вики'} · г. ${h.city}</p>
+    <p>История ${h.gen ? h.gen : h.name === 'Настя' ? 'Насти' : h.name === 'Карина' ? 'Карины' : h.name === 'Алина' ? 'Алины' : 'Вики'} · г. ${h.city}</p>
     <div style="width:100%;text-align:left;margin-bottom:12px">
       ${castOf(h).map(c=>`
         <div style="display:flex;gap:12px;align-items:flex-start;background:rgba(255,255,255,.07);border:1px solid var(--line);border-radius:16px;padding:11px 12px;margin-bottom:8px">
@@ -1384,7 +1406,7 @@ function buildStats(){
 }
 // возраст малышки в шапке: недели истории идут неровно, поэтому по опорным точкам
 function babyAge(w){
-  const P=[[40,0],[44,1],[46,2],[50,3],[52,4],[57,5],[62,6],[66,7],[69,8],[71,9],[76,10],[82,11],[92,12]];
+  const P=(hero && hero.babyAges) || [[40,0],[44,1],[46,2],[50,3],[52,4],[57,5],[62,6],[66,7],[69,8],[71,9],[76,10],[82,11],[92,12]];
   let m=0; P.forEach(p=>{ if(w>=p[0]) m=p[1]; }); return m;
 }
 function updateStats(){
@@ -1394,8 +1416,9 @@ function updateStats(){
     el.classList.toggle('danger', has('pregnant') && ((v<=15 && s.k!=='n') || v>=85));
   });
   document.getElementById('st-b').classList.toggle('locked', !has('pregnant'));
-  document.getElementById('g-chap').textContent = S.chap || 'Глава 1 · Знакомство';
-  document.getElementById('g-week').textContent = !has('pregnant') ? '💘' : has('born') ? `👶 ${babyAge(S.w)} мес` : `🤰 ${S.w} нед`;
+  document.getElementById('g-chap').textContent = S.chap || (hero.only ? 'Глава 1' : 'Глава 1 · Знакомство');
+  const kn = hero.know ? ` · 👁 ${knowList().length}` : '';   // сколько человек знают правду
+  document.getElementById('g-week').textContent = !has('pregnant') ? (hero.know ? '📸' : '💘') : (has('born') ? `👶 ${babyAge(S.w)} мес` : hero.know ? `🤰 ${S.w}` : `🤰 ${S.w} нед`) + kn;
 }
 function showDeltas(fx){
   for(const k in fx){
@@ -1468,6 +1491,7 @@ function bgOk(src, place){
 }
 // Настя: до живота, с животом, после родов — чтобы на замену не попалась картинка из другого времени
 function stageOf(c){
+  if(hero.stage) return hero.stage(c);
   const id = c.id.replace(/_res$/,''), m = /^(?:nastya_)?c(\d+)/.exec(id), k = m ? +m[1] : 0, w = c.w || (S && S.w) || 0;
   if(/^nastya_c12_(admission|contractions|epidural|push|give_up)$/.test(id)) return 'b';
   return k ? (k > 11 ? 'c' : k > 6 ? 'b' : 'a') : w >= 40 ? 'c' : w >= 22 ? 'b' : 'a';
@@ -1477,7 +1501,7 @@ const FAR_OK = ['room','kitchen','living','stairs','balcony','winter','yard','ya
 function altPic(src, place, c, n, far){
   const k = picKey(src), who = k.split('/')[0], mood = (hero.picMood||{})[k], at = MOM_AT[place] || placeBase(place) || 'room'; if(!mood) return '';
   const st = stageOf(c), own = who === 'nastya';
-  const find = md => Object.keys(hero.picBg).filter(x => x.startsWith(who + '/') && hero.picMood[x] === md && (far ? hero.picBg[x].some(b => FAR_OK.includes(b)) : hero.picBg[x].includes(at)) && seaOk('/' + x + '.jpg', c) && !hero.picOnly.includes(x)
+  const find = md => Object.keys(hero.picBg).filter(x => x.startsWith(who + '/') && hero.picMood[x] === md && (far ? hero.picBg[x].some(b => (hero.farOk || FAR_OK).includes(b)) : hero.picBg[x].includes(at)) && seaOk('/' + x + '.jpg', c) && !hero.picOnly.includes(x)
     && ((!own && at === 'crib') || ((hero.picStage && hero.picStage[x]) || (!own ? (md === 'baby' ? 'c' : 'abc') : /\/belly_|\/pregnant$/.test(x) ? 'b' : md === 'baby' ? 'c' : 'ac')).includes(st)));
   // тёплое или решительное лицо — не хохот и не крик: из листов берём спокойное
   const soft = hero.picSoft && hero.picSoft.has(k);
@@ -1488,6 +1512,7 @@ function altPic(src, place, c, n, far){
   let v = n || 0; for(const ch of c.id) v = (v * 31 + ch.charCodeAt(0)) % 9973;
   return src.replace(/[^\/]+\/[^\/]+\.\w+$/, list[v % list.length] + '.jpg');
 }
+const isVirt = src => !!(hero.virt && hero.virt.has(picKey(src)));   // настроение без своего файла: портрет подбирает altPic
 const picKey = src => src.replace(/^.*\/([^\/]+\/[^\/]+)\.\w+$/, '$1');
 // говорят по телефону или в переписке: собеседник в другом месте, его фон — свой
 const isRemote = (c, sp) => !((hero.near||{})[c.id.replace(/_res$/,'')]||'').split(' ').includes(sp) && /переписк|сообщен|звон(?!ок в дверь)|видеозв|смс|чат|сторис|голосов|телефон|tiktok|письмо|по видео|номер/i.test(sub(c.who||''));
@@ -1513,9 +1538,11 @@ function artHTML(c, sp, n, txt){
   const place = placeOf(c), here = place && !sa && showPlace(c, sp, n, txt);
   let ha = sa ? artFile(sa, moods[Math.min(n || 0, moods.length - 1)]) : here ? placePic(place) : heroArt(c);
   const far = !!sa && (isRemote(c, sp) || isFarLine(c, sp, txt));
-  const own = !here && ha && (!seaOk(ha, c) || (far ? ((hero.picBg||{})[picKey(ha)]||[]).join() === 'lake' : !bgOk(ha, place)));   // портрет нарисован в другом месте
-  if(own) ha = altPic(ha, place, c, n, far) || placePic(place || 'living');   // пока нет портрета с этим фоном — показываем само место
-  const atPlace = here || own, wx = atPlace && (hero.placeWx||{})[place];
+  const own = !here && ha && (isVirt(ha) || !seaOk(ha, c) || (far ? ((hero.picBg||{})[picKey(ha)]||[]).join() === 'lake' : !bgOk(ha, place)));   // портрет нарисован в другом месте
+  if(own) ha = altPic(ha, place, c, n, far) || placePic(place || hero.homePic || 'living');   // пока нет портрета с этим фоном — показываем само место
+  const bare = !ha && hero.only && place;   // у героя ещё нет портрета — показываем место, а не пустой фон
+  if(bare) ha = placePic(place);
+  const atPlace = here || own || bare, wx = atPlace && (hero.placeWx||{})[place];
   if(ha){
     // у героини есть иллюстрации — показываем её эмоцию в этой сцене
     return `
@@ -1570,7 +1597,7 @@ function cardPics(c){
   });
   ['l','r'].forEach(s => { const ch = c[s]; if(ch && ch.res){ const m = ch.mood || reactMood(ch.fx||{}, c.id); out.push(ch.mood ? artFile(hero.art, m) : heroArt({nar:1, id:c.id, mood:m})); } });
   if(pl) out.push(...out.slice(1).filter(x => x && !x.includes('/place/') && !(bgOk(x, pl) && seaOk(x, c))).map(x => altPic(x, pl, c, 0)));
-  return [...new Set(out.filter(Boolean))];
+  return [...new Set(out.filter(x => x && !isVirt(x)))];
 }
 function preload(c){
   if(!S || !hero.art) return;
@@ -1885,6 +1912,7 @@ const FIN_WHY = {
     ENDS[id] = {e:e.e, t:e.t, d:e.d};
     if(e.why) FIN_WHY[id] = e.why;
   }));
+  HEROES.forEach(h => Object.entries(h.lose || {}).forEach(([id, e]) => { ENDS[h.id + '_' + id] = {e:e.e, t:e.t, d:e.d}; }));
   Object.assign(ENDS, prem);
 })();
 function fmtFx(fx, only){
@@ -1905,20 +1933,21 @@ function statsLine(){
 
 function lose(endId){
   const again1 = S.dead === endId;   // вернулась на тот же экран проигрыша — второй раз в статистику не пишем
-  const e = ENDS[endId]; const isNew = unlock(endId); haptic('heavy'); stopVoice(); playMusic('bad'); playAmb('');
+  const ow = hero.lose && hero.lose[endId], keep = ow ? hero.id + '_' + endId : endId;   // у героини могут быть свои досрочные концовки
+  const e = ow || ENDS[endId]; const isNew = unlock(keep); haptic('heavy'); stopVoice(); playMusic('bad'); playAmb('');
   S.dead = endId; saveRun();   // закрыла игру на проигрыше — при входе снова покажем этот экран
-  const rare = again1 ? track('rare', {result:endId}) : track('death', {result:endId}); syncState();
+  const rare = again1 ? track('rare', {result:keep}) : track('death', {result:keep}); syncState();
   if(!chapStart){ const l = load(snapKey(), []).filter(x => x.chap === S.chap).pop(); if(l) chapStart = fixPos(l.S); }
   const k = endId[0], dir = endId.endsWith('100') ? 1 : -1;
   const culprits = (S.log||[]).filter(x=>x.fx[k] && x.fx[k]*dir>0).slice(-4).reverse()
     .map(x=>({t:x.t, who:x.who, d:fmtFx(x.fx, k)}));
-  const title = `Шкала «${STAT_NAME[k]}» дошла до ${dir>0?'100':'0'}. ${LOSE_WHY[endId]}`;
+  const title = `Шкала «${STAT_NAME[k]}» дошла до ${dir>0?'100':'0'}. ${ow ? ow.why : LOSE_WHY[endId]}`, tip = ow ? ow.tip : LOSE_TIP[endId];
   modal(`
     ${heroPic(hero.art?hero.art.lose:'', e.e)}
     <h2>${e.t}</h2>
     <p>${e.d}</p>
     ${chapStart ? `<button class="cta" id="m-restart" style="margin-bottom:16px">↩️ ${chapNum(S.chap) ? 'Глава ' + chapNum(S.chap) : 'Глава'} заново${freeChaps().includes(chapNum(S.chap)) ? ' · бесплатно' : subActive() ? ' · 👑' : ' · ⚡' + CHAPTER_COST}</button>` : ''}
-    ${whyHTML(title, culprits, LOSE_TIP[endId])}${(rememberEnd(endId, title, culprits, LOSE_TIP[endId], S.chap.split("·")[1]||S.chap),"")}
+    ${whyHTML(title, culprits, tip)}${(rememberEnd(keep, title, culprits, tip, S.chap.split("·")[1]||S.chap),"")}
     <div class="meta">${hero.name} дошла до: ${S.chap.split('·')[1]||S.chap} ${isNew?'· <b style="color:#ffc83d">новая концовка!</b>':''}</div>
     <div class="meta" id="m-rare" style="display:none"></div>
     <button class="ghost" id="m-chance">🔁 На 3 хода назад · ${subActive() ? '👑' : meta.chances>0 ? `осталось ${meta.chances}` : "⭐ 15"}</button>
@@ -2030,12 +2059,12 @@ function finale(){
   }
   const view = ()=>{ modal(`
     ${heroPic(hero.art?hero.art.win:'', e.e)}
-    <h2>Год прожит! ${e.t}</h2>
+    <h2>${hero.finTitle || 'Год прожит!'} ${e.t}</h2>
     <p>${e.d}</p>
     ${year ? '<button class="cta" id="m-year" style="margin-bottom:16px">📖 Твой год: как всё было</button>' : ''}
     ${whyHTML(title, items, '')}${(rememberEnd(id, title, items, '', "Год прожит", e),"")}
     <div class="meta">Итог: ${statsLine()}</div>
-    <div class="meta">${sub('{baby:д}').replace(/^./, ch=>ch.toUpperCase())} год · ${isNew?'<b style="color:#ffc83d">новая концовка!</b>':'концовка уже была'}</div>
+    <div class="meta">${sub(hero.finMeta || '{baby:д} год').replace(/^./, ch=>ch.toUpperCase())} · ${isNew?'<b style="color:#ffc83d">новая концовка!</b>':'концовка уже была'}</div>
     <div class="meta" id="m-rare" style="display:none"></div>
     ${left.length ? `<div class="nextchap"><b>Ещё ${left.length} из ${mineEnds.length} концовок впереди</b>${nextHint ? `<span>${nextHint}</span>` : ''}</div>
     <button class="cta gold" id="m-path">🗺️ Выбрать иначе${gift ? ' · 🔁 в подарок' : ''}</button>` : ''}
@@ -2200,6 +2229,7 @@ function endGroups(){
   HEROES.forEach(h => { if(h.ends) own[h.id] = Object.keys(h.ends); });
   const taken = new Set(Object.values(own).flat());
   const groups = HEROES.map(h => ({title:`${h.emo} ${h.name} и ${h.guy.name}`, ids:own[h.id] || []}));
+  HEROES.forEach(h => { if(h.lose) groups.push({title:`💥 ${h.name}: досрочные`, ids:Object.keys(h.lose).map(k => h.id + '_' + k)}); });
   groups.push({title:'🏠 Общие финалы', ids:['f_family','f_solo']});
   groups.push({title:'💀 Досрочные концовки', ids:Object.keys(ENDS).filter(id => !id.includes('_') && !taken.has(id))});
   groups.push({title:'⭐ Премиум', ids:Object.keys(ENDS).filter(id => ENDS[id].prem)});
